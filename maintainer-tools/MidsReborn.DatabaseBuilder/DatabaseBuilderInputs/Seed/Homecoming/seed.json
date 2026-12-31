@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "provider": "homecoming",
+  "release": "3.8.0.0",
+  "sourceCommit": "67e98fd11f455a99b1af9030e2e768d96d5557a3",
+  "verifiedOriginMasterCommit": "e2006507280905086944e384673d405d17f9076a",
+  "powerFile": "I12.mhd",
+  "powerSha256": "859d4692a19828ca7e04002f158e5f78bf98a4744e20f1b3799b7284fac49552",
+  "enhancementFile": "EnhDB.mhd",
+  "enhancementSha256": "bf5b978e9245be99fece9d619cf1f81f4476d8039a7d9df2533d60b4e9356b5e",
+  "catalogSeedFile": "catalog-seed-v1.json.gz",
+  "catalogSeedSha256": "a68ee8d7beb9d3bd5172da5e422003e4b45be54f7c7c6b16734651d765922222",
+  "catalogSeedReaderCommit": "e2006507280905086944e384673d405d17f9076a",
+  "newContentIndexFile": "new-content-indexes-v1.json",
+  "newContentIndexSha256": "5c04262df2e5b757731c98b6236b84e5ed4df4418bc6519b74702acb47fba2a4"
+}

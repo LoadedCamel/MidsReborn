@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MidsReborn": {
+      "commandName": "Project",
+      "nativeDebugging": false,
+      "environmentVariables": {
+        "MIDS_LAUNCHED_BY_LAUNCHER": "1"
+      }
+    }
+  }
+}

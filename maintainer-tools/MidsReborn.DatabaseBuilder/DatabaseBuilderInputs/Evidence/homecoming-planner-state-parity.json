@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "provider": "homecoming",
+  "sourceRevision": "current-4.0-i12",
+  "sourcePath": "MidsReborn/Databases/Homecoming/I12.mhd",
+  "sourceSha256": "72c3db2eec6e9be67647e2d29742b59ea48a6035c2d30513652b5f223ae5f147",
+  "controls": [
+    {
+      "family": "combat_engagement",
+      "powerKey": "power:Inherent.Inherent.Engagement",
+      "displayName": "Engagement",
+      "presentation": "reuse_imported_power",
+      "payloadType": "marker_only",
+      "visibility": "requirement_driven",
+      "stackMode": "none",
+      "mode": "Engaged",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "street_justice_combo",
+      "powerKey": "power:Inherent.Inherent.Combo_Level_1",
+      "displayName": "Combo 1",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "discrete_mutex",
+      "mode": "ComboLevel1",
+      "mutexGroup": "Planner.ComboLevel",
+      "owningSetTokens": [
+        "streetjustice"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "street_justice_combo",
+      "powerKey": "power:Inherent.Inherent.Combo_Level_2",
+      "displayName": "Combo 2",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "discrete_mutex",
+      "mode": "ComboLevel2",
+      "mutexGroup": "Planner.ComboLevel",
+      "owningSetTokens": [
+        "streetjustice"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "street_justice_combo",
+      "powerKey": "power:Inherent.Inherent.Combo_Level_3",
+      "displayName": "Combo 3",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "discrete_mutex",
+      "mode": "ComboLevel3",
+      "mutexGroup": "Planner.ComboLevel",
+      "owningSetTokens": [
+        "streetjustice"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "street_justice_combo",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Combo_Level_1",
+      "displayName": "Combo Level 1",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "streetjustice"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "street_justice_combo",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Combo_Level_2",
+      "displayName": "Combo Level 2",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "streetjustice"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "street_justice_combo",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Combo_Level_3",
+      "displayName": "Combo Level 3",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "streetjustice"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Inherent.Inherent.Perfection_Level_1",
+      "displayName": "Perfection 1",
+      "presentation": "synthetic_wrapper_control",
+      "payloadType": "marker_only",
+      "visibility": "specific_power_owned",
+      "stackMode": "discrete_mutex",
+      "mode": "PerfectionLevel1",
+      "mutexGroup": "Planner.StaffPerfectionLevel",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Inherent.Inherent.Perfection_Level_2",
+      "displayName": "Perfection 2",
+      "presentation": "synthetic_wrapper_control",
+      "payloadType": "marker_only",
+      "visibility": "specific_power_owned",
+      "stackMode": "discrete_mutex",
+      "mode": "PerfectionLevel2",
+      "mutexGroup": "Planner.StaffPerfectionLevel",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Inherent.Inherent.Perfection_Level_3",
+      "displayName": "Perfection 3",
+      "presentation": "synthetic_wrapper_control",
+      "payloadType": "marker_only",
+      "visibility": "specific_power_owned",
+      "stackMode": "discrete_mutex",
+      "mode": "PerfectionLevel3",
+      "mutexGroup": "Planner.StaffPerfectionLevel",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Body_Level_1",
+      "displayName": "Perfection of Body Level 1",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Body_Level_2",
+      "displayName": "Perfection of Body Level 2",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Body_Level_3",
+      "displayName": "Perfection of Body Level 3",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Mind_Level_1",
+      "displayName": "Perfection of Mind Level 1",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Mind_Level_2",
+      "displayName": "Perfection of Mind Level 2",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Mind_Level_3",
+      "displayName": "Perfection of Mind Level 3",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Soul_Level_1",
+      "displayName": "Perfection of Soul Level 1",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Soul_Level_2",
+      "displayName": "Perfection of Soul Level 2",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "staff_perfection",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Perfection_of_Soul_Level_3",
+      "displayName": "Perfection of Soul Level 3",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_power_owned",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "stafffighting"
+      ],
+      "requiredPowerNames": [
+        "staffmastery"
+      ],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "assassination",
+      "powerKey": "power:Inherent.Inherent.Assassination",
+      "displayName": "Assassination",
+      "presentation": "reuse_imported_power",
+      "payloadType": "marker_only",
+      "visibility": "specific_archetype",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "assassination",
+      "powerKey": "power:Inherent.Inherent.Stalker_Hidden",
+      "displayName": "From Hide",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "specific_archetype",
+      "stackMode": "none",
+      "mode": "StalkerHidden",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "assassins_focus",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Assassins_Focus",
+      "displayName": "Assassin\u0027s Focus",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "specific_archetype",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "opportunity",
+      "powerKey": "power:Inherent.Inherent.Opportunity",
+      "displayName": "Opportunity",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "specific_archetype",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [
+        "Inherent.Inherent.Opportunity_Meter"
+      ],
+      "presentInI12": true
+    },
+    {
+      "family": "opportunity",
+      "powerKey": "power:Inherent.Inherent.Opportunity_Meter",
+      "displayName": "Opportunity Meter",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "specific_archetype",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "domination",
+      "powerKey": "power:Inherent.Inherent.Domination",
+      "displayName": "Domination",
+      "presentation": "reuse_imported_power",
+      "payloadType": "marker_only",
+      "visibility": "specific_archetype",
+      "stackMode": "none",
+      "mode": "DominationActive",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "domination",
+      "powerKey": "power:Inherent.Inherent.Domination_Meter",
+      "displayName": "Domination Meter",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "specific_archetype",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "domination",
+      "powerKey": "power:Inherent.Inherent.Domination_Mode",
+      "displayName": "Domination Mode",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "specific_archetype",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "fury",
+      "powerKey": "power:Inherent.Inherent.Rage",
+      "displayName": "Fury",
+      "presentation": "reuse_imported_power",
+      "payloadType": "marker_only",
+      "visibility": "specific_archetype",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [
+        "Inherent.Inherent.Rage_Buff"
+      ],
+      "presentInI12": true
+    },
+    {
+      "family": "fury",
+      "powerKey": "power:Inherent.Inherent.Rage_Buff",
+      "displayName": "Fury Buff",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "specific_archetype",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "containment",
+      "powerKey": "power:Inherent.Inherent.Containment",
+      "displayName": "Containment",
+      "presentation": "reuse_imported_power",
+      "payloadType": "marker_only",
+      "visibility": "specific_archetype",
+      "stackMode": "none",
+      "mode": "Containment",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "defiance",
+      "powerKey": "power:Inherent.Inherent.Defiance",
+      "displayName": "Defiance",
+      "presentation": "reuse_imported_power",
+      "payloadType": "marker_only",
+      "visibility": "specific_archetype",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "blood_frenzy",
+      "powerKey": "power:Inherent.Inherent.Blood_Frenzy",
+      "displayName": "Blood Frenzy",
+      "presentation": "synthetic_wrapper_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "savagemelee"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [
+        "Temporary_Powers.Temporary_Powers.Savage_Melee_Blood_Frenzy_Stalker"
+      ],
+      "presentInI12": true
+    },
+    {
+      "family": "blood_frenzy",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Savage_Melee_Blood_Frenzy_Stalker",
+      "displayName": "Blood Frenzy",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "savagemelee"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "savage_exhausted",
+      "powerKey": "power:Inherent.Inherent.Exhausted",
+      "displayName": "Exhausted",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "Exhausted",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "savagemelee"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "savage_exhausted",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Savage_Melee_Exhausted",
+      "displayName": "Exhausted",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "savagemelee"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "pack_mentality",
+      "powerKey": "power:Inherent.Inherent.Pack_Mentality",
+      "displayName": "Pack Mentality",
+      "presentation": "synthetic_wrapper_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "beastmastery"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [
+        "Temporary_Powers.Temporary_Powers.Pack_Mentality"
+      ],
+      "presentInI12": true
+    },
+    {
+      "family": "pack_mentality",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Pack_Mentality",
+      "displayName": "Pack Mentality",
+      "presentation": "reuse_imported_power",
+      "payloadType": "real_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "variable_count",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "beastmastery"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "insight",
+      "powerKey": "power:Inherent.Inherent.Insight",
+      "displayName": "Insight",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "Insight",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "psionicmelee"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "insight",
+      "powerKey": "power:Temporary_Powers.Temporary_Powers.Psionic_Melee_Insight",
+      "displayName": "Insight",
+      "presentation": "reuse_imported_power",
+      "payloadType": "hidden_payload",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "None",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "psionicmelee"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    },
+    {
+      "family": "fast_mode",
+      "powerKey": "power:Inherent.Inherent.Fast_Mode",
+      "displayName": "Momentum",
+      "presentation": "synthetic_marker_control",
+      "payloadType": "marker_only",
+      "visibility": "any_power_in_owning_set",
+      "stackMode": "none",
+      "mode": "FastMode",
+      "mutexGroup": "",
+      "owningSetTokens": [
+        "titanweapons"
+      ],
+      "requiredPowerNames": [],
+      "payloadPowers": [],
+      "presentInI12": true
+    }
+  ]
+}

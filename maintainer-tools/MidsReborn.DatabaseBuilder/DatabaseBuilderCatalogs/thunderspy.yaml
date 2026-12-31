@@ -1,0 +1,232 @@
+schema_version: 3
+provider: thunderspy
+catalog_revision: 2
+automatic_roots:
+  pool_powersets: []
+  inherent_powers: []
+review:
+  status: draft
+  reviewed_source_revision: ''
+  reviewed_by: ''
+  reviewed_at_utc: ''
+  notes: Provider catalog awaits evidence-backed review.
+entries:
+- id: catalog:thunderspy:reviewed:battle-euphoria
+  target_key: power:Inherent.Inherent.Battle_Euphoria
+  expected_source_hash: 1bdbecb3d842820fcad1aba5f8c1615835ab521af855db37f00ac3ba9b385cf8
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/battle_euphoria.json"
+    revision: "1bdbecb3d842820fcad1aba5f8c1615835ab521af855db37f00ac3ba9b385cf8"
+    locator: power:Inherent.Inherent.Battle_Euphoria
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:thunderspy:reviewed:defiance-old
+  target_key: power:Inherent.Inherent.Defiance_old
+  expected_source_hash: f87d8a07c55f3c53b0787f45dbbac4c0aad2b7ee0b1496f92feaa0119f48af00
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/defiance_old.json"
+    revision: "f87d8a07c55f3c53b0787f45dbbac4c0aad2b7ee0b1496f92feaa0119f48af00"
+    locator: power:Inherent.Inherent.Defiance_old
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:thunderspy:reviewed:defiance-v2
+  target_key: power:Inherent.Inherent.Defiance_v2
+  expected_source_hash: bf1fdcd23ecbfd21014b621b906a62a950cb1ce025b1ce0c58af06a1b1905857
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/defiance_v2.json"
+    revision: "bf1fdcd23ecbfd21014b621b906a62a950cb1ce025b1ce0c58af06a1b1905857"
+    locator: power:Inherent.Inherent.Defiance_v2
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:thunderspy:reviewed:hac-rez
+  target_key: power:Inherent.Inherent.HAC_Rez
+  expected_source_hash: ee39d1b89031286c9e3037b04017776de771d5af73dc558bd2228363ce0bdb27
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/hac_rez.json"
+    revision: "ee39d1b89031286c9e3037b04017776de771d5af73dc558bd2228363ce0bdb27"
+    locator: power:Inherent.Inherent.HAC_Rez
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:thunderspy:reviewed:hac--standard
+  target_key: power:Inherent.Inherent.HAC__Standard
+  expected_source_hash: 91eda431b6138ed31a1ee45e21f6c1d37ee242cd358c59e043a4f24e7b64a224
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/hac__standard.json"
+    revision: "91eda431b6138ed31a1ee45e21f6c1d37ee242cd358c59e043a4f24e7b64a224"
+    locator: power:Inherent.Inherent.HAC__Standard
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:thunderspy:reviewed:chemical-ammunition
+  target_key: power:Inherent.Inherent.Chemical_Ammunition
+  expected_source_hash: b9b412341805f89a8430aaca5811e15577dd5f8bc87155ce61cc9a6676583807
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Swap_Ammo; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/chemical_ammunition.json"
+    revision: "b9b412341805f89a8430aaca5811e15577dd5f8bc87155ce61cc9a6676583807"
+    locator: power:Inherent.Inherent.Chemical_Ammunition
+    note: "Source requires exact parent Inherent.Inherent.Swap_Ammo; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:cryo-ammunition
+  target_key: power:Inherent.Inherent.Cryo_Ammunition
+  expected_source_hash: aee06b813f4270f1d65e88e71779451f58b8c03ae31622206bfe60f4fcfd857e
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Swap_Ammo; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/cryo_ammunition.json"
+    revision: "aee06b813f4270f1d65e88e71779451f58b8c03ae31622206bfe60f4fcfd857e"
+    locator: power:Inherent.Inherent.Cryo_Ammunition
+    note: "Source requires exact parent Inherent.Inherent.Swap_Ammo; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:defensive-adaptation
+  target_key: power:Inherent.Inherent.Defensive_Adaptation
+  expected_source_hash: 58c38af00d765c62c8b9f6cc7f5b976cef299f6e80ed67b6809daf53aa623fee
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Evolution; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/defensive_adaptation.json"
+    revision: "58c38af00d765c62c8b9f6cc7f5b976cef299f6e80ed67b6809daf53aa623fee"
+    locator: power:Inherent.Inherent.Defensive_Adaptation
+    note: "Source requires exact parent Inherent.Inherent.Evolution; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:efficient-adaptation
+  target_key: power:Inherent.Inherent.Efficient_Adaptation
+  expected_source_hash: 5ae815c3e08d74fbb573926d3e437d04bf46d34476fd6c9c2ccdb9cce16d91eb
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Evolution; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/efficient_adaptation.json"
+    revision: "5ae815c3e08d74fbb573926d3e437d04bf46d34476fd6c9c2ccdb9cce16d91eb"
+    locator: power:Inherent.Inherent.Efficient_Adaptation
+    note: "Source requires exact parent Inherent.Inherent.Evolution; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:form-of-the-body
+  target_key: power:Inherent.Inherent.Form_of_the_Body
+  expected_source_hash: 966f00f1fbad05bb59abb9aa263189f127e75b49c2e98931830f0c1908785575
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Staff_Mastery; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/form_of_the_body.json"
+    revision: "966f00f1fbad05bb59abb9aa263189f127e75b49c2e98931830f0c1908785575"
+    locator: power:Inherent.Inherent.Form_of_the_Body
+    note: "Source requires exact parent Inherent.Inherent.Staff_Mastery; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:form-of-the-mind
+  target_key: power:Inherent.Inherent.Form_of_the_Mind
+  expected_source_hash: 6ebdb54f84e488d8447d5f66fa856e564a1c11b6022e9304c5733565a4259cfc
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Staff_Mastery; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/form_of_the_mind.json"
+    revision: "6ebdb54f84e488d8447d5f66fa856e564a1c11b6022e9304c5733565a4259cfc"
+    locator: power:Inherent.Inherent.Form_of_the_Mind
+    note: "Source requires exact parent Inherent.Inherent.Staff_Mastery; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:form-of-the-soul
+  target_key: power:Inherent.Inherent.Form_of_the_Soul
+  expected_source_hash: 1ba9fef760518917747176cba61d4d0d6ca4fa2d5e572a813dcd9cdb9fbf2279
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Staff_Mastery; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/form_of_the_soul.json"
+    revision: "1ba9fef760518917747176cba61d4d0d6ca4fa2d5e572a813dcd9cdb9fbf2279"
+    locator: power:Inherent.Inherent.Form_of_the_Soul
+    note: "Source requires exact parent Inherent.Inherent.Staff_Mastery; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:incendiary-ammunition
+  target_key: power:Inherent.Inherent.Incendiary_Ammunition
+  expected_source_hash: d67864fe5d11c126569de194b1bfdc521e8ce1de2a4599d8f1d2de145ce05908
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Swap_Ammo; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/incendiary_ammunition.json"
+    revision: "d67864fe5d11c126569de194b1bfdc521e8ce1de2a4599d8f1d2de145ce05908"
+    locator: power:Inherent.Inherent.Incendiary_Ammunition
+    note: "Source requires exact parent Inherent.Inherent.Swap_Ammo; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:offensive-adaptation
+  target_key: power:Inherent.Inherent.Offensive_Adaptation
+  expected_source_hash: 8fff520da23c75adae96a486d9126278eb29defe6e07729242192e5993a23c86
+  disposition: display_only
+  surface: inherent
+  reason: "Granted capability gated by Inherent.Inherent.Evolution; not an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/offensive_adaptation.json"
+    revision: "8fff520da23c75adae96a486d9126278eb29defe6e07729242192e5993a23c86"
+    locator: power:Inherent.Inherent.Offensive_Adaptation
+    note: "Source requires exact parent Inherent.Inherent.Evolution; parent help describes the granted child toggles."
+- id: catalog:thunderspy:reviewed:swap-ammo-grant
+  target_key: power:Inherent.Inherent.Swap_Ammo
+  expected_source_hash: b99f0d7bf06c1cf4fe65558b88bbf975f60e5c78af2f967af0a76f1ac571e197
+  disposition: display_only
+  surface: inherent
+  reason: "Auto-issued by owning Dual Pistols powerset; grants three nonselectable ammunition toggles."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/swap_ammo.json"
+    revision: "b99f0d7bf06c1cf4fe65558b88bbf975f60e5c78af2f967af0a76f1ac571e197"
+    locator: power:Inherent.Inherent.Swap_Ammo
+    note: "auto_issue is true; requires lists the four Dual Pistols powersets; help enumerates its three granted toggles."
+- id: catalog:thunderspy:reviewed:evolution-grant
+  target_key: power:Inherent.Inherent.Evolution
+  expected_source_hash: b7156f0d5ba3e5f183d78fa2bcccf0f5ec83946684eada83b7d432df15291e05
+  disposition: display_only
+  surface: inherent
+  reason: "Auto-issued by owning Bio Organic Armor powerset; grants three nonselectable adaptation toggles."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/evolution.json"
+    revision: "b7156f0d5ba3e5f183d78fa2bcccf0f5ec83946684eada83b7d432df15291e05"
+    locator: power:Inherent.Inherent.Evolution
+    note: "auto_issue is true; requires lists the four Bio Organic Armor powersets; help enumerates its three adaptation toggles."
+- id: catalog:thunderspy:reviewed:staff-mastery-grant
+  target_key: power:Inherent.Inherent.Staff_Mastery
+  expected_source_hash: 8e9a5984d2cab6467ebd8823b7bb1a9722c520e60e5f7cba1273976574f1c499
+  disposition: display_only
+  surface: inherent
+  reason: "Auto-issued by owning Staff Fighting powerset; grants three nonselectable form toggles."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/staff_mastery.json"
+    revision: "8e9a5984d2cab6467ebd8823b7bb1a9722c520e60e5f7cba1273976574f1c499"
+    locator: power:Inherent.Inherent.Staff_Mastery
+    note: "auto_issue is true; requires lists the five Staff Fighting powersets; help enumerates its three form toggles."
+- id: catalog:thunderspy:reviewed:team-transporter-utility
+  target_key: power:Inherent.Inherent.Team_Transporter
+  expected_source_hash: e6aef95b97f1d709f26969bda5c4eff915fa61eb253e1b96fcea3903ad12c325
+  disposition: intentionally_excluded
+  reason: "Badge-gated mission transport utility has no static character-build contribution."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/team_transporter.json"
+    revision: "e6aef95b97f1d709f26969bda5c4eff915fa61eb253e1b96fcea3903ad12c325"
+    locator: power:Inherent.Inherent.Team_Transporter
+    note: "auto_issue requires Owned? badges; all three effect branches create transport vehicles and supply no player combat attribute effect."
+  - kind: server_source
+    reference: "SCORE/Common/entity/character_eval.c"
+    locator: "2012-2020;2913-2915"
+    note: "Owned? evaluates badge ownership."
+families: []
+incarnate_branches:
+  enabled: []
+  disabled: []
+  structural: []

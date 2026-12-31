@@ -1,0 +1,165 @@
+﻿using System;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Drawing.Imaging;
+using System.Drawing.Text;
+using System.IO;
+using System.Linq;
+using Mids_Reborn.Core.Base.Master_Classes;
+using Mids_Reborn.Core.Utils;
+using FontStyle = System.Drawing.FontStyle;
+using Point = System.Drawing.Point;
+
+namespace Mids_Reborn.Core
+{
+    public static class InfoGraphic
+    {
+        private static readonly Font FooterFont = new("Arial", 8f, FontStyle.Bold);
+        private static readonly Font HeaderFont = new("Arial Black", 12f, FontStyle.Bold);
+        private static readonly Font StatHeaderFont = new("Arial Black", 11.25f, FontStyle.Bold | FontStyle.Underline, GraphicsUnit.Point);
+        private static readonly Font StatFont = new("Arial", 9f, FontStyle.Bold, GraphicsUnit.Point);
+
+        public static byte[] Generate(bool useAltBg = false)
+        {
+            // Disposable Stream for output
+            using var stream = new MemoryStream();
+
+            // Disposable Brushes
+            using var foreground = new SolidBrush(Color.WhiteSmoke);
+
+            // Graphics Setup and Vars
+            using var tmp = new Bitmap(650, 400, PixelFormat.Format32bppArgb);
+            using var graphics = Graphics.FromImage(tmp);
+            graphics.CompositingQuality = CompositingQuality.HighQuality;
+            graphics.CompositingMode = CompositingMode.SourceOver;
+            graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
+            graphics.PixelOffsetMode = PixelOffsetMode.HighQuality;
+            graphics.SmoothingMode = SmoothingMode.HighQuality;
+            graphics.TextRenderingHint = TextRenderingHint.ClearTypeGridFit;
+            graphics.Clear(Color.FromArgb(44, 47, 51));
+
+            // Insert Backdrop
+            var backdropName = (MidsContext.Character!.IsHero, useAltBg) switch
+            {
+                (true, false) => "InfoBackDropH.png",
+                (false, false) => "InfoBackDropV.png",
+                (true, true) => "InfoBackDropH2.png",
+                _ => "InfoBackDropV2.png"
+            };
+            using (var backdrop = Image.FromFile(Path.Combine(AppContext.BaseDirectory, "Assets", backdropName)))
+                graphics.DrawImage(backdrop, new RectangleF(0, 0, tmp.Width, tmp.Height));
+            
+
+            // Outline Brush and Disposable Pen
+            using var outline = MidsContext.Character.IsHero ? new SolidBrush(Color.DodgerBlue) : new SolidBrush(Color.DarkRed);
+            using var pen = new Pen(outline, 4);
+
+            // Measure random text w/font for line height.
+            var textSize = graphics.MeasureString("Some Random Text", HeaderFont);
+
+            // Drawing
+            var clientRectangle = new Rectangle(0, 0, tmp.Width, tmp.Height);
+            graphics.DrawRectangle(pen, clientRectangle);
+
+            // Insert Character Name & Level
+            var name = $"Name: {MidsContext.Character.Name}";
+            var level = $"Level: {MidsContext.Character.Level + 1}";
+
+            graphics.DrawString(name, HeaderFont, foreground, new PointF(7, textSize.Height / 2 - 7));
+            graphics.DrawString(level, HeaderFont, foreground, new PointF(7, textSize.Height + 7));
+
+            // Insert AT Header
+            var powerSets = $"{MidsContext.Character.Powersets[0]!.DisplayName} / {MidsContext.Character.Powersets[1]!.DisplayName}";
+            var psSize = graphics.MeasureString(powerSets, HeaderFont);
+            var archetype = MidsContext.Character.Archetype!.DisplayName;
+            var atSize = graphics.MeasureString(archetype, HeaderFont);
+            graphics.DrawString(archetype, HeaderFont, foreground, new PointF(clientRectangle.Right - atSize.Width - 7, textSize.Height / 2 - 7));
+            graphics.DrawString(powerSets, HeaderFont, foreground, new PointF(clientRectangle.Right - psSize.Width - 7, textSize.Height + 7));
+
+
+            // Draw Separator
+            var sepY = textSize.Height * 3 - 15;
+            using var separatorPen = new Pen(outline, 2);
+            graphics.DrawLine(separatorPen, 0, sepY, tmp.Width, sepY);
+
+            // Insert Stats
+            var statData = Helpers.GeneratedStatData(true);
+            var rect = new Rectangle(10, (int)sepY + 4, tmp.Width - 7, tmp.Height - ((int)sepY + 4));
+            const float columnWidth = 125f;
+            const float columnHeight = 24f;
+            var columnSpacing = (rect.Width - columnWidth * 5f) / 4f;
+            const int rowSpacing = 1;
+
+            for (var cIndex = 0; cIndex < statData.Count; cIndex++)
+            {
+                using var statOutPen = new Pen(Color.Black, 3) { LineJoin = LineJoin.Round };
+                using var headerFormat = new StringFormat
+                {
+                    Alignment = StringAlignment.Center,
+                    LineAlignment = StringAlignment.Near,
+                    Trimming = StringTrimming.None
+                };
+                var stat = statData.ElementAt(cIndex);
+                var headerRect = new Rectangle((int)(rect.Left + columnSpacing * cIndex + columnWidth * cIndex) - 8, rect.Top + 7, (int)columnWidth, rect.Height);
+                using var headerBrush = stat.Key switch
+                {
+                    "Defense" => BrushFromHex("#b877dd"),
+                    "Resistance" => BrushFromHex("#e8a080"),
+                    "Sustain" => BrushFromHex("#65d6bf"),
+                    "Offense" => BrushFromHex("#d87474"),
+                    "Debuff Resist" => BrushFromHex("#d7c574"),
+                    _ => new SolidBrush(Color.WhiteSmoke)
+                };
+                using var headerPath = new GraphicsPath();
+                headerPath.AddString(stat.Key, StatHeaderFont.FontFamily, (int)StatHeaderFont.Style, StatHeaderFont.Size + 3f, headerRect, headerFormat);
+                graphics.DrawPath(statOutPen, headerPath);
+                graphics.FillPath(headerBrush, headerPath);
+
+                for (var rIndex = 0; rIndex < stat.Value.Count; rIndex++)
+                {
+                    var point = new Point((int)(rect.Left + columnSpacing * cIndex + columnWidth * cIndex), (int)(headerRect.Top + rowSpacing * rIndex + columnHeight * rIndex));
+                    using var statBrush = BrushFromHex("#ffffff");
+                    var statRect = new Rectangle(point.X -4, point.Y + 24, (int)columnWidth, (int)columnHeight);
+                    using var statPath = new GraphicsPath();
+                    statPath.AddString($"{stat.Value[rIndex].Type}: ", StatFont.FontFamily, (int)StatFont.Style, StatFont.Size + 4f, statRect, null);
+                    graphics.DrawPath(statOutPen, statPath);
+                    graphics.FillPath(statBrush, statPath);
+                    var typeSize = graphics.MeasureString(stat.Value[rIndex].Type, StatFont);
+                    using var valueBrush = BrushFromHex("#a1d96a");
+                    statRect = new Rectangle((int)(statRect.Left + typeSize.Width), statRect.Top, (int)(statRect.Width - typeSize.Width - 2), statRect.Height);
+                    using var valPath = new GraphicsPath();
+                    using var valueFormat = new StringFormat
+                    {
+                        Alignment = StringAlignment.Far,
+                        LineAlignment = StringAlignment.Near,
+                        Trimming = StringTrimming.None
+                    };
+                    valPath.AddString($"{stat.Value[rIndex].Percentage}", StatFont.FontFamily, (int)StatFont.Style, StatFont.Size + 4f, statRect, valueFormat);
+                    graphics.DrawPath(statOutPen, valPath);
+                    graphics.FillPath(valueBrush, valPath);
+                }
+            }
+
+            // Insert App Version
+            var versionString = $"This build graphic was created with {MidsContext.AppName} v{MidsContext.DisplayVersion}";
+            var dbVersionString = $"Using the {DatabaseAPI.DatabaseName} database v{DatabaseAPI.Database.Version}";
+            var verMeasure = graphics.MeasureString(versionString, FooterFont);
+            var dbVerMeasure = graphics.MeasureString(dbVersionString, FooterFont);
+            graphics.DrawString(versionString, FooterFont, foreground, new PointF(tmp.Width - verMeasure.Width - 7f, tmp.Height - verMeasure.Height - dbVerMeasure.Height - 7));
+            graphics.DrawString(dbVersionString, FooterFont, foreground, new PointF(tmp.Width - dbVerMeasure.Width - 7f, tmp.Height - dbVerMeasure.Height - 7));
+
+            // Save to stream
+            tmp.Save(stream, ImageFormat.Png);
+            var imageBytes = stream.ToArray();
+
+            return imageBytes;
+        }
+
+        private static SolidBrush BrushFromHex(string hex)
+        {
+            var converter = new ColorConverter();
+            return new SolidBrush((Color)(converter.ConvertFromString(hex) ?? Color.WhiteSmoke));
+        }
+
+    }
+}

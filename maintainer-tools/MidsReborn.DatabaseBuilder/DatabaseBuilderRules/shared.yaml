@@ -1,0 +1,8 @@
+schema_version: 4
+scope: shared
+provider_facts:
+  fixed_power_slot_grants: []
+planner_overrides: []
+legacy_compatibility: {}
+waivers: []
+planner_state_families: []

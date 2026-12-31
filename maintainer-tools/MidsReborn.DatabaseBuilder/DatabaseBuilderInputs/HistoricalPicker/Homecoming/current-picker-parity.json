@@ -1,0 +1,4770 @@
+[
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Born_In_Battle",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Born_In_Battle",
+    "surface": "accolade",
+    "order": 0,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Demonic_Aura",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Demonic_Aura",
+    "surface": "accolade",
+    "order": 1,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Eye_of_the_Magus",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Eye_of_the_Magus",
+    "surface": "accolade",
+    "order": 2,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Force_of_Nature",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Force_of_Nature",
+    "surface": "accolade",
+    "order": 3,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve",
+    "surface": "accolade",
+    "order": 4,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones",
+    "surface": "accolade",
+    "order": 5,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.High_Pain_Threshold",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.High_Pain_Threshold",
+    "surface": "accolade",
+    "order": 6,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Invader",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Invader",
+    "surface": "accolade",
+    "order": 7,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Iron_Man",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Iron_Man",
+    "surface": "accolade",
+    "order": 8,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Labyrinth_Conqueror",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Labyrinth_Conqueror",
+    "surface": "accolade",
+    "order": 9,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Marshall",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Marshall",
+    "surface": "accolade",
+    "order": 10,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Mazebreaker",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Mazebreaker",
+    "surface": "accolade",
+    "order": 11,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Megalomaniac",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Megalomaniac",
+    "surface": "accolade",
+    "order": 12,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Portal_Jockey",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Portal_Jockey",
+    "surface": "accolade",
+    "order": 13,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.RIWE_Accolade_Power",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.RIWE_Accolade_Power",
+    "surface": "accolade",
+    "order": 14,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.SFC_Accolade_Power",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.SFC_Accolade_Power",
+    "surface": "accolade",
+    "order": 15,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Super_Patriot",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Super_Patriot",
+    "surface": "accolade",
+    "order": 16,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Task_Force_Commander",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Task_Force_Commander",
+    "surface": "accolade",
+    "order": 17,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.The_Atlas_Medallion",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.The_Atlas_Medallion",
+    "surface": "accolade",
+    "order": 18,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "accolade:Temporary_Powers.Accolades.Vanguard_Medal",
+    "proposedTargetKey": "power:Temporary_Powers.Accolades.Vanguard_Medal",
+    "surface": "accolade",
+    "order": 19,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Combat_Shield",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Combat_Shield",
+    "surface": "day_job",
+    "order": 0,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Greater",
+    "surface": "day_job",
+    "order": 1,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Lesser",
+    "surface": "day_job",
+    "order": 2,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Greater",
+    "surface": "day_job",
+    "order": 3,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Lesser",
+    "surface": "day_job",
+    "order": 4,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Greater",
+    "surface": "day_job",
+    "order": 5,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Lesser",
+    "surface": "day_job",
+    "order": 6,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Greater",
+    "surface": "day_job",
+    "order": 7,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Lesser",
+    "surface": "day_job",
+    "order": 8,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Greater",
+    "surface": "day_job",
+    "order": 9,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Lesser",
+    "surface": "day_job",
+    "order": 10,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Greater",
+    "surface": "day_job",
+    "order": 11,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Lesser",
+    "surface": "day_job",
+    "order": 12,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Greater",
+    "surface": "day_job",
+    "order": 13,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Lesser",
+    "surface": "day_job",
+    "order": 14,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Pilot_Greater",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Pilot_Greater",
+    "surface": "day_job",
+    "order": 15,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Pilot_Lesser",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Pilot_Lesser",
+    "surface": "day_job",
+    "order": 16,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Time_Traveler",
+    "proposedTargetKey": "power:Temporary_Powers.Day_Job_Powers.Time_Traveler",
+    "surface": "day_job",
+    "order": 17,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Boost",
+    "surface": "incarnate",
+    "order": 0,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Core_Boost",
+    "surface": "incarnate",
+    "order": 1,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Core_Paragon",
+    "surface": "incarnate",
+    "order": 2,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 3,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 4,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Radial_Boost",
+    "surface": "incarnate",
+    "order": 5,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 6,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 7,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Agility_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 8,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Boost",
+    "surface": "incarnate",
+    "order": 9,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Core_Boost",
+    "surface": "incarnate",
+    "order": 10,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Core_Paragon",
+    "surface": "incarnate",
+    "order": 11,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 12,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 13,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Radial_Boost",
+    "surface": "incarnate",
+    "order": 14,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 15,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 16,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Cardiac_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 17,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Boost",
+    "surface": "incarnate",
+    "order": 18,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Core_Boost",
+    "surface": "incarnate",
+    "order": 19,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Core_Paragon",
+    "surface": "incarnate",
+    "order": 20,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 21,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 22,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Radial_Boost",
+    "surface": "incarnate",
+    "order": 23,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 24,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 25,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Intuition_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 26,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Boost",
+    "surface": "incarnate",
+    "order": 27,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Core_Boost",
+    "surface": "incarnate",
+    "order": 28,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Core_Paragon",
+    "surface": "incarnate",
+    "order": 29,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 30,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 31,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Radial_Boost",
+    "surface": "incarnate",
+    "order": 32,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 33,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 34,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Musculature_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 35,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Boost",
+    "surface": "incarnate",
+    "order": 36,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Core_Boost",
+    "surface": "incarnate",
+    "order": 37,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Core_Paragon",
+    "surface": "incarnate",
+    "order": 38,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 39,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 40,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Radial_Boost",
+    "surface": "incarnate",
+    "order": 41,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 42,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 43,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Nerve_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 44,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Boost",
+    "surface": "incarnate",
+    "order": 45,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Core_Boost",
+    "surface": "incarnate",
+    "order": 46,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Core_Paragon",
+    "surface": "incarnate",
+    "order": 47,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 48,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 49,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Radial_Boost",
+    "surface": "incarnate",
+    "order": 50,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 51,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 52,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Resilient_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 53,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Boost",
+    "surface": "incarnate",
+    "order": 54,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Core_Boost",
+    "surface": "incarnate",
+    "order": 55,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Core_Paragon",
+    "surface": "incarnate",
+    "order": 56,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 57,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 58,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Radial_Boost",
+    "surface": "incarnate",
+    "order": 59,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 60,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 61,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Spiritual_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 62,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Boost",
+    "surface": "incarnate",
+    "order": 63,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Core_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Core_Boost",
+    "surface": "incarnate",
+    "order": 64,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Core_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Core_Paragon",
+    "surface": "incarnate",
+    "order": 65,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Partial_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Partial_Core_Revamp",
+    "surface": "incarnate",
+    "order": 66,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Partial_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Partial_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 67,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Radial_Boost",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Radial_Boost",
+    "surface": "incarnate",
+    "order": 68,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Radial_Paragon",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Radial_Paragon",
+    "surface": "incarnate",
+    "order": 69,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Total_Core_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Total_Core_Revamp",
+    "surface": "incarnate",
+    "order": 70,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Total_Radial_Revamp",
+    "proposedTargetKey": "power:Incarnate.Alpha.Vigor_Total_Radial_Revamp",
+    "surface": "incarnate",
+    "order": 71,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Core_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Core_Epiphany",
+    "surface": "incarnate",
+    "order": 72,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Core_Invocation",
+    "surface": "incarnate",
+    "order": 73,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Invocation",
+    "surface": "incarnate",
+    "order": 74,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Partial_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Partial_Core_Invocation",
+    "surface": "incarnate",
+    "order": 75,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Partial_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Partial_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 76,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Radial_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Radial_Epiphany",
+    "surface": "incarnate",
+    "order": 77,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 78,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Total_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Total_Core_Invocation",
+    "surface": "incarnate",
+    "order": 79,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Total_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Ageless_Total_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 80,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Core_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Core_Epiphany",
+    "surface": "incarnate",
+    "order": 81,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Core_Invocation",
+    "surface": "incarnate",
+    "order": 82,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Invocation",
+    "surface": "incarnate",
+    "order": 83,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Partial_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Partial_Core_Invocation",
+    "surface": "incarnate",
+    "order": 84,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Partial_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Partial_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 85,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Radial_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Radial_Epiphany",
+    "surface": "incarnate",
+    "order": 86,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 87,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Total_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Total_Core_Invocation",
+    "surface": "incarnate",
+    "order": 88,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Total_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Barrier_Total_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 89,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Core_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Core_Epiphany",
+    "surface": "incarnate",
+    "order": 90,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Core_Invocation",
+    "surface": "incarnate",
+    "order": 91,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Invocation",
+    "surface": "incarnate",
+    "order": 92,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Partial_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Partial_Core_Invocation",
+    "surface": "incarnate",
+    "order": 93,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Partial_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Partial_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 94,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Radial_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Radial_Epiphany",
+    "surface": "incarnate",
+    "order": 95,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 96,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Total_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Total_Core_Invocation",
+    "surface": "incarnate",
+    "order": 97,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Total_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Clarion_Total_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 98,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Core_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Core_Epiphany",
+    "surface": "incarnate",
+    "order": 99,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Core_Invocation",
+    "surface": "incarnate",
+    "order": 100,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Invocation",
+    "surface": "incarnate",
+    "order": 101,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Partial_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Partial_Core_Invocation",
+    "surface": "incarnate",
+    "order": 102,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Partial_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Partial_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 103,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Radial_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Radial_Epiphany",
+    "surface": "incarnate",
+    "order": 104,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 105,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Total_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Total_Core_Invocation",
+    "surface": "incarnate",
+    "order": 106,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Total_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Incandescence_Total_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 107,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Core_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Core_Epiphany",
+    "surface": "incarnate",
+    "order": 108,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Core_Invocation",
+    "surface": "incarnate",
+    "order": 109,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Invocation",
+    "surface": "incarnate",
+    "order": 110,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Partial_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Partial_Core_Invocation",
+    "surface": "incarnate",
+    "order": 111,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Partial_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Partial_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 112,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Radial_Epiphany",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Radial_Epiphany",
+    "surface": "incarnate",
+    "order": 113,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 114,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Total_Core_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Total_Core_Invocation",
+    "surface": "incarnate",
+    "order": 115,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Total_Radial_Invocation",
+    "proposedTargetKey": "power:Incarnate.Destiny.Rebirth_Total_Radial_Invocation",
+    "surface": "incarnate",
+    "order": 116,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Core_Embodiment",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Core_Embodiment",
+    "surface": "incarnate",
+    "order": 117,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Core_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Core_Genome",
+    "surface": "incarnate",
+    "order": 118,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Genome",
+    "surface": "incarnate",
+    "order": 119,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Partial_Core_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Partial_Core_Graft",
+    "surface": "incarnate",
+    "order": 120,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Partial_Radial_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Partial_Radial_Graft",
+    "surface": "incarnate",
+    "order": 121,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Radial_Embodiment",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Radial_Embodiment",
+    "surface": "incarnate",
+    "order": 122,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Radial_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Radial_Genome",
+    "surface": "incarnate",
+    "order": 123,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Total_Core_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Total_Core_Graft",
+    "surface": "incarnate",
+    "order": 124,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Total_Radial_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Assault_Total_Radial_Graft",
+    "surface": "incarnate",
+    "order": 125,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Core_Embodiment",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Core_Embodiment",
+    "surface": "incarnate",
+    "order": 126,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Core_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Core_Genome",
+    "surface": "incarnate",
+    "order": 127,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Genome",
+    "surface": "incarnate",
+    "order": 128,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Partial_Core_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Partial_Core_Graft",
+    "surface": "incarnate",
+    "order": 129,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Partial_Radial_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Partial_Radial_Graft",
+    "surface": "incarnate",
+    "order": 130,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Radial_Embodiment",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Radial_Embodiment",
+    "surface": "incarnate",
+    "order": 131,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Radial_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Radial_Genome",
+    "surface": "incarnate",
+    "order": 132,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Total_Core_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Total_Core_Graft",
+    "surface": "incarnate",
+    "order": 133,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Total_Radial_Graft",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Control_Total_Radial_Graft",
+    "surface": "incarnate",
+    "order": 134,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_1",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_1",
+    "surface": "incarnate",
+    "order": 135,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_2",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_2",
+    "surface": "incarnate",
+    "order": 136,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_3",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_3",
+    "surface": "incarnate",
+    "order": 137,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_4",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_4",
+    "surface": "incarnate",
+    "order": 138,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_5",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_5",
+    "surface": "incarnate",
+    "order": 139,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_6",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_6",
+    "surface": "incarnate",
+    "order": 140,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_7",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_7",
+    "surface": "incarnate",
+    "order": 141,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_8",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_8",
+    "surface": "incarnate",
+    "order": 142,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_9",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Melee_Genome_9",
+    "surface": "incarnate",
+    "order": 143,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome",
+    "surface": "incarnate",
+    "order": 144,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_2",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_2",
+    "surface": "incarnate",
+    "order": 145,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_3",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_3",
+    "surface": "incarnate",
+    "order": 146,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_4",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_4",
+    "surface": "incarnate",
+    "order": 147,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_5",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_5",
+    "surface": "incarnate",
+    "order": 148,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_6",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_6",
+    "surface": "incarnate",
+    "order": 149,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_7",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_7",
+    "surface": "incarnate",
+    "order": 150,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_8",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_8",
+    "surface": "incarnate",
+    "order": 151,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_9",
+    "proposedTargetKey": "power:Incarnate.Hybrid.Support_Genome_9",
+    "surface": "incarnate",
+    "order": 152,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 153,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Core_Interface",
+    "surface": "incarnate",
+    "order": 154,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Interface",
+    "surface": "incarnate",
+    "order": 155,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 156,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 157,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 158,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Radial_Interface",
+    "surface": "incarnate",
+    "order": 159,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 160,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Cognitive_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 161,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 162,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Core_Interface",
+    "surface": "incarnate",
+    "order": 163,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Interface",
+    "surface": "incarnate",
+    "order": 164,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 165,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 166,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 167,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Radial_Interface",
+    "surface": "incarnate",
+    "order": 168,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 169,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Degenerative_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 170,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 171,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Core_Interface",
+    "surface": "incarnate",
+    "order": 172,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Interface",
+    "surface": "incarnate",
+    "order": 173,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 174,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 175,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 176,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Radial_Interface",
+    "surface": "incarnate",
+    "order": 177,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 178,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Diamagnetic_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 179,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 180,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Core_Interface",
+    "surface": "incarnate",
+    "order": 181,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Interface",
+    "surface": "incarnate",
+    "order": 182,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 183,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 184,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 185,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Radial_Interface",
+    "surface": "incarnate",
+    "order": 186,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 187,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Gravitic_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 188,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 189,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Core_Interface",
+    "surface": "incarnate",
+    "order": 190,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Interface",
+    "surface": "incarnate",
+    "order": 191,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 192,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 193,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 194,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Radial_Interface",
+    "surface": "incarnate",
+    "order": 195,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 196,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Paralytic_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 197,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 198,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Core_Interface",
+    "surface": "incarnate",
+    "order": 199,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Interface",
+    "surface": "incarnate",
+    "order": 200,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 201,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 202,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 203,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Radial_Interface",
+    "surface": "incarnate",
+    "order": 204,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 205,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Preemptive_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 206,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 207,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Core_Interface",
+    "surface": "incarnate",
+    "order": 208,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Interface",
+    "surface": "incarnate",
+    "order": 209,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 210,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 211,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 212,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Radial_Interface",
+    "surface": "incarnate",
+    "order": 213,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 214,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Reactive_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 215,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Core_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Core_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 216,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Core_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Core_Interface",
+    "surface": "incarnate",
+    "order": 217,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Interface",
+    "surface": "incarnate",
+    "order": 218,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Partial_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Partial_Core_Conversion",
+    "surface": "incarnate",
+    "order": 219,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Partial_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Partial_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 220,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Radial_Flawless_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Radial_Flawless_Interface",
+    "surface": "incarnate",
+    "order": 221,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Radial_Interface",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Radial_Interface",
+    "surface": "incarnate",
+    "order": 222,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Total_Core_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Total_Core_Conversion",
+    "surface": "incarnate",
+    "order": 223,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Total_Radial_Conversion",
+    "proposedTargetKey": "power:Incarnate.Interface.Spectral_Total_Radial_Conversion",
+    "surface": "incarnate",
+    "order": 224,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Core_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Core_Final_Judgement",
+    "surface": "incarnate",
+    "order": 225,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Core_Judgement",
+    "surface": "incarnate",
+    "order": 226,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Judgement",
+    "surface": "incarnate",
+    "order": 227,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Partial_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Partial_Core_Judgement",
+    "surface": "incarnate",
+    "order": 228,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Partial_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Partial_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 229,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Radial_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Radial_Final_Judgement",
+    "surface": "incarnate",
+    "order": 230,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 231,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Total_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Total_Core_Judgement",
+    "surface": "incarnate",
+    "order": 232,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Total_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Cryonic_Total_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 233,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Core_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Core_Final_Judgement",
+    "surface": "incarnate",
+    "order": 234,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Core_Judgement",
+    "surface": "incarnate",
+    "order": 235,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Judgement",
+    "surface": "incarnate",
+    "order": 236,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Partial_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Partial_Core_Judgement",
+    "surface": "incarnate",
+    "order": 237,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Partial_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Partial_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 238,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Radial_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Radial_Final_Judgement",
+    "surface": "incarnate",
+    "order": 239,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 240,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Total_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Total_Core_Judgement",
+    "surface": "incarnate",
+    "order": 241,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Total_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Ion_Total_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 242,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Core_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Core_Final_Judgement",
+    "surface": "incarnate",
+    "order": 243,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Core_Judgement",
+    "surface": "incarnate",
+    "order": 244,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Judgement",
+    "surface": "incarnate",
+    "order": 245,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Partial_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Partial_Core_Judgement",
+    "surface": "incarnate",
+    "order": 246,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Partial_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Partial_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 247,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Radial_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Radial_Final_Judgement",
+    "surface": "incarnate",
+    "order": 248,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 249,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Total_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Total_Core_Judgement",
+    "surface": "incarnate",
+    "order": 250,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Total_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Mighty_Total_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 251,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Core_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Core_Final_Judgement",
+    "surface": "incarnate",
+    "order": 252,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Core_Judgement",
+    "surface": "incarnate",
+    "order": 253,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Judgement",
+    "surface": "incarnate",
+    "order": 254,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Partial_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Partial_Core_Judgement",
+    "surface": "incarnate",
+    "order": 255,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Partial_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Partial_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 256,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Radial_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Radial_Final_Judgement",
+    "surface": "incarnate",
+    "order": 257,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 258,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Total_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Total_Core_Judgement",
+    "surface": "incarnate",
+    "order": 259,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Total_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Pyronic_Total_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 260,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Core_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Core_Final_Judgement",
+    "surface": "incarnate",
+    "order": 261,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Core_Judgement",
+    "surface": "incarnate",
+    "order": 262,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Judgement",
+    "surface": "incarnate",
+    "order": 263,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Partial_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Partial_Core_Judgement",
+    "surface": "incarnate",
+    "order": 264,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Partial_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Partial_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 265,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Radial_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Radial_Final_Judgement",
+    "surface": "incarnate",
+    "order": 266,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 267,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Total_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Total_Core_Judgement",
+    "surface": "incarnate",
+    "order": 268,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Total_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Void_Total_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 269,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Core_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Core_Final_Judgement",
+    "surface": "incarnate",
+    "order": 270,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Core_Judgement",
+    "surface": "incarnate",
+    "order": 271,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Judgement",
+    "surface": "incarnate",
+    "order": 272,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Partial_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Partial_Core_Judgement",
+    "surface": "incarnate",
+    "order": 273,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Partial_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Partial_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 274,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Radial_Final_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Radial_Final_Judgement",
+    "surface": "incarnate",
+    "order": 275,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 276,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Total_Core_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Total_Core_Judgement",
+    "surface": "incarnate",
+    "order": 277,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Total_Radial_Judgement",
+    "proposedTargetKey": "power:Incarnate.Judgement.Vorpal_Total_Radial_Judgement",
+    "surface": "incarnate",
+    "order": 278,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Ally",
+    "surface": "incarnate",
+    "order": 279,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Core_Ally",
+    "surface": "incarnate",
+    "order": 280,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 281,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 282,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 283,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Radial_Ally",
+    "surface": "incarnate",
+    "order": 284,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 285,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 286,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Arachnos_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 287,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Ally",
+    "surface": "incarnate",
+    "order": 288,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Core_Ally",
+    "surface": "incarnate",
+    "order": 289,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 290,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 291,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 292,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Radial_Ally",
+    "surface": "incarnate",
+    "order": 293,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 294,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 295,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Banished_Pantheon_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 296,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Ally",
+    "surface": "incarnate",
+    "order": 297,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Core_Ally",
+    "surface": "incarnate",
+    "order": 298,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 299,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 300,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 301,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Radial_Ally",
+    "surface": "incarnate",
+    "order": 302,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 303,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 304,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Carnival_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 305,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Ally",
+    "surface": "incarnate",
+    "order": 306,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Core_Ally",
+    "surface": "incarnate",
+    "order": 307,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 308,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 309,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 310,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Radial_Ally",
+    "surface": "incarnate",
+    "order": 311,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 312,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 313,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Cimeroran_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 314,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Ally",
+    "surface": "incarnate",
+    "order": 315,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Core_Ally",
+    "surface": "incarnate",
+    "order": 316,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 317,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 318,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 319,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Radial_Ally",
+    "surface": "incarnate",
+    "order": 320,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 321,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 322,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Clockwork_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 323,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Ally",
+    "surface": "incarnate",
+    "order": 324,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Core_Ally",
+    "surface": "incarnate",
+    "order": 325,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 326,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 327,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 328,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Radial_Ally",
+    "surface": "incarnate",
+    "order": 329,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 330,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 331,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Demons_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 332,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Ally",
+    "surface": "incarnate",
+    "order": 333,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Core_Ally",
+    "surface": "incarnate",
+    "order": 334,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 335,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 336,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 337,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Radial_Ally",
+    "surface": "incarnate",
+    "order": 338,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 339,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 340,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.IDF_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 341,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Ally",
+    "surface": "incarnate",
+    "order": 342,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Core_Ally",
+    "surface": "incarnate",
+    "order": 343,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 344,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 345,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 346,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Radial_Ally",
+    "surface": "incarnate",
+    "order": 347,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 348,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 349,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 350,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Ally",
+    "surface": "incarnate",
+    "order": 351,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Core_Ally",
+    "surface": "incarnate",
+    "order": 352,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 353,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 354,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 355,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Radial_Ally",
+    "surface": "incarnate",
+    "order": 356,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 357,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 358,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Longbow_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 359,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Ally",
+    "surface": "incarnate",
+    "order": 360,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Core_Ally",
+    "surface": "incarnate",
+    "order": 361,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 362,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 363,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 364,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Radial_Ally",
+    "surface": "incarnate",
+    "order": 365,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 366,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 367,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Nemesis_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 368,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Ally",
+    "surface": "incarnate",
+    "order": 369,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Core_Ally",
+    "surface": "incarnate",
+    "order": 370,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 371,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 372,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 373,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Radial_Ally",
+    "surface": "incarnate",
+    "order": 374,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 375,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 376,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Phantom_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 377,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Ally",
+    "surface": "incarnate",
+    "order": 378,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Core_Ally",
+    "surface": "incarnate",
+    "order": 379,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 380,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 381,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 382,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Radial_Ally",
+    "surface": "incarnate",
+    "order": 383,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 384,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 385,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Polar_Lights_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 386,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Ally",
+    "surface": "incarnate",
+    "order": 387,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Core_Ally",
+    "surface": "incarnate",
+    "order": 388,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 389,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 390,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 391,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Radial_Ally",
+    "surface": "incarnate",
+    "order": 392,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 393,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 394,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rikti_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 395,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Ally",
+    "surface": "incarnate",
+    "order": 396,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Core_Ally",
+    "surface": "incarnate",
+    "order": 397,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 398,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 399,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 400,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Radial_Ally",
+    "surface": "incarnate",
+    "order": 401,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 402,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 403,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Robotic_Drones_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 404,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Ally",
+    "surface": "incarnate",
+    "order": 405,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Core_Ally",
+    "surface": "incarnate",
+    "order": 406,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 407,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 408,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 409,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Radial_Ally",
+    "surface": "incarnate",
+    "order": 410,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 411,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 412,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Rularuu_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 413,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Ally",
+    "surface": "incarnate",
+    "order": 414,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Core_Ally",
+    "surface": "incarnate",
+    "order": 415,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 416,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 417,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 418,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Radial_Ally",
+    "surface": "incarnate",
+    "order": 419,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 420,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 421,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Seers_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 422,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Ally",
+    "surface": "incarnate",
+    "order": 423,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Core_Ally",
+    "surface": "incarnate",
+    "order": 424,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 425,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 426,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 427,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Radial_Ally",
+    "surface": "incarnate",
+    "order": 428,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 429,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 430,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Storm_Elemental_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 431,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Ally",
+    "surface": "incarnate",
+    "order": 432,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Core_Ally",
+    "surface": "incarnate",
+    "order": 433,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 434,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 435,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 436,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Radial_Ally",
+    "surface": "incarnate",
+    "order": 437,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 438,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 439,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 440,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Ally",
+    "surface": "incarnate",
+    "order": 441,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Core_Ally",
+    "surface": "incarnate",
+    "order": 442,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 443,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 444,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 445,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Radial_Ally",
+    "surface": "incarnate",
+    "order": 446,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 447,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 448,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Tsoo_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 449,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Ally",
+    "surface": "incarnate",
+    "order": 450,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Core_Ally",
+    "surface": "incarnate",
+    "order": 451,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 452,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 453,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 454,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Radial_Ally",
+    "surface": "incarnate",
+    "order": 455,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 456,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 457,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Vanguard_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 458,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Ally",
+    "surface": "incarnate",
+    "order": 459,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Core_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Core_Ally",
+    "surface": "incarnate",
+    "order": 460,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Core_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Core_Superior_Ally",
+    "surface": "incarnate",
+    "order": 461,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Partial_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Partial_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 462,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Partial_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Partial_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 463,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Radial_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Radial_Ally",
+    "surface": "incarnate",
+    "order": 464,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Radial_Superior_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Radial_Superior_Ally",
+    "surface": "incarnate",
+    "order": 465,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Total_Core_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Total_Core_Improved_Ally",
+    "surface": "incarnate",
+    "order": 466,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Total_Radial_Improved_Ally",
+    "proposedTargetKey": "power:Incarnate.Lore.Warworks_Total_Radial_Improved_Ally",
+    "surface": "incarnate",
+    "order": 467,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_BlueWisp_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_BlueWisp_Pet",
+    "surface": "prestige",
+    "order": 0,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_DarkFairy_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_DarkFairy_Pet",
+    "surface": "prestige",
+    "order": 1,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_Fairy_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_Fairy_Pet",
+    "surface": "prestige",
+    "order": 2,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_PowerDrone_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_PowerDrone_Pet",
+    "surface": "prestige",
+    "order": 3,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_PowerOscillator_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_PowerOscillator_Pet",
+    "surface": "prestige",
+    "order": 4,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_RedWisp_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_RedWisp_Pet",
+    "surface": "prestige",
+    "order": 5,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_ShieldDrone_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_ShieldDrone_Pet",
+    "surface": "prestige",
+    "order": 6,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet",
+    "proposedTargetKey": "power:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet",
+    "surface": "prestige",
+    "order": 7,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Charm",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.Brawl_Charm",
+    "surface": "prestige",
+    "order": 8,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Knives",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.Brawl_Knives",
+    "surface": "prestige",
+    "order": 9,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Mutagen",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.Brawl_Mutagen",
+    "surface": "prestige",
+    "order": 10,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Taser",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.Brawl_Taser",
+    "surface": "prestige",
+    "order": 11,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Tranq",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.Brawl_Tranq",
+    "surface": "prestige",
+    "order": 12,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand",
+    "surface": "prestige",
+    "order": 13,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand_54",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand_54",
+    "surface": "prestige",
+    "order": 14,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff",
+    "surface": "prestige",
+    "order": 15,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff_54",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff_54",
+    "surface": "prestige",
+    "order": 16,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Sands_of_Mu",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Sands_of_Mu",
+    "surface": "prestige",
+    "order": 17,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Undead_Slaying_Axe",
+    "proposedTargetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Undead_Slaying_Axe",
+    "surface": "prestige",
+    "order": 18,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_BestBuy_Sprintp",
+    "proposedTargetKey": "power:Prestige.Prestige_Sprints.prestige_BestBuy_Sprintp",
+    "surface": "prestige",
+    "order": 19,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_DVD_Glidep",
+    "proposedTargetKey": "power:Prestige.Prestige_Sprints.prestige_DVD_Glidep",
+    "surface": "prestige",
+    "order": 20,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_EB_Sprintp",
+    "proposedTargetKey": "power:Prestige.Prestige_Sprints.prestige_EB_Sprintp",
+    "surface": "prestige",
+    "order": 21,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_Gamestop_Sprintp",
+    "proposedTargetKey": "power:Prestige.Prestige_Sprints.prestige_Gamestop_Sprintp",
+    "surface": "prestige",
+    "order": 22,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_generic_Sprintp",
+    "proposedTargetKey": "power:Prestige.Prestige_Sprints.prestige_generic_Sprintp",
+    "surface": "prestige",
+    "order": 23,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_preorder_Sprintp",
+    "proposedTargetKey": "power:Prestige.Prestige_Sprints.prestige_preorder_Sprintp",
+    "surface": "prestige",
+    "order": 24,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power",
+    "surface": "prestige",
+    "order": 25,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power",
+    "surface": "prestige",
+    "order": 26,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Hover_Board",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Alt_Hover_Board",
+    "surface": "prestige",
+    "order": 27,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Magic_Carpet",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Alt_Magic_Carpet",
+    "surface": "prestige",
+    "order": 28,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Panther_Travel_Power",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Alt_Panther_Travel_Power",
+    "surface": "prestige",
+    "order": 29,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Void_Skiff",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Alt_Void_Skiff",
+    "surface": "prestige",
+    "order": 30,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Athletic_Run",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Prestige_Athletic_Run",
+    "surface": "prestige",
+    "order": 31,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Beast_Run",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Prestige_Beast_Run",
+    "surface": "prestige",
+    "order": 32,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp",
+    "surface": "prestige",
+    "order": 33,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Ninja_Run",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Prestige_Ninja_Run",
+    "surface": "prestige",
+    "order": 34,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Steam_Jump",
+    "proposedTargetKey": "power:Prestige.Prestige_Travel.Prestige_Steam_Jump",
+    "surface": "prestige",
+    "order": 35,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Utility.Mystic_Fortune",
+    "proposedTargetKey": "power:Prestige.Prestige_Utility.Mystic_Fortune",
+    "surface": "prestige",
+    "order": 36,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Utility.Renewal_of_Light",
+    "proposedTargetKey": "power:Prestige.Prestige_Utility.Renewal_of_Light",
+    "surface": "prestige",
+    "order": 37,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Utility.Secondary_Mutation",
+    "proposedTargetKey": "power:Prestige.Prestige_Utility.Secondary_Mutation",
+    "surface": "prestige",
+    "order": 38,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "prestige:Prestige.Prestige_Utility.Shadowy_Presence",
+    "proposedTargetKey": "power:Prestige.Prestige_Utility.Shadowy_Presence",
+    "surface": "prestige",
+    "order": 39,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Alt_Endurance_Discount_Auto",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Alt_Endurance_Discount_Auto",
+    "surface": "temporary",
+    "order": 0,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour",
+    "surface": "temporary",
+    "order": 1,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour",
+    "surface": "temporary",
+    "order": 2,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Anger_Monument",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Anger_Monument",
+    "surface": "temporary",
+    "order": 3,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield",
+    "surface": "temporary",
+    "order": 4,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Confusion_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Confusion_Resistance",
+    "surface": "temporary",
+    "order": 5,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Crey_Narcotic",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Crey_Narcotic",
+    "surface": "temporary",
+    "order": 6,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Cryonite_Armor",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Cryonite_Armor",
+    "surface": "temporary",
+    "order": 7,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience",
+    "surface": "temporary",
+    "order": 8,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Dimensional_Shield",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Dimensional_Shield",
+    "surface": "temporary",
+    "order": 9,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Disorient_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Disorient_Resistance",
+    "surface": "temporary",
+    "order": 10,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Endurance_Drain_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Endurance_Drain_Resistance",
+    "surface": "temporary",
+    "order": 11,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Energy_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Energy_Resistance",
+    "surface": "temporary",
+    "order": 12,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Fear_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Fear_Resistance",
+    "surface": "temporary",
+    "order": 13,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Fire_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Fire_Resistance",
+    "surface": "temporary",
+    "order": 14,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower",
+    "surface": "temporary",
+    "order": 15,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental",
+    "surface": "temporary",
+    "order": 16,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Hold_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Hold_Resistance",
+    "surface": "temporary",
+    "order": 17,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Hummingbird_Pack",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Hummingbird_Pack",
+    "surface": "temporary",
+    "order": 18,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Immobilize_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Immobilize_Resistance",
+    "surface": "temporary",
+    "order": 19,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed",
+    "surface": "temporary",
+    "order": 20,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed",
+    "surface": "temporary",
+    "order": 21,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed",
+    "surface": "temporary",
+    "order": 22,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Perception",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Perception",
+    "surface": "temporary",
+    "order": 23,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Recovery",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Recovery",
+    "surface": "temporary",
+    "order": 24,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Run_Speed",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Run_Speed",
+    "surface": "temporary",
+    "order": 25,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Knockback_Increase",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Knockback_Increase",
+    "surface": "temporary",
+    "order": 26,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Knockback_Protection",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Knockback_Protection",
+    "surface": "temporary",
+    "order": 27,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Lethal_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Lethal_Resistance",
+    "surface": "temporary",
+    "order": 28,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Cryonite_Armor",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Cryonite_Armor",
+    "surface": "temporary",
+    "order": 29,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack",
+    "surface": "temporary",
+    "order": 30,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance",
+    "surface": "temporary",
+    "order": 31,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health",
+    "surface": "temporary",
+    "order": 32,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed",
+    "surface": "temporary",
+    "order": 33,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration",
+    "surface": "temporary",
+    "order": 34,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack",
+    "surface": "temporary",
+    "order": 35,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield",
+    "surface": "temporary",
+    "order": 36,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Raptor_Pack",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Raptor_Pack",
+    "surface": "temporary",
+    "order": 37,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.SC_Store_Cryonite_Armor",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.SC_Store_Cryonite_Armor",
+    "surface": "temporary",
+    "order": 38,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.SC_Store_Kinetic_Shield",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.SC_Store_Kinetic_Shield",
+    "surface": "temporary",
+    "order": 39,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.SC_Store_Raptor_Pack",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.SC_Store_Raptor_Pack",
+    "surface": "temporary",
+    "order": 40,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Sleep_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Sleep_Resistance",
+    "surface": "temporary",
+    "order": 41,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Slow_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Slow_Resistance",
+    "surface": "temporary",
+    "order": 42,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Smashing_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Smashing_Resistance",
+    "surface": "temporary",
+    "order": 43,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.The_Perfect_Eye",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.The_Perfect_Eye",
+    "surface": "temporary",
+    "order": 44,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.The_True_Furnace",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.The_True_Furnace",
+    "surface": "temporary",
+    "order": 45,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Toxic_Resistance",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Toxic_Resistance",
+    "surface": "temporary",
+    "order": 46,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Warburg_Biological",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Warburg_Biological",
+    "surface": "temporary",
+    "order": 47,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Wedding_Band",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Wedding_Band",
+    "surface": "temporary",
+    "order": 48,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  },
+  {
+    "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Wedding_Band_FB",
+    "proposedTargetKey": "power:Temporary_Powers.Temporary_Powers.Wedding_Band_FB",
+    "surface": "temporary",
+    "order": 49,
+    "status": "matched_exact",
+    "reason": "Exact current stable key exists."
+  }
+]

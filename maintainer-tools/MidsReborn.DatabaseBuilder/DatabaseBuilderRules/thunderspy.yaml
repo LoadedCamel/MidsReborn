@@ -1,0 +1,104 @@
+schema_version: 4
+scope: thunderspy
+provider_facts:
+  fixed_power_slot_grants: []
+planner_overrides:
+- id: planner-override:thunderspy:grant:swap-ammo
+  operation: patch
+  key: power:Inherent.Inherent.Swap_Ammo
+  expected_source_hash: b99f0d7bf06c1cf4fe65558b88bbf975f60e5c78af2f967af0a76f1ac571e197
+  properties:
+    planner_auto_grant_policy: after_required_powerset_choice
+    planner_auto_grant_requirements: ["powerset:Defender_Ranged.Dual_Pistols", "powerset:Blaster_Ranged.Dual_Pistols", "powerset:Corruptor_Ranged.Dual_Pistols", "powerset:Dominator_Assault.Dual_Pistols"]
+  reason: Source auto_issue and exact requires bind Swap_Ammo to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:chemical-ammunition
+  operation: patch
+  key: power:Inherent.Inherent.Chemical_Ammunition
+  expected_source_hash: b9b412341805f89a8430aaca5811e15577dd5f8bc87155ce61cc9a6676583807
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Swap_Ammo"]
+  reason: Source auto_issue and exact requires bind Chemical_Ammunition to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:cryo-ammunition
+  operation: patch
+  key: power:Inherent.Inherent.Cryo_Ammunition
+  expected_source_hash: aee06b813f4270f1d65e88e71779451f58b8c03ae31622206bfe60f4fcfd857e
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Swap_Ammo"]
+  reason: Source auto_issue and exact requires bind Cryo_Ammunition to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:incendiary-ammunition
+  operation: patch
+  key: power:Inherent.Inherent.Incendiary_Ammunition
+  expected_source_hash: d67864fe5d11c126569de194b1bfdc521e8ce1de2a4599d8f1d2de145ce05908
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Swap_Ammo"]
+  reason: Source auto_issue and exact requires bind Incendiary_Ammunition to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:evolution
+  operation: patch
+  key: power:Inherent.Inherent.Evolution
+  expected_source_hash: b7156f0d5ba3e5f183d78fa2bcccf0f5ec83946684eada83b7d432df15291e05
+  properties:
+    planner_auto_grant_policy: after_required_powerset_choice
+    planner_auto_grant_requirements: ["powerset:Stalker_Defense.Bio_Organic_Armor", "powerset:Tanker_Defense.Bio_Organic_Armor", "powerset:Scrapper_Defense.Bio_Organic_Armor", "powerset:Brute_Defense.Bio_Organic_Armor"]
+  reason: Source auto_issue and exact requires bind Evolution to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:defensive-adaptation
+  operation: patch
+  key: power:Inherent.Inherent.Defensive_Adaptation
+  expected_source_hash: 58c38af00d765c62c8b9f6cc7f5b976cef299f6e80ed67b6809daf53aa623fee
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Evolution"]
+  reason: Source auto_issue and exact requires bind Defensive_Adaptation to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:efficient-adaptation
+  operation: patch
+  key: power:Inherent.Inherent.Efficient_Adaptation
+  expected_source_hash: 5ae815c3e08d74fbb573926d3e437d04bf46d34476fd6c9c2ccdb9cce16d91eb
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Evolution"]
+  reason: Source auto_issue and exact requires bind Efficient_Adaptation to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:offensive-adaptation
+  operation: patch
+  key: power:Inherent.Inherent.Offensive_Adaptation
+  expected_source_hash: 8fff520da23c75adae96a486d9126278eb29defe6e07729242192e5993a23c86
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Evolution"]
+  reason: Source auto_issue and exact requires bind Offensive_Adaptation to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:staff-mastery
+  operation: patch
+  key: power:Inherent.Inherent.Staff_Mastery
+  expected_source_hash: 8e9a5984d2cab6467ebd8823b7bb1a9722c520e60e5f7cba1273976574f1c499
+  properties:
+    planner_auto_grant_policy: after_required_powerset_choice
+    planner_auto_grant_requirements: ["powerset:Defender_Ranged.Staff_Fighting", "powerset:Stalker_Melee.Staff_Fighting", "powerset:Tanker_Melee.Staff_Fighting", "powerset:Scrapper_Melee.Staff_Fighting", "powerset:Brute_Melee.Staff_Fighting"]
+  reason: Source auto_issue and exact requires bind Staff_Mastery to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:form-of-the-body
+  operation: patch
+  key: power:Inherent.Inherent.Form_of_the_Body
+  expected_source_hash: 966f00f1fbad05bb59abb9aa263189f127e75b49c2e98931830f0c1908785575
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Staff_Mastery"]
+  reason: Source auto_issue and exact requires bind Form_of_the_Body to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:form-of-the-mind
+  operation: patch
+  key: power:Inherent.Inherent.Form_of_the_Mind
+  expected_source_hash: 6ebdb54f84e488d8447d5f66fa856e564a1c11b6022e9304c5733565a4259cfc
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Staff_Mastery"]
+  reason: Source auto_issue and exact requires bind Form_of_the_Mind to its owning prerequisite; the parent help names the granted toggles.
+- id: planner-override:thunderspy:grant:form-of-the-soul
+  operation: patch
+  key: power:Inherent.Inherent.Form_of_the_Soul
+  expected_source_hash: 1ba9fef760518917747176cba61d4d0d6ca4fa2d5e572a813dcd9cdb9fbf2279
+  properties:
+    planner_auto_grant_policy: after_required_power
+    planner_auto_grant_requirements: ["power:Inherent.Inherent.Staff_Mastery"]
+  reason: Source auto_issue and exact requires bind Form_of_the_Soul to its owning prerequisite; the parent help names the granted toggles.
+legacy_compatibility: {}
+waivers: []
+planner_state_families: []

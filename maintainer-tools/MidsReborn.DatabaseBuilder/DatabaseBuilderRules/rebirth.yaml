@@ -1,0 +1,28 @@
+schema_version: 4
+scope: rebirth
+provider_facts:
+  fixed_power_slot_grants:
+    - id: "slotgrant:rebirth:Inherent.Fitness.Health"
+      target_power: "power:Inherent.Fitness.Health"
+      level_basis: character_level
+      grant_levels: [8, 16]
+      temporary_until_omni_field: free_boost_slots_on_power
+      reason: "Rebirth grants fixed enhancement slots to Health at character levels 8 and 16; they are target-only, do not consume purchased slots, and count toward the power slot cap."
+      evidence:
+        omni_source_path: "powers/inherent/fitness/health.json"
+        expected_source_hash: "ebde3f8869173f1d2164cd16bee567b482b52c2b15b1161113363f4c90614765"
+        server_semantic_reference: "OuroDev Common/entity/powers_load.c FreeBoostSlotsOnPower; Common/entity/powers.c power_LevelFinalize"
+    - id: "slotgrant:rebirth:Inherent.Fitness.Stamina"
+      target_power: "power:Inherent.Fitness.Stamina"
+      level_basis: character_level
+      grant_levels: [12, 22]
+      temporary_until_omni_field: free_boost_slots_on_power
+      reason: "Rebirth grants fixed enhancement slots to Stamina at character levels 12 and 22; they are target-only, do not consume purchased slots, and count toward the power slot cap."
+      evidence:
+        omni_source_path: "powers/inherent/fitness/stamina.json"
+        expected_source_hash: "2aabb6369301a02b7dec050bd4ed347a316b1013dab2b4ccc1ff99d42625fd7a"
+        server_semantic_reference: "OuroDev Common/entity/powers_load.c FreeBoostSlotsOnPower; Common/entity/powers.c power_LevelFinalize"
+planner_overrides: []
+legacy_compatibility: {}
+waivers: []
+planner_state_families: []

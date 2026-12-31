@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "identity": "mids-enhancement-taxonomy-v1",
+  "source": {
+    "authority": "Mids canonical presentation and normalization",
+    "providerMechanics": "Retained provider enhancement records compiled into the mrbdb package"
+  },
+  "invariants": {
+    "levelsAreZeroBased": true,
+    "ordinaryAttunedUsesSetLevelBand": true,
+    "attunedAtoUsesZeroZero": true,
+    "superiorAtoUsesZeroZero": true,
+    "superiorNonAtoLevel50UsesFortyNine": true,
+    "memberSpecificBonusSlottedMarker": 0,
+    "classicLogicalUidPrefix": "Magic_"
+  },
+  "canonicalEnhancementClasses": [
+    "Accuracy_Boost", "Interrupt_Boost", "Confuse_Boost", "Damage_Boost", "Buff_Defense_Boost",
+    "Debuff_Defense_Boost", "Recovery_Boost", "EnduranceDiscount_Boost", "Fear_Boost", "SpeedFlying_Boost",
+    "Heal_Boost", "Hold_Boost", "Immobilized_Boost", "Intangible_Boost", "Jump_Boost", "Knockback_Boost",
+    "Range_Boost", "Recharge_Boost", "Res_Damage_Boost", "SpeedRunning_Boost", "Sleep_Boost", "Slow_Boost",
+    "Stunned_Boost", "Taunt_Boost", "Buff_ToHit_Boost", "Debuff_ToHit_Boost", "Incarnate_Alpha_Boost",
+    "Incarnate_Destiny_Boost", "Incarnate_Hybrid_Boost", "Incarnate_Interface_Boost", "Incarnate_Judgement_Boost",
+    "Incarnate_Lore_Boost", "Rest_Boost", "Rez_Boost"
+  ],
+  "canonicalSetTypes": [
+    "Untyped", "Melee Damage", "Ranged Damage", "Ranged AoE Damage", "Melee AoE Damage", "Sniper Attacks",
+    "Pet Damage", "Defense Sets", "Resist Damage", "Healing", "Holds", "Stuns", "Immobilize", "Slow Movement",
+    "Sleep", "Fear", "Confuse", "Flight", "Leaping", "Running", "Teleport", "Defense Debuff",
+    "Endurance Modification", "Knockback", "Threat Duration", "To Hit Buff", "To Hit Debuff", "Recharge Intensive Pets",
+    "Universal Travel", "Accurate Healing", "Accurate Defense Debuff", "Accurate To-Hit Debuff",
+    "Soldiers of Arachnos Archetype Sets", "Blaster Archetype Sets", "Brute Archetype Sets", "Controller Archetype Sets",
+    "Corruptor Archetype Sets", "Defender Archetype Sets", "Dominator Archetype Sets", "Kheldian Archetype Sets",
+    "Mastermind Archetype Sets", "Scrapper Archetype Sets", "Stalker Archetype Sets", "Tanker Archetype Sets",
+    "Universal Damage", "Sentinel Archetype Sets", "Guardian Archetype Sets", "Primalist Archetype Sets",
+    "Universal Control Duration Sets", "Universal Debuff", "Rest Buff", "Rez Sets"
+  ],
+  "classicLogicalEnhancements": [
+    { "identity": "Accuracy", "displayName": "Accuracy", "shortName": "Acc", "icon": "gen_accuracy.png" },
+    { "identity": "Interrupt", "displayName": "Interrupt Reduction", "shortName": "IntRdx", "icon": "gen_interupt.png" },
+    { "identity": "Confuse", "displayName": "Confuse Duration", "shortName": "Conf", "icon": "gen_confuse.png" },
+    { "identity": "Damage", "displayName": "Damage Increase", "shortName": "Dmg", "icon": "gen_damage.png" },
+    { "identity": "Defense_Buff", "displayName": "Defense Buff", "shortName": "DefBuff", "icon": "gen_defense_buff.png" },
+    { "identity": "Defense_DeBuff", "displayName": "Defense Debuff", "shortName": "DefDeb", "icon": "gen_defense_debuff.png" },
+    { "identity": "Recovery", "displayName": "Endurance Modification", "shortName": "EndMod", "icon": "gen_recovery.png" },
+    { "identity": "Endurance_Discount", "displayName": "Endurance Reduction", "shortName": "EndRdx", "icon": "gen_endurance_disc.png" },
+    { "identity": "Fear", "displayName": "Fear Duration", "shortName": "Fear", "icon": "gen_fear.png" },
+    { "identity": "Fly", "displayName": "Flight Speed", "shortName": "Flight", "icon": "gen_fly.png" },
+    { "identity": "Heal", "displayName": "Healing", "shortName": "Heal", "icon": "gen_heal.png" },
+    { "identity": "Hold", "displayName": "Hold Duration", "shortName": "Hold", "icon": "gen_hold.png" },
+    { "identity": "Immobilize", "displayName": "Immobilisation Duration", "shortName": "Immob", "icon": "gen_immobilize.png" },
+    { "identity": "Intangible", "displayName": "Intangibility Duration", "shortName": "Intan", "icon": "gen_intangible.png" },
+    { "identity": "Jump", "displayName": "Jumping", "shortName": "Jump", "icon": "gen_jump_distance.png" },
+    { "identity": "Knockback", "displayName": "Knockback Distance", "shortName": "KBDist", "icon": "gen_knockback.png" },
+    { "identity": "Range", "displayName": "Range", "shortName": "Range", "icon": "gen_range.png" },
+    { "identity": "Recharge", "displayName": "Recharge Reduction", "shortName": "RechRdx", "icon": "gen_recharge.png" },
+    { "identity": "Res_Damage", "displayName": "Resist Damage", "shortName": "ResDam", "icon": "gen_resist_damage.png" },
+    { "identity": "Run", "displayName": "Run Speed", "shortName": "Run", "icon": "gen_run.png" },
+    { "identity": "Sleep", "displayName": "Sleep Duration", "shortName": "Sleep", "icon": "gen_sleep.png" },
+    { "identity": "Snare", "displayName": "Slow", "shortName": "Slow", "icon": "gen_snare.png" },
+    { "identity": "Stun", "displayName": "Disorient Duration", "shortName": "Dsrnt", "icon": "gen_stun.png" },
+    { "identity": "Taunt", "displayName": "Threat Duration", "shortName": "Taunt", "icon": "gen_taunt.png" },
+    { "identity": "ToHit_Buff", "displayName": "To Hit Buff", "shortName": "ToHit", "icon": "gen_to_hit_buff.png" },
+    { "identity": "ToHit_DeBuff", "displayName": "To Hit Debuff", "shortName": "ToHitDeb", "icon": "gen_to_hit_debuff.png" }
+  ],
+  "uniqueSuperiorSetFamilies": [
+    "Hecatomb",
+    "Apocalypse",
+    "Ragnarok",
+    "Armageddon",
+    "Soulbound_Allegiance",
+    "Unbreakable_Constraint",
+    "Absolute_Amazement",
+    "Gravitational_Anchor",
+    "Fortunata_Hypnosis",
+    "Coercive_Persuasion"
+  ],
+  "uniqueAttunedSetFamilies": [
+    "Overwhelming_Force",
+    "Cupids_Crush"
+  ],
+  "uniqueEnhancements": [
+    "Crafted_Decimation_F",
+    "Crafted_Edict_of_the_Master_F",
+    "Crafted_Sovereign_Right_F",
+    "Crafted_Kismet_E",
+    "Crafted_Steadfast_Protection_B",
+    "Crafted_Aegis_F",
+    "Crafted_Regenerative_Tissue_E",
+    "Crafted_Miracle_F",
+    "Crafted_Numinas_Convalesence_F",
+    "Crafted_Call_of_the_Sandman_F",
+    "Crafted_Rectified_Reticle_C",
+    "Crafted_Gaussians_Synchronized_FireControl_F",
+    "Crafted_Call_to_Arms_F",
+    "Crafted_Expedient_Reinforcement_F",
+    "Crafted_Winters_Gift_C",
+    "Crafted_Panacea_F",
+    "Crafted_Gladiators_Armor_F",
+    "Crafted_Fury_of_the_Gladiator_F",
+    "Crafted_Shield_Wall_F",
+    "Crafted_Preventive_Medicine_F",
+    "Crafted_Reactive_Defenses_F",
+    "Crafted_Unbreakable_Guard_F",
+    "Superior_Attuned_Superior_Unrelenting_Fury_F",
+    "Crafted_Synapses_Shock_F",
+    "Crafted_Hypersonic_D",
+    "Crafted_Launch_D",
+    "Crafted_Thrust_D",
+    "Crafted_Warp_D"
+  ],
+  "stealthMutexEnhancements": [
+    "Crafted_Freebird_C",
+    "Crafted_Unbounded_Leap_C",
+    "Crafted_Celerity_C",
+    "Crafted_TimeSpace_Manipulation_C"
+  ],
+  "pairedMutexExclusions": [
+    "Superior_Attuned_Superior_Unrelenting_Fury_F"
+  ],
+  "pvpSetFamilies": [
+    "Gladiators_Strike",
+    "Fury_of_the_Gladiator",
+    "Javelin_Volley",
+    "Shield_Wall",
+    "Gladiators_Armor",
+    "Gladiators_Javelin",
+    "Panacea",
+    "Gladiators_Net",
+    "Experienced_Marksman"
+  ],
+  "notes": "Versioned Mids presentation and normalization identity. Provider mechanics come exclusively from retained provider records compiled into the mrbdb package."
+}

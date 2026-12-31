@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mids Theme Editor</title>
+  <style>
+    :root { color-scheme: dark; font: 14px/1.35 "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: #041321; color: #eff8ff; }
+    button, input { font: inherit; }
+    button { cursor: pointer; color: inherit; }
+    button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #ffcf46; outline-offset: 2px; }
+    .header { display: flex; align-items: center; gap: 17px; min-height: 68px; padding: 10px 18px; background: linear-gradient(#205987,#092540 72%,#06182a); border-bottom: 1px solid #397fb0; }
+    .brand { font-size: 19px; font-weight: 800; font-style: italic; white-space: nowrap; letter-spacing: -.8px; }
+    .brand small { color: #ffd351; font-size: 9px; letter-spacing: 0; }
+    h1 { margin: 0; font-size: 18px; }
+    .header p { margin: 1px 0 0; color: #b8d9ef; font-size: 12px; }
+    .source { margin-left: auto; color: #a8cce4; font-size: 11px; white-space: nowrap; }
+    .source strong { display: block; color: #fff; font-size: 13px; }
+    .layout { display: grid; grid-template-columns: 205px minmax(0,1fr); height: calc(100vh - 137px); min-height: 450px; }
+    .sidebar { overflow-y: auto; padding: 15px 9px; background: #071b2d; border-right: 1px solid #265779; }
+    .sidebar h2 { margin: 0 8px 5px; font-size: 15px; }
+    .sidebar p { margin: 0 8px 15px; color: #afcfe4; font-size: 12px; }
+    .nav { display: flex; align-items: center; width: 100%; gap: 9px; min-height: 40px; margin: 2px 0; padding: 7px 10px; border: 0; border-radius: 3px; background: transparent; text-align: left; font-weight: 600; }
+    .nav:hover, .nav[aria-pressed=true] { background: linear-gradient(90deg,#1b5079,#0b2944); }
+    .nav[aria-pressed=true] { box-shadow: inset 3px 0 #ffd351; }
+    .glyph { flex: 0 0 24px; display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid #73afda; border-radius: 50%; background: linear-gradient(#3479ac,#0d2946); font-size: 11px; }
+    .sidebar .tip { margin-top: 18px; padding: 10px; border: 1px solid #306381; border-radius: 3px; background: #09243a; color: #b9d7e9; font-size: 11px; }
+    .tip strong { display: block; margin-bottom: 4px; color: #5ee0a3; }
+    .content { min-width: 0; overflow-y: auto; padding: 17px 20px 35px; }
+    .content-head { display: flex; align-items: end; justify-content: space-between; gap: 15px; margin-bottom: 13px; }
+    h2 { margin: 0; font-size: 20px; }
+    #areaDescription { margin: 4px 0 0; color: #b4d3e7; font-size: 12px; }
+    #count { color: #8bb6d3; white-space: nowrap; font-size: 12px; }
+    #search, #themeName, .exact, .opacity { border: 1px solid #3979a7; border-radius: 3px; background: #041523; color: #fff; }
+    #search { width: 100%; padding: 9px 11px; margin: 0 0 14px; }
+    #groups { display: grid; gap: 16px; }
+    .group { min-width: 0; }
+    .group h3 { margin: 0 0 8px; padding: 7px 10px; border: 1px solid #3473a1; background: linear-gradient(#215987,#12385d); font-size: 14px; }
+    .cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+    .card { display: grid; grid-template-columns: minmax(0,1fr) 57px; gap: 5px 12px; align-items: center; min-height: 93px; padding: 12px; border: 1px solid #285a7c; border-radius: 4px; background: #0a253d; }
+    .card:hover { border-color: #59a1d0; }
+    .card h4 { margin: 0; font-size: 14px; }
+    .card p { grid-column: 1; margin: 1px 0; color: #b2d0e3; font-size: 11px; }
+    .current { grid-column: 1; color: #92c6e5; font: 11px Consolas, monospace; }
+    .picker { grid-column: 2; grid-row: 1 / 4; width: 52px; height: 52px; padding: 0; border: 2px solid #9ec7df; border-radius: 4px; background: transparent; cursor: pointer; }
+    .card details { grid-column: 1 / -1; margin-top: 4px; border-top: 1px solid #245273; padding-top: 5px; color: #abd0e7; font-size: 11px; }
+    .card details summary { cursor: pointer; width: max-content; }
+    .advanced { display: grid; grid-template-columns: minmax(0,1fr) 85px auto; align-items: end; gap: 8px; padding-top: 9px; }
+    .advanced label { display: block; color: #c5dfef; }
+    .advanced input { display: block; width: 100%; margin-top: 4px; padding: 7px; }
+    .advanced .reset { min-width: 67px; height: 33px; border: 1px solid #427da5; border-radius: 3px; background: #123a5c; }
+    .advanced code { grid-column: 1 / -1; color: #83abc6; }
+    #empty { padding: 16px; border: 1px solid #2d5e80; color: #b3d3e7; }
+    .footer { display: flex; align-items: center; gap: 11px; min-height: 69px; padding: 10px 18px; background: #071d31; border-top: 1px solid #3678a8; }
+    #status { flex: 1; color: #b0d2e8; font-size: 12px; }
+    #status.error { color: #ff959b; }
+    .footer label { color: #c6e1f1; white-space: nowrap; font-size: 12px; }
+    #themeName { width: 195px; padding: 8px 9px; }
+    .action { padding: 9px 14px; border: 1px solid #4d84ad; border-radius: 4px; background: linear-gradient(#286b9f,#123a5f); white-space: nowrap; }
+    .action.primary { border-color: #e6bc42; font-weight: 700; }
+    @media(max-width: 950px) { .cards { grid-template-columns: 1fr; } .brand { display: none; } }
+    @media(max-width: 680px) { .layout { display: block; height: auto; } .sidebar { display: flex; flex-wrap: wrap; gap: 3px; } .sidebar h2,.sidebar p,.sidebar .tip { display: none; } .nav { width: auto; } .footer { flex-wrap: wrap; } }
+    /* Theme Editor follows the theme being previewed without changing its layout. */
+    body { background: var(--mids-canvas, #041321); color: var(--mids-text, #eff8ff); }
+    button:focus-visible, input:focus-visible, summary:focus-visible { outline-color: var(--mids-focus, #ffcf46); }
+    .header, .group h3 { background: linear-gradient(var(--mids-raised, #205987), var(--mids-panel, #092540)); border-color: var(--mids-border, #397fb0); }
+    .sidebar, .footer { background: var(--mids-panel, #071b2d); border-color: var(--mids-border, #265779); }
+    .content, .card, .sidebar .tip { background: var(--mids-canvas, #041321); }
+    .card, .sidebar .tip, .glyph, #empty { border-color: var(--mids-border, #285a7c); }
+    .nav:hover, .nav[aria-pressed=true] { background: var(--mids-raised, #1b5079); }
+    .nav[aria-pressed=true] { box-shadow: inset 3px 0 var(--mids-accent, #ffd351); }
+    #search, #themeName, .exact, .opacity { background: var(--mids-input, #041523); border-color: var(--mids-border, #3979a7); color: var(--mids-text, #fff); }
+    .advanced .reset, .action { background: var(--mids-raised, #123a5c); border-color: var(--mids-border, #427da5); }
+    .card p, .sidebar p, #areaDescription, #status, .footer label { color: var(--mids-muted, #b2d0e3); }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="brand">MIDS REBORN <small>RESURGENCE</small></div>
+    <div><h1>Theme Editor</h1><p>Edit colors here. The open Mids application is your live preview.</p></div>
+    <div class="source">Based on<strong id="source">Loading…</strong></div>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Theme color areas">
+      <h2>Color areas</h2><p>Choose the part of Mids you want to change.</p>
+      <button class="nav" data-area="basics" aria-pressed="true"><span class="glyph">★</span>Common colors</button>
+      <button class="nav" data-area="lists" aria-pressed="false"><span class="glyph">L</span>Power lists</button>
+      <button class="nav" data-area="slots" aria-pressed="false"><span class="glyph">P</span>Power slots</button>
+      <button class="nav" data-area="data" aria-pressed="false"><span class="glyph">D</span>Data View</button>
+      <button class="nav" data-area="controls" aria-pressed="false"><span class="glyph">C</span>Buttons & controls</button>
+      <button class="nav" data-area="windows" aria-pressed="false"><span class="glyph">W</span>Windows & menus</button>
+      <button class="nav" data-area="settings" aria-pressed="false"><span class="glyph">S</span>Settings & footer</button>
+      <button class="nav" data-area="advanced" aria-pressed="false"><span class="glyph">⋯</span>All colors</button>
+      <div class="tip"><strong>Live preview is on</strong>Theme-aware parts of your open Mids windows update when you choose a color. Cancel restores the previous theme.</div>
+    </nav>
+    <main class="content">
+      <div class="content-head"><div><h2 id="areaTitle">Common colors</h2><p id="areaDescription">Start with the colors most people recognize. These are individual Mids colors, not a global recolor.</p></div><span id="count"></span></div>
+      <input id="search" type="search" placeholder="Find a color anywhere in the theme…" aria-label="Find a theme color">
+      <div id="groups"></div><p id="empty" hidden>No matching colors. Try a different search.</p>
+    </main>
+  </div>
+  <footer class="footer">
+    <div id="status" role="status" aria-live="polite">Loading theme colors…</div>
+    <label for="themeName">Save as</label><input id="themeName" type="text" maxlength="80" autocomplete="off">
+    <button id="cancel" class="action" type="button">Cancel</button>
+    <button id="save" class="action primary" type="button">Save Theme</button>
+  </footer>
+  <script>
+    'use strict';
+    const host = window.chrome?.webview;
+    const byId = id => document.getElementById(id);
+    const send = payload => host?.postMessage(payload);
+    const groupNames = {
+      ListView: 'Power list states', PowerSlot: 'Power slot renderer', DataView: 'Data View',
+      Button: 'Buttons', DropDownList: 'Dropdowns', SegmentedToggle: 'Segmented choices',
+      ScrollPanel: 'Scrollbars', Header: 'Window header', MenuStrip: 'Menus',
+      Settings: 'Settings', Footer: 'Build footer'
+    };
+    const areaGroups = {
+      lists: ['ListView'], slots: ['PowerSlot'], data: ['DataView'],
+      controls: ['Button', 'DropDownList', 'SegmentedToggle', 'ScrollPanel'],
+      windows: ['Header', 'MenuStrip'], settings: ['Settings', 'Footer']
+    };
+    const areaNames = {
+      basics: 'Common colors', lists: 'Power lists', slots: 'Power slots',
+      data: 'Data View', controls: 'Buttons & controls', windows: 'Windows & menus',
+      settings: 'Settings & footer', advanced: 'All theme colors'
+    };
+    const areaDescriptions = {
+      basics: 'Start with the colors most people recognize. These are individual Mids colors, not a global recolor.',
+      lists: 'Available, taken, locked, and invalid powers are separate states. Incarnate group headings have their own background color.',
+      slots: 'Power bars, text, and empty or unavailable slots in the build renderer.',
+      data: 'The information panel, its tabs, values, controls, and tables.',
+      controls: 'Buttons, dropdowns, segmented choices, and scrollbars.',
+      windows: 'The main header gradient and menu accents.',
+      settings: 'Settings surfaces and the main-window build footer.',
+      advanced: 'Every color in the current theme document, including fine-grained component colors.'
+    };
+    const basics = [
+      'ListView.Enabled', 'ListView.Selected', 'PowerSlot.GradientTop',
+      'PowerSlot.GradientBottom', 'Button.GradientTop', 'DataView.Background',
+      'DataView.ValueText', 'Footer.Background', 'Settings.Page', 'Settings.Text'
+    ];
+    const labels = {
+      'ListView.Enabled': 'Available power', 'ListView.Selected': 'Taken power',
+      'ListView.Disabled': 'Unavailable power', 'ListView.SelectedDisabled': 'Taken but unavailable',
+      'ListView.Invalid': 'Invalid power', 'ListView.Heading': 'Power-set heading',
+      'ListView.IncarnateGroupBackground': 'Incarnate group header background',
+      'ListView.ScrollBar': 'List scrollbar track', 'ListView.ScrollButton': 'List scrollbar thumb',
+      'PowerSlot.GradientTop': 'Power bar highlight', 'PowerSlot.GradientBottom': 'Power bar body',
+      'PowerSlot.HoverGradientTop': 'Hovered power highlight', 'PowerSlot.HoverGradientBottom': 'Hovered power body',
+      'PowerSlot.OpenBorder': 'Empty power circle border', 'PowerSlot.EmptyFill': 'Empty power circle fill',
+      'PowerSlot.EmptySocketRim': 'Empty enhancement circle rim',
+      'PowerSlot.EmptySocketFillTop': 'Empty enhancement circle highlight',
+      'PowerSlot.EmptySocketFillBottom': 'Empty enhancement circle center',
+      'PowerSlot.EmptySocketHighlight': 'Empty enhancement circle glint',
+      'PowerSlot.DisabledFill': 'Unavailable power fill', 'PowerSlot.ForeColor': 'Power name and level',
+      'PowerSlot.Border': 'Power bar border', 'Button.GradientTop': 'Button highlight',
+      'DataView.Background': 'Data View background', 'DataView.ValueText': 'Numerical values',
+      'DataView.GridRowEven': 'Even table rows', 'DataView.GridRowOdd': 'Odd table rows',
+      'DataView.GridRowLine': 'Table row dividers', 'DataView.GridBandLow': 'Low-value table band',
+      'DataView.GridBandMid': 'Mid-value table band', 'DataView.GridBandHigh': 'High-value table band',
+      'DataView.GridNeutral': 'Neutral table band', 'DataView.TabStripBackground': 'Behind Data View tabs',
+      'DataView.TabActiveTop': 'Selected tab highlight',
+      'DataView.TabActiveBottom': 'Selected tab body', 'DataView.TabInactiveTop': 'Unselected tab highlight',
+      'DataView.TabInactiveBottom': 'Unselected tab body', 'DataView.Muted': 'Secondary information',
+      'DataView.ChipActive': 'Selected option chip', 'DataView.RailFill': 'Slider filled track',
+      'Header.HeaderLight': 'Header highlight', 'Header.HeaderMid': 'Header middle',
+      'Header.HeaderDark': 'Header shadow', 'Header.LogoTargetColor': 'Logo tint',
+      'MenuStrip.Background': 'Menu bar background', 'MenuStrip.DropDownBackground': 'Open menu background',
+      'MenuStrip.ItemSelectedColor': 'Selected menu item', 'MenuStrip.AccentColor': 'Menu accent',
+      'MenuStrip.AccentLightColor': 'Menu highlight', 'Settings.Page': 'Settings window background',
+      'Settings.Text': 'Settings primary text', 'Settings.MutedText': 'Settings secondary text',
+      'Settings.Accent': 'Settings accent', 'Settings.Focus': 'Keyboard focus outline',
+      'Footer.Background': 'Build footer background', 'Footer.SummaryText': 'Build summary',
+      'Footer.BuildFileText': 'Build filename', 'Footer.TotalSlotsText': 'Total slots',
+      'Footer.SlotsLeftText': 'Slots remaining', 'Footer.SlotsOverLimitText': 'Slots over limit',
+      'DropDownList.DropDownBackColor': 'Open list background',
+      'DropDownList.DropDownSelectionBackColor': 'Selected list item background',
+      'DropDownList.DropDownSelectionForeColor': 'Selected list item text',
+      'SegmentedToggle.SelectedText': 'Selected choice text',
+      'SegmentedToggle.UnselectedText': 'Unselected choice text',
+      'ScrollPanel.Bar': 'Scrollbar thumb', 'ScrollPanel.Track': 'Scrollbar track'
+    };
+    const stateLabels = {
+      GradientTop: 'Normal highlight', GradientBottom: 'Normal body',
+      HoverGradientTop: 'Hover highlight', HoverGradientBottom: 'Hover body',
+      PressedGradientTop: 'Pressed highlight', PressedGradientBottom: 'Pressed body',
+      ToggledGradientTop: 'Selected highlight', ToggledGradientBottom: 'Selected body',
+      ToggledBorderColor: 'Selected border', ToggledTextColor: 'Selected text',
+      ToggledTextOutlineColor: 'Selected text outline', ForeColor: 'Text',
+      Border: 'Border', TextOutlineColor: 'Text outline'
+    };
+    const descriptions = {
+      'ListView.Enabled': 'Power text when the power is available to select.',
+      'ListView.Selected': 'Power text when the power is already in the build.',
+      'ListView.Disabled': 'Power text when the power cannot currently be selected.',
+      'ListView.IncarnateGroupBackground': 'Starting color of Incarnate tree headings; tier captions use a related line color on the list background.',
+      'PowerSlot.OpenBorder': 'Border around the empty power icon circle.',
+      'PowerSlot.EmptyFill': 'Inside the empty power icon circle.',
+      'PowerSlot.EmptySocketRim': 'Rim of an empty enhancement slot in the build and Data View.',
+      'PowerSlot.EmptySocketFillBottom': 'Center of an empty enhancement slot in the build and Data View.',
+      'PowerSlot.GradientTop': 'The bright upper edge of a filled power bar.',
+      'Settings.Accent': 'Accent used by the Settings window; it does not recolor every Mids control.',
+      'Settings.Page': 'Base surface for Settings and the embedded editor windows; other Mids surfaces have their own colors.',
+      'DataView.ValueText': 'Numbers and values in the Data View panel.',
+      'DataView.TabStripBackground': 'Surface behind the Info, Effects, Totals, and Enhance tabs.',
+      'MenuStrip.Background': 'Background behind the main menu bar.',
+      'Footer.BuildFileText': 'The saved build filename in the center of the main footer.'
+    };
+    const colors = new Map();
+    const original = new Map();
+    let area = 'basics';
+    const nice = name => name.replace(/([a-z0-9])([A-Z])/g, '$1 $2').replace(/([A-Z])([A-Z][a-z])/g, '$1 $2');
+    const displayName = key => labels[key] || stateLabels[key.split('.')[1]] || nice(key.split('.')[1]);
+    const rgb = value => '#' + value.slice(3);
+    function status(message, error = false) { byId('status').textContent = message; byId('status').classList.toggle('error', error); }
+    function keysForArea() {
+      const query = byId('search').value.trim().toLowerCase();
+      if (query) return [...colors.keys()].filter(key => displayName(key).toLowerCase().includes(query) ||
+        (groupNames[key.split('.')[0]] || key.split('.')[0]).toLowerCase().includes(query));
+      if (area === 'basics') return basics.filter(key => colors.has(key));
+      if (area === 'advanced') return [...colors.keys()];
+      return [...colors.keys()].filter(key => areaGroups[area].includes(key.split('.')[0]));
+    }
+    function applyColor(key, value) {
+      if (!/^#[0-9A-F]{8}$/.test(value)) { status('Enter #RRGGBB or #AARRGGBB.', true); return false; }
+      colors.set(key, value);
+      send({ action: 'color', group: key.split('.')[0], field: key.split('.')[1], value });
+      for (const card of document.querySelectorAll('.card')) {
+        if (card.dataset.key !== key) continue;
+        card.querySelector('.current').textContent = value;
+        card.querySelector('.picker').value = rgb(value);
+        card.querySelector('.exact').value = value;
+        card.querySelector('.opacity').value = String(Math.round(parseInt(value.slice(1, 3), 16) * 100 / 255));
+        card.querySelector('.reset').disabled = value === original.get(key);
+      }
+      status('Color updated in open Mids windows. Cancel restores the previous theme.');
+      return true;
+    }
+    function makeCard(key) {
+      const value = colors.get(key);
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.dataset.key = key;
+      const title = document.createElement('h4');
+      title.textContent = displayName(key);
+      const description = document.createElement('p');
+      description.textContent = descriptions[key] || 'Used by ' + groupNames[key.split('.')[0]].toLowerCase() + ' in theme-aware Mids windows.';
+      const current = document.createElement('span');
+      current.className = 'current';
+      current.textContent = value;
+      const picker = document.createElement('input');
+      picker.type = 'color';
+      picker.className = 'picker';
+      picker.value = rgb(value);
+      picker.setAttribute('aria-label', 'Change ' + title.textContent);
+      picker.addEventListener('change', () => applyColor(key, '#' + colors.get(key).slice(1, 3) + picker.value.slice(1).toUpperCase()));
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.textContent = 'Exact color and opacity';
+      const advanced = document.createElement('div');
+      advanced.className = 'advanced';
+      const exactLabel = document.createElement('label');
+      exactLabel.textContent = 'ARGB hex';
+      const exact = document.createElement('input');
+      exact.className = 'exact';
+      exact.value = value;
+      exact.maxLength = 9;
+      exact.spellcheck = false;
+      exact.setAttribute('aria-label', title.textContent + ' ARGB hex');
+      exact.addEventListener('change', () => {
+        let next = exact.value.trim().toUpperCase();
+        if (/^#[0-9A-F]{6}$/.test(next)) next = '#FF' + next.slice(1);
+        if (applyColor(key, next)) details.open = true;
+      });
+      exactLabel.append(exact);
+      const opacityLabel = document.createElement('label');
+      opacityLabel.textContent = 'Opacity %';
+      const opacity = document.createElement('input');
+      opacity.className = 'opacity';
+      opacity.type = 'number';
+      opacity.min = '0';
+      opacity.max = '100';
+      opacity.value = String(Math.round(parseInt(value.slice(1, 3), 16) * 100 / 255));
+      opacity.setAttribute('aria-label', title.textContent + ' opacity percentage');
+      opacity.addEventListener('change', () => {
+        const percent = Number(opacity.value);
+        if (opacity.value.trim() === '' || !Number.isFinite(percent) || percent < 0 || percent > 100) {
+          status('Opacity must be 0–100%.', true); return;
+        }
+        if (applyColor(key, '#' + Math.round(percent * 255 / 100).toString(16).padStart(2, '0').toUpperCase() + colors.get(key).slice(3))) details.open = true;
+      });
+      opacityLabel.append(opacity);
+      const reset = document.createElement('button');
+      reset.type = 'button';
+      reset.className = 'reset';
+      reset.textContent = 'Restore';
+      reset.disabled = value === original.get(key);
+      reset.addEventListener('click', () => { if (applyColor(key, original.get(key))) details.open = true; });
+      const technical = document.createElement('code');
+      technical.textContent = 'Theme field: ' + key;
+      advanced.append(exactLabel, opacityLabel, reset, technical);
+      details.append(summary, advanced);
+      card.append(title, description, current, picker, details);
+      return card;
+    }
+    function render() {
+      document.querySelectorAll('[data-area]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.area === area)));
+      const query = byId('search').value.trim();
+      byId('areaTitle').textContent = query ? 'Search results' : areaNames[area];
+      byId('areaDescription').textContent = query ? 'Results from all theme areas.' : areaDescriptions[area];
+      const keys = keysForArea();
+      byId('count').textContent = keys.length + (keys.length === 1 ? ' color' : ' colors');
+      const groups = byId('groups');
+      groups.replaceChildren();
+      if (area === 'basics' && !query) {
+        const cards = document.createElement('div');
+        cards.className = 'cards';
+        for (const key of keys) cards.append(makeCard(key));
+        groups.append(cards);
+        byId('empty').hidden = keys.length !== 0;
+        return;
+      }
+      for (const groupName of [...new Set(keys.map(key => key.split('.')[0]))]) {
+        const section = document.createElement('section');
+        section.className = 'group';
+        const heading = document.createElement('h3');
+        heading.textContent = groupNames[groupName] || nice(groupName);
+        const cards = document.createElement('div');
+        cards.className = 'cards';
+        for (const key of keys.filter(item => item.startsWith(groupName + '.'))) cards.append(makeCard(key));
+        section.append(heading, cards);
+        groups.append(section);
+      }
+      byId('empty').hidden = keys.length !== 0;
+    }
+    function load(data) {
+      colors.clear();
+      original.clear();
+      for (const group of data.groups) for (const color of group.colors || []) {
+        const key = group.name + '.' + color.field;
+        colors.set(key, color.value);
+        original.set(key, color.value);
+      }
+      byId('source').textContent = data.source;
+      byId('themeName').value = data.name;
+      render();
+      status('Choose a color; open Mids windows preview the change immediately.');
+    }
+    document.querySelectorAll('[data-area]').forEach(button => button.addEventListener('click', () => {
+      area = button.dataset.area;
+      byId('search').value = '';
+      render();
+    }));
+    byId('search').addEventListener('input', render);
+    byId('cancel').addEventListener('click', () => send({ action: 'cancel' }));
+    byId('save').addEventListener('click', () => {
+      if (!byId('themeName').value.trim()) { status('Name the theme before saving.', true); byId('themeName').focus(); return; }
+      for (const input of document.querySelectorAll('.exact')) {
+        if (!/^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$/.test(input.value.trim())) {
+          status('Correct the invalid hex color before saving.', true); input.focus(); return;
+        }
+      }
+      for (const input of document.querySelectorAll('.opacity')) {
+        if (input.value.trim() === '' || !Number.isFinite(Number(input.value)) || Number(input.value) < 0 || Number(input.value) > 100) {
+          status('Opacity must be 0–100% before saving.', true); input.focus(); return;
+        }
+      }
+      send({ action: 'save', name: byId('themeName').value });
+    });
+    host?.addEventListener('message', event => {
+      if (event.data?.action === 'snapshot') load(event.data);
+      else if (event.data?.action === 'error') status(event.data.message, true);
+    });
+    send({ action: 'ready' });
+  </script>
+</body>
+</html>

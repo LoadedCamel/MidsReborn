@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ApplicationIcon>..\..\app\MidsReborn\MRB_Icon_Concept.ico</ApplicationIcon>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.24" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.24" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.24" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.24" />
+    <PackageReference Include="protobuf-net" Version="3.2.56" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\MidsReborn.UpdateCore\MidsReborn.UpdateCore.csproj" />
+    <ProjectReference Include="..\..\shared\MidsReborn.Data\MidsReborn.Data.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,2563 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https://database-editor-assets.midsreborn.local; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+  <title>Database Package Editor</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #06131f; --panel: #081b2b; --header: #0b2d50; --line: #1c5c89;
+      --line-soft: #163e5c; --text: #eef7fc; --muted: #a8c2d3; --blue: #42b4fa;
+      --gold: #f4c735; --green: #54d990; --input: #061a2a; --selected: #123b57;
+      --scroll-track: #06131f; --scroll-thumb: #27678f;
+    }
+    * { box-sizing: border-box; scrollbar-color: var(--scroll-thumb) var(--scroll-track); scrollbar-width: thin; }
+    *::-webkit-scrollbar { width: 11px; height: 11px; }
+    *::-webkit-scrollbar-track { background: var(--scroll-track); }
+    *::-webkit-scrollbar-thumb { border: 2px solid var(--scroll-track); border-radius: 7px; background: var(--scroll-thumb); }
+    *::-webkit-scrollbar-thumb:hover { background: #3682ad; }
+    *::-webkit-scrollbar-corner { background: var(--scroll-track); }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: var(--bg); color: var(--text); font: 13px "Segoe UI", Arial, sans-serif; }
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; opacity: .45; }
+    #mrb-editor { height: 100%; min-width: 980px; display: grid; grid-template-rows: 47px 27px minmax(0, 1fr) 39px; border: 1px solid #2e709f; }
+    .chrome { display: contents; }
+    .topbar { display: flex; align-items: center; gap: 14px; padding: 0 12px; background: linear-gradient(#25588b,#0d2c4b 73%,#061929); border-bottom: 1px solid #3877a7; }
+    .menubar { position: relative; z-index: 40; display: flex; align-items: center; gap: 2px; padding: 0 7px; overflow: visible; background: #02070b; border-bottom: 1px solid #15374f; }
+    .menu { position: relative; height: 26px; }
+    .menu-button { min-height: 25px; padding: 3px 9px; border: 0; background: transparent; color: #d5e7f2; }
+    .menu-button:hover, .menu-button:focus-visible, .menu.open > .menu-button { outline: 0; background: #174b73; }
+    .menu-popup { position: absolute; top: 25px; left: 0; display: none; min-width: 250px; padding: 4px; border: 1px solid #3a789f; border-radius: 2px; background: #071a29; box-shadow: 0 7px 18px rgba(0,0,0,.62); }
+    .menu.open > .menu-popup { display: block; }
+    .menu-item { width: 100%; min-height: 29px; display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 18px; padding: 5px 9px; border: 0; border-radius: 2px; background: transparent; color: #e5f2f9; text-align: left; white-space: nowrap; }
+    .menu-item:hover:not(:disabled), .menu-item:focus-visible { outline: 0; background: #19537d; }
+    .menu-item:disabled { color: #668195; opacity: 1; }
+    .menu-item[hidden] { display: none; }
+    .menu-shortcut { color: #9bb7c8; font-size: 11px; }
+    .menu-separator { height: 1px; margin: 4px 5px; background: #244b66; }
+    .brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .brand-mark { color: white; font-size: 19px; font-style: italic; font-weight: 700; letter-spacing: -.04em; text-shadow: 0 1px 0 #000, 0 0 7px #78bfff; }
+    .brand-mark small { color: var(--gold); font-size: 9px; letter-spacing: 0; }
+    .brand strong { font-size: 14px; font-weight: 600; }
+    .title-copy strong, .title-copy span { display: block; }
+    .title-copy strong { font-size: 14px; font-weight: 600; }
+    .title-copy span { margin-top: 1px; color: #b8d4e6; font-size: 11px; }
+    .provider { display: flex; align-items: center; gap: 4px; color: var(--green); font-size: 11px; white-space: nowrap; }
+    .top-spacer { flex: 1; }
+    .button, .tool-button { min-height: 28px; padding: 4px 10px; border: 1px solid #4b82ad; border-radius: 4px; background: linear-gradient(#347ab7,#174f80 51%,#0b3153 52%,#154c7a); box-shadow: inset 0 1px rgba(255,255,255,.17),0 1px 2px #000; text-shadow: 0 1px #000; }
+    .button:hover:not(:disabled), .tool-button:hover:not(:disabled) { filter: brightness(1.12); }
+    .button.primary { border-color: var(--gold); }
+    .body { min-height: 0; display: grid; grid-template-columns: 196px minmax(0, 1fr); }
+    .sidebar { min-height: 0; overflow-y: auto; background: #061522; border-right: 1px solid #285e82; padding: 7px 0 10px; }
+    .nav-label { padding: 10px 13px 5px; color: #6bc6fb; font-size: 10px; font-weight: 600; letter-spacing: .08em; }
+    .nav-button { width: 100%; min-height: 36px; display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: center; gap: 8px; padding: 5px 11px; border: 0; border-left: 3px solid transparent; background: transparent; color: #d4e6f0; text-align: left; }
+    .nav-button:hover { background: #0c2c44; }
+    .nav-button.active { color: white; font-weight: 600; border-left-color: var(--gold); background: linear-gradient(90deg,#245e8e,#0b2b45); }
+    .nav-icon { width: 23px; height: 23px; display: grid; place-items: center; border: 2px solid #6f90af; border-radius: 50%; background: radial-gradient(circle at 34% 27%,#8de4ff,#256e9e 45%,#071927 73%); box-shadow: inset 0 0 0 2px #102c45,0 1px 2px #000; color: white; font-size: 10px; font-weight: 700; }
+    .nav-icon.red { background: radial-gradient(circle at 34% 27%,#ffbc85,#b84733 45%,#35120d 74%); }
+    .nav-icon.green { background: radial-gradient(circle at 34% 27%,#bdff9a,#3c984d 45%,#102b17 74%); }
+    .nav-icon.purple { background: radial-gradient(circle at 34% 27%,#d9abff,#7147aa 45%,#211238 74%); }
+    .workbench { min-width: 0; min-height: 0; padding: 8px; overflow: hidden; background: #020910; }
+    .editor { height: 100%; min-height: 0; display: grid; grid-template-rows: 43px minmax(0, 1fr); border: 1px solid #2d6d99; background: #06131e; }
+    .editor-head { min-height: 43px; display: flex; align-items: center; gap: 9px; padding: 0 9px; border-bottom: 1px solid #3978a6; background: linear-gradient(#174d77,#092b48); }
+    .editor-title { min-width: 220px; }
+    .editor-title h1 { margin: 0; font-size: 16px; font-weight: 600; }
+    .editor-title p { margin: 1px 0 0; color: #b7d0df; font-size: 11px; }
+    .editor-actions { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+    .search { width: min(320px, 28vw); min-height: 31px; padding: 6px 9px; border: 1px solid var(--line); border-radius: 3px; background: var(--input); }
+    .filter-select { min-height: 31px; max-width: 170px; padding: 4px 7px; border: 1px solid var(--line-soft); background: var(--input); }
+    .tool-button { min-height: 29px; padding: 5px 10px; border: 1px solid var(--line-soft); background: #0a2740; border-radius: 3px; }
+    .editor-content { min-height: 0; overflow: hidden; }
+    .split-editor { height: 100%; min-height: 0; display: grid; grid-template-columns: minmax(470px, 56%) minmax(360px, 44%); }
+    .list-pane, .detail-pane { min-width: 0; min-height: 0; overflow: auto; }
+    .list-pane { border-right: 1px solid var(--line); background: #071725; }
+    .detail-pane { background: var(--bg); }
+    .list-toolbar { min-height: 43px; display: flex; gap: 6px; align-items: center; padding: 7px 9px; border-bottom: 1px solid var(--line-soft); background: #091e31; }
+    .list-toolbar .spacer { flex: 1; }
+    .readonly-note { color: var(--gold); font-size: 11px; }
+    .table-scroll { min-height: 0; overflow: auto; }
+    table { width: 100%; border-collapse: collapse; table-layout: auto; font-size: 12px; }
+    th { position: sticky; top: 0; z-index: 2; padding: 7px 8px; color: #a9d9f6; background: #0d2d46; border-right: 1px solid var(--line-soft); border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+    td { height: 40px; padding: 4px 8px; border-right: 1px solid #102f47; border-bottom: 1px solid #12334b; color: #d9e7ef; white-space: nowrap; }
+    tbody tr { cursor: pointer; }
+    tbody tr:hover td { background: #0d2c44; }
+    tbody tr.selected td { background: var(--selected); box-shadow: inset 0 1px #2a6f9b, inset 0 -1px #2a6f9b; }
+    tbody tr.selected td:first-child { box-shadow: inset 3px 0 var(--gold), inset 0 1px #2a6f9b, inset 0 -1px #2a6f9b; }
+    .empty { padding: 28px 14px; color: var(--muted); text-align: center; }
+    .power-editor { height: 100%; min-height: 0; display: grid; grid-template-rows: 38px minmax(0, 1fr) 40px; }
+    .power-controls { display: flex; align-items: center; gap: 8px; min-height: 38px; padding: 5px 8px; border-bottom: 1px solid #2a6087; background: #071d2d; }
+    .mode-group { display: inline-flex; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+    .mode-button { min-width: 75px; min-height: 27px; padding: 4px 8px; border: 0; border-right: 1px solid var(--line); background: #061824; }
+    .mode-button:last-child { border-right: 0; }
+    .mode-button.active { background: #174d73; color: white; box-shadow: inset 0 -2px var(--gold); }
+    .check { display: inline-flex; align-items: center; gap: 6px; color: #c8dbe7; }
+    .check input { accent-color: #2f9add; }
+    .legacy-columns { min-height: 0; display: grid; grid-template-columns: .9fr 1.08fr 1.2fr; border-bottom: 1px solid var(--line); }
+    .legacy-column { min-width: 0; min-height: 0; display: grid; grid-template-rows: 31px minmax(0, 1fr) 66px; border-right: 1px solid #2a5879; background: #06131d; }
+    .legacy-column:last-child { border-right: 0; }
+    .column-head { display: flex; align-items: center; gap: 7px; padding: 5px 8px; background: linear-gradient(#2d73af,#154774); border-bottom: 1px solid #4a83ae; }
+    .column-head strong { font-size: 12px; }
+    .column-head small { margin-left: auto; color: var(--muted); }
+    .column-list { min-height: 0; overflow: auto; position: relative; }
+    .column-search { flex: 1; min-width: 0; min-height: 27px; padding: 4px 7px; border: 1px solid var(--line-soft); background: var(--input); }
+    .column-foot { display: grid; grid-template-rows: 31px 31px; padding: 0; border-top: 1px solid #214b68; background: #071b2a; }
+    .virtual-space { position: relative; width: 100%; pointer-events: none; }
+    .virtual-rows { position: absolute; left: 0; right: 0; pointer-events: auto; }
+    .virtual-rows .row-item { height: 40px; min-height: 40px; }
+    .virtual-gap td { padding: 0; border: 0; line-height: 0; }
+    .virtual-loading td { height: 40px; padding: 0; border: 0; }
+    .virtual-table tbody tr:not(.virtual-gap) { height: 40px; }
+    .virtual-table tbody td { box-sizing: border-box; }
+    .tool-row { display: flex; align-items: center; gap: 4px; padding: 3px 5px; }
+    .tiny { min-width: 42px; height: 24px; padding: 1px 5px; border: 1px solid #3c7198; border-radius: 3px; background: linear-gradient(#266395,#0c3659); }
+    .row-item { width: 100%; min-height: 40px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 3px 6px; border: 1px solid transparent; background: transparent; text-align: left; }
+    .row-item:hover { background: #0d2c44; }
+    .row-item.selected { border-color: var(--gold); border-radius: 3px; background: linear-gradient(#286493,#123e62); box-shadow: none; }
+    .row-item span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .row-item small { color: var(--muted); white-space: nowrap; }
+    .power-detail { min-height: 0; overflow: auto; background: var(--bg); }
+    .browser-bottom { display: flex; align-items: center; gap: 6px; padding: 5px 7px; border-top: 1px solid #2b6388; background: #071a28; }
+    .browser-bottom .path { color: #b4d2e3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .record-screen { height: 100%; min-height: 0; display: grid; grid-template-rows: 44px minmax(0, 1fr); }
+    .record-bar { min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 4px 7px; background: #071b2a; border-bottom: 1px solid #2c6389; }
+    .record-content { min-height: 0; overflow: auto; background: #030c14; }
+    .record-head { padding: 11px 13px 8px; border-bottom: 1px solid var(--line-soft); background: #071a2a; }
+    .record-head h2 { margin: 0; font-size: 18px; font-weight: 600; }
+    .record-head p { margin: 3px 0 0; color: var(--muted); }
+    .tabs { display: flex; gap: 3px; overflow-x: auto; padding: 7px 9px 0; border-bottom: 1px solid var(--line); background: #081b2b; }
+    .tab { flex: 0 0 auto; padding: 7px 10px; border: 1px solid var(--line-soft); border-bottom: 0; border-radius: 3px 3px 0 0; background: #071b2c; color: #c5d8e4; }
+    .tab.active { border-color: var(--line); background: #10334e; color: white; box-shadow: inset 0 -3px var(--gold); }
+    .record-body { padding: 11px; }
+    .record-edit { min-height: 100%; padding: 10px; background: #030c14; }
+    .record-edit-intro { display: flex; align-items: center; gap: 8px; margin-bottom: 9px; padding: 8px 10px; border-left: 3px solid var(--gold); background: #0a2236; color: #cbe0ed; }
+    .record-edit-groups { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; align-items: start; }
+    .record-edit-group { min-width: 0; border: 1px solid #2b6389; background: #061624; }
+    .record-edit-group > h3 { margin: 0; padding: 6px 9px; border-bottom: 1px solid #3978a6; background: linear-gradient(#245f92,#0f385c); font-size: 13px; }
+    .record-edit-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; padding: 9px; }
+    .record-edit-field { min-width: 0; display: grid; gap: 3px; align-content: start; }
+    .record-edit-field.wide { grid-column: 1 / -1; }
+    .record-edit-field > label { color: #efc944; font-size: 11px; }
+    .record-edit-field input:not([type="checkbox"]), .record-edit-field select, .record-edit-field textarea { width: 100%; min-height: 29px; padding: 5px 7px; border: 1px solid #2c6388; border-radius: 2px; background: #020b12; color: #eef7fc; }
+    .record-edit-field textarea { min-height: 84px; resize: vertical; font: inherit; }
+    .record-edit-field .check-editor { min-height: 29px; display: flex; align-items: center; gap: 7px; padding: 4px 7px; border: 1px solid #2c6388; background: #020b12; }
+    .record-edit-field small { color: var(--muted); }
+    .effect-editor-list { grid-column: 1 / -1; display: grid; gap: 9px; }
+    .effect-editor { border: 1px solid #356f96; border-left: 3px solid var(--gold); background: #071824; }
+    .effect-editor > summary { padding: 8px 10px; cursor: pointer; color: #fff; font-weight: 600; background: linear-gradient(90deg,#132e42,#0b2233); }
+    .effect-editor-body { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; padding: 9px; }
+    .effect-editor-section { min-width: 0; border: 1px solid #23465d; background: #06141f; }
+    .effect-editor-section h4 { margin: 0; padding: 5px 7px; color: #9fd6f7; background: #0b2941; }
+    .record-edit-actions { position: sticky; bottom: 0; z-index: 8; display: flex; justify-content: flex-end; gap: 7px; margin-top: 10px; padding: 8px; border-top: 1px solid #2b6388; background: rgba(6,21,34,.97); }
+    @media (max-width: 1160px) {
+      .record-edit-groups, .effect-editor-body { grid-template-columns: 1fr; }
+    }
+    .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; border: 1px solid var(--line-soft); background: var(--line-soft); }
+    .field { min-width: 0; display: grid; grid-template-columns: minmax(115px, 40%) minmax(0, 1fr); background: #081c2c; }
+    .field label { padding: 7px 8px; color: #9fd2f1; background: #0a2438; border-right: 1px solid var(--line-soft); }
+    .field div { min-width: 0; padding: 7px 8px; overflow-wrap: anywhere; }
+    .record-note { margin-top: 10px; padding: 9px 10px; border-left: 3px solid var(--blue); background: #0a2236; color: #cbe0ed; white-space: pre-wrap; }
+    .record-table { margin-top: 10px; border: 1px solid var(--line-soft); overflow: auto; }
+    .record-table caption { padding: 7px 8px; color: #9fd6f7; background: #0b2941; text-align: left; font-weight: 600; }
+    .record-content.table-workspace-active { display: grid; grid-template-rows: auto auto minmax(0, 1fr); overflow: hidden; }
+    .record-content.table-workspace-active > .record-body.table-workspace-body { min-height: 0; padding: 0; overflow: hidden; }
+    .record-body.table-workspace-body > .record-table.workspace-table { height: 100%; max-width: 100%; margin: 0; border: 0; overflow: auto; scrollbar-gutter: stable; background: #06131d; }
+    .record-body.table-workspace-body > .record-table.level-matrix { overflow-x: scroll; }
+    .level-matrix table { width: max-content; min-width: 100%; table-layout: fixed; font-variant-numeric: tabular-nums; }
+    .level-matrix th, .level-matrix td { min-width: 76px; height: 30px; padding: 4px 7px; text-align: right; }
+    .level-matrix th:first-child, .level-matrix td:first-child { position: sticky; left: 0; min-width: 220px; max-width: 300px; text-align: left; }
+    .level-matrix th:first-child { z-index: 5; background: #0d2d46; }
+    .level-matrix td:first-child { z-index: 1; overflow: hidden; text-overflow: ellipsis; background: #081c2c; color: #9fd6f7; font-weight: 600; }
+    .level-matrix tbody tr:hover td:first-child { background: #0d2c44; }
+    .effect-list { width: 100%; display: grid; gap: 9px; }
+    .effect-card { min-width: 0; overflow: hidden; border: 1px solid #356f96; border-left: 3px solid var(--gold); background: #071824; box-shadow: 0 2px 5px rgba(0,0,0,.35); }
+    .effect-card-head { min-height: 37px; display: flex; align-items: center; gap: 9px; padding: 5px 8px; border-bottom: 1px solid #325f7d; background: linear-gradient(90deg,#132e42,#0b2233 72%,#081b29); }
+    .effect-kind-icon { width: 24px; height: 24px; display: grid; place-items: center; flex: 0 0 24px; border: 1px solid #7ca5bf; border-radius: 50%; background: radial-gradient(circle at 35% 30%,#79d7ff,#28698f 48%,#091927 73%); color: white; font-size: 11px; font-weight: 700; box-shadow: inset 0 0 0 2px #10283a; }
+    .effect-card-head-copy { min-width: 0; display: flex; align-items: baseline; gap: 8px; }
+    .effect-chance { color: #fff; font-size: 13px; font-weight: 700; white-space: nowrap; }
+    .effect-number { color: #8cb9d2; font-size: 11px; white-space: nowrap; }
+    .effect-badges { margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+    .effect-badge { padding: 2px 7px; border: 1px solid #356887; border-radius: 10px; background: #081a27; color: #b9d8e9; font-size: 10px; white-space: nowrap; }
+    .effect-badge.attention { border-color: #b78e25; color: #ffe186; }
+    .effect-outcome { min-width: 0; display: grid; grid-template-columns: minmax(130px,auto) minmax(0,1fr); gap: 10px; align-items: center; padding: 8px 10px; background: #081d2c; }
+    .effect-name { min-width: 0; color: #6ec8fb; font-weight: 600; }
+    .effect-name small { display: block; margin-top: 2px; color: #9cbacb; font-weight: 400; }
+    .effect-summary { min-width: 0; color: #f2f7fa; font-size: 13px; overflow-wrap: anywhere; }
+    .effect-reference { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 10px; padding: 7px 10px; border-top: 1px solid #254a62; background: #0a2638; }
+    .effect-reference-name { min-width: 0; color: #cbe4f3; overflow-wrap: anywhere; }
+    .effect-reference-name small { display: block; color: #8db2c9; font: 11px Consolas,"Cascadia Mono",monospace; }
+    .effect-reference .button { margin-left: auto; white-space: normal; text-align: center; }
+    .effect-reference-missing { color: #ffce87; }
+    .effect-reference-powers { width: 100%; border-top: 1px solid #254a62; padding-top: 5px; }
+    .effect-reference-powers summary { color: #9fd6f7; cursor: pointer; }
+    .effect-reference-power-list { display: flex; flex-wrap: wrap; gap: 5px; padding-top: 7px; }
+    .effect-reference-power-list .button { margin-left: 0; }
+    .effect-condition { display: grid; grid-template-columns: 88px minmax(0,1fr); gap: 8px; align-items: start; padding: 6px 10px; border-top: 1px solid #254a62; background: #0c2028; }
+    .effect-condition strong { color: #9ccce6; font-size: 11px; }
+    .effect-condition code { color: #e8f5fb; font: 12px Consolas,"Cascadia Mono",monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .effect-condition.always code { color: #82dca8; }
+    .effect-technical { border-top: 1px solid #23465d; background: #06141f; }
+    .effect-technical summary { padding: 6px 10px; color: #99c4dd; cursor: pointer; user-select: none; }
+    .effect-technical summary:hover { color: #fff; background: #0d2a40; }
+    .effect-technical-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; padding: 0 8px 8px; background: #16384e; }
+    .effect-technical-item { min-width: 0; padding: 6px 7px; background: #071925; }
+    .effect-technical-item label { display: block; margin-bottom: 2px; color: #e5c75b; font-size: 10px; }
+    .effect-technical-item div { color: #d6e7f0; overflow-wrap: anywhere; }
+    .effect-source { grid-column: 1 / -1; }
+    .record-content.power-edit-mode { overflow: hidden; }
+    .power-inline-editor { height: 100%; min-height: 0; display: grid; grid-template-rows: auto auto minmax(0,1fr) auto; background: #030c14; }
+    .power-inline-editor .record-body { min-height: 0; overflow: auto; }
+    .power-edit-notice { margin: 8px 11px 0; padding: 7px 9px; border-left: 3px solid var(--gold); background: #0a2236; color: #cbe0ed; }
+    .editable-field-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; border: 0; background: transparent; }
+    .inline-edit-field { min-width: 0; display: grid; align-content: start; gap: 3px; padding: 0; background: transparent; }
+    .inline-edit-field.wide { grid-column: 1 / -1; }
+    .inline-edit-field > label { padding: 0; border: 0; background: transparent; color: #efc944; font-size: 11px; }
+    .inline-edit-field input:not([type="checkbox"]), .inline-edit-field select, .inline-edit-field textarea { width: 100%; min-height: 29px; padding: 5px 7px; border: 1px solid #2c6388; border-radius: 2px; background: #020b12; color: #eef7fc; }
+    .inline-edit-field textarea { min-height: 78px; resize: vertical; font: inherit; }
+    .inline-edit-field .check-editor { min-height: 29px; display: flex; align-items: center; gap: 7px; padding: 4px 7px; border: 1px solid #2c6388; background: #020b12; }
+    .inline-edit-field small { color: var(--muted); }
+    .flags-editor { min-width: 0; border: 1px solid #2c6388; border-radius: 2px; background: #020b12; }
+    .flags-editor > summary { min-height: 29px; padding: 5px 27px 5px 7px; color: #eef7fc; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .flags-editor[open] > summary { border-bottom: 1px solid #2c6388; background: #0a2438; color: white; }
+    .flag-options { max-height: 188px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1px; padding: 5px; overflow: auto; background: #16384e; }
+    .flag-option { min-width: 0; display: flex; align-items: center; gap: 7px; padding: 5px 6px; background: #061722; color: #d8e9f2; cursor: pointer; }
+    .flag-option:hover { background: #0d2c44; }
+    .flag-option input { flex: 0 0 auto; }
+    .flag-option span { min-width: 0; overflow-wrap: anywhere; }
+    .power-edit-actions { z-index: 8; display: flex; justify-content: flex-end; gap: 7px; padding: 7px 10px; border-top: 1px solid #2b6388; background: #061522; }
+    .effect-card.editing { overflow: visible; }
+    .effect-card.editing.changed { border-left-color: #48b9ff; }
+    .effect-card-actions { display: flex; align-items: center; gap: 4px; margin-left: 4px; }
+    .effect-card-actions .tool-button { min-width: 28px; padding: 3px 7px; }
+    .effect-edit-sections { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; padding: 8px; }
+    .effect-edit-section { min-width: 0; border: 1px solid #23465d; background: #06141f; }
+    .effect-edit-section h4 { margin: 0; padding: 5px 7px; color: #9fd6f7; background: #0b2941; }
+    .effect-edit-section .editable-field-grid { padding: 8px; }
+    .effect-draft-note { padding: 5px 10px; border-top: 1px solid #254a62; background: #0a2638; color: #8fd5ff; font-size: 11px; }
+    .effect-add-bar { display: flex; align-items: center; gap: 7px; margin-bottom: 9px; padding: 7px 8px; border: 1px solid #2b6389; background: #071a29; }
+    .effect-add-bar span { color: var(--muted); }
+    @media (max-width: 1120px) {
+      .effect-outcome { grid-template-columns: 1fr; gap: 4px; }
+      .effect-technical-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .effect-edit-sections { grid-template-columns: 1fr; }
+    }
+    .groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .data-group { min-width: 0; min-height: 0; border: 1px solid #2b6389; background: #061624; overflow: auto; }
+    .group-title { padding: 5px 8px; background: linear-gradient(#245f92,#0f385c); border-bottom: 1px solid #3877a2; font-weight: 600; }
+    .group-body { min-height: 0; padding: 7px; overflow: auto; }
+    .data-group .field-grid { border: 0; background: transparent; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px 8px; }
+    .data-group .field { display: block; background: transparent; }
+    .data-group .field label { display: block; margin-bottom: 2px; padding: 0; color: #efc944; background: transparent; border: 0; font-size: 11px; }
+    .data-group .field div { min-height: 27px; padding: 4px 6px; border: 1px solid #2c6388; background: #020b12; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .listing-screen { height: 100%; min-height: 0; display: grid; grid-template-rows: 38px minmax(0, 1fr); }
+    .listing-filter { display: flex; align-items: center; gap: 7px; padding: 5px 8px; background: #071d2d; border-bottom: 1px solid #2a6087; }
+    .listing-filter .search { width: min(330px, 45%); height: 26px; min-height: 26px; padding: 3px 7px; }
+    .rail-layout { min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 116px; }
+    .table-pane { min-width: 0; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) 40px; border-right: 1px solid #2a6288; }
+    .commands { display: flex; align-items: center; gap: 5px; padding: 5px 7px; background: #071a29; border-top: 1px solid #285c80; }
+    .command-rail { padding: 7px; background: #071a29; display: flex; flex-direction: column; gap: 6px; }
+    .command-rail .button { width: 100%; }
+    .command-rail hr { width: 100%; margin: 2px 0; border: 0; border-top: 1px solid #285c80; }
+    .enh-form { height: 100%; min-height: 0; display: grid; grid-template-columns: 82px minmax(0,1.7fr) minmax(300px,.85fr); grid-template-rows: minmax(238px,auto) minmax(0,1fr); gap: 7px; padding: 7px; }
+    .enh-image { grid-column: 1; grid-row: 1; display: grid; align-content: start; justify-items: center; gap: 7px; padding-top: 8px; border: 1px solid #2b6389; background: #061624; }
+    .editor-record-image { width: 32px; height: 32px; object-fit: contain; }
+    .enh-basic { grid-column: 2; grid-row: 1; }
+    .enh-summary { grid-column: 3; grid-row: 1; min-width: 0; min-height: 0; display: grid; grid-template-rows: minmax(0,1fr) auto; gap: 7px; }
+    .enh-effects { grid-column: 1/4; grid-row: 2; }
+    .group-actions { display: flex; gap: 6px; padding: 6px 7px; border-top: 1px solid #2b6389; background: #071a29; }
+    .set-form { height: 100%; min-height: 0; display: grid; grid-template-columns: 320px minmax(0,1fr); grid-template-rows: 235px minmax(0,1fr); gap: 7px; padding: 7px; }
+    .set-info { grid-column: 1; grid-row: 1; }
+    .set-members { grid-column: 1; grid-row: 2; }
+    .set-bonuses { grid-column: 2; grid-row: 1/3; }
+    .entity-form { height: 100%; min-height: 0; display: grid; grid-template-rows: auto minmax(0,1fr); gap: 7px; padding: 7px; }
+    .entity-identity .field-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    .entity-assignments { min-height: 0; display: grid; grid-template-columns: .82fr 1.18fr; gap: 7px; }
+    .recipe-record-form { height: 100%; min-height: 0; display: grid; grid-template-columns: 290px minmax(0,1fr); grid-template-rows: minmax(155px,.65fr) minmax(180px,1.35fr); gap: 7px; }
+    .recipe-identity { grid-column: 1; grid-row: 1/3; }
+    .recipe-identity .field-grid { grid-template-columns: 1fr; }
+    .recipe-levels { grid-column: 2; grid-row: 1; }
+    .recipe-ingredients { grid-column: 2; grid-row: 2; }
+    .salvage-form { height: 100%; min-height: 0; display: grid; grid-template-columns: minmax(430px,1fr) 240px; gap: 7px; padding: 7px; }
+    .attrib-form { height: 100%; min-height: 0; display: grid; grid-template-columns: 205px minmax(0,1fr); gap: 7px; padding: 7px; }
+    .attrib-list { min-height: 0; overflow: auto; border: 1px solid #2a6288; }
+    .level-grid { display: grid; grid-template-columns: repeat(10,minmax(42px,1fr)); border-left: 1px solid #173d57; border-top: 1px solid #173d57; }
+    .level-cell { min-height: 42px; padding: 4px; border-right: 1px solid #173d57; border-bottom: 1px solid #173d57; background: #06131d; text-align: center; }
+    .level-cell strong, .level-cell span { display: block; }
+    .level-cell strong { color: #efc944; font-weight: 600; }
+    .statusbar { display: flex; align-items: center; gap: 8px; padding: 0 9px; border-top: 1px solid #285d82; background: #061523; color: #adcadb; font-size: 11px; }
+    .statusbar .good { color: var(--green); }
+    .statusbar .right { margin-left: auto; }
+    .record-icon { width: 32px; height: 32px; display: inline-grid; place-items: center; flex: 0 0 32px; margin-right: 7px; border: 2px solid #6f90af; border-radius: 50%; background: radial-gradient(circle at 34% 27%,#8de4ff,#256e9e 45%,#071927 73%); color: #eff9ff; font-size: 10px; font-weight: 700; vertical-align: middle; object-fit: contain; }
+    img.record-icon { border: 0; border-radius: 0; background: transparent; }
+    .record-title { display: flex; align-items: center; gap: 8px; }
+    .record-title .record-icon { width: 32px; height: 32px; margin: 0; }
+    .row-icon { width: 32px; height: 32px; object-fit: contain; vertical-align: middle; margin-right: 8px; }
+    .image-fallback { display: inline-grid; place-items: center; flex: 0 0 auto; border: 1px solid #436987; border-radius: 50%; background: #0b263a; color: #c9e9ff; font-size: 9px; font-weight: 700; }
+    .asset-preview-image { width: 86px; height: 86px; object-fit: contain; image-rendering: auto; }
+    .recipe-editor { height: 100%; min-height: 0; display: grid; grid-template-rows: minmax(205px, 42%) minmax(280px, 58%); gap: 7px; padding: 7px; }
+    .recipe-master { min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) 39px; border: 1px solid var(--line); background: #071725; }
+    .recipe-actions { display: flex; align-items: center; gap: 6px; padding: 5px 7px; border-top: 1px solid var(--line); background: #091e31; }
+    .recipe-detail { min-height: 0; overflow: auto; border: 1px solid var(--line); background: var(--bg); }
+    .gcm-editor { height: 100%; min-height: 0; display: grid; grid-template-columns: minmax(430px, 1fr) 260px; }
+    .gcm-list { min-height: 0; overflow: auto; border-right: 1px solid var(--line); background: #071725; }
+    .gcm-actions { display: flex; flex-direction: column; gap: 7px; padding: 9px; background: #071a29; }
+    .translation-page { height: 100%; min-height: 0; display: grid; grid-template-rows: 49px minmax(0, 1fr); }
+    .translation-toolbar { min-width: 0; display: grid; grid-template-columns: minmax(250px, 1fr) auto auto; align-items: center; gap: 8px; padding: 7px 8px; border-bottom: 1px solid var(--line); background: #071d2d; }
+    .translation-toolbar .search { width: 100%; min-width: 0; }
+    .translation-filters, .translation-page-actions { min-width: 0; display: flex; align-items: center; gap: 6px; }
+    .translation-filters .filter-select { width: 154px; max-width: 154px; }
+    .translation-workbench { height: 100%; min-height: 0; display: grid; grid-template-rows: minmax(230px, 1fr) minmax(250px, 38%); }
+    .translation-list { min-height: 0; overflow: auto; border-bottom: 1px solid var(--line); background: #071725; }
+    .translation-list table { min-width: 1040px; table-layout: fixed; }
+    .translation-list th:nth-child(1), .translation-list td:nth-child(1) { width: 130px; }
+    .translation-list th:nth-child(2), .translation-list td:nth-child(2) { width: 300px; }
+    .translation-list th:nth-child(3), .translation-list td:nth-child(3) { width: 280px; }
+    .translation-list th:nth-child(4), .translation-list td:nth-child(4) { width: 110px; }
+    .translation-list th:nth-child(5), .translation-list td:nth-child(5) { width: 160px; }
+    .translation-list th:nth-child(6), .translation-list td:nth-child(6) { width: 120px; }
+    .translation-list td { overflow: hidden; text-overflow: ellipsis; }
+    .translation-detail { min-height: 0; overflow: hidden; background: #030c14; }
+    .translation-inspector { height: 100%; min-height: 0; display: grid; grid-template-rows: 42px minmax(0, 1fr) 41px; }
+    .translation-inspector-head { min-width: 0; display: flex; align-items: center; gap: 8px; padding: 5px 9px; border-bottom: 1px solid var(--line); background: #0b2d47; }
+    .translation-inspector-title { min-width: 0; }
+    .translation-inspector-title h2, .translation-inspector-title p { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .translation-inspector-title h2 { font-size: 14px; }
+    .translation-inspector-title p { margin-top: 2px; color: var(--muted); font-size: 11px; }
+    .translation-inspector-head .ownership { flex: 0 0 auto; margin: 0 0 0 auto; }
+    .translation-inspector-body { min-height: 0; display: grid; grid-template-columns: 1.08fr 1fr .92fr; overflow: auto; background: #06131d; }
+    .translation-inspector-section { min-width: 0; padding: 8px; border-right: 1px solid var(--line); }
+    .translation-inspector-section:last-child { border-right: 0; }
+    .translation-inspector-section h3 { margin: 0 0 7px; padding: 0 0 6px; color: #a9d9f6; border-bottom: 1px solid #285875; font-size: 12px; }
+    .translation-inspector-section .field-grid { grid-template-columns: 1fr; }
+    .translation-inspector-section .field { grid-template-columns: minmax(118px, 38%) minmax(0, 1fr); }
+    .translation-inspector-actions { display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-top: 1px solid var(--line); background: #091e31; }
+    .translation-inspector-actions .readonly-note { margin-left: auto; }
+    .ownership { display: inline-block; margin-bottom: 7px; padding: 3px 7px; border: 1px solid #3f789d; background: #0c2d45; color: #d5ebf7; font-size: 11px; }
+    .ownership.reviewed { border-color: #b28927; background: #3c2e0d; color: #ffe39a; }
+    .dialog-shade { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 24px; background: rgba(0,6,12,.78); }
+    .workbench { position: relative; }
+    .dialog { width: min(900px, 96%); max-height: 92%; display: grid; grid-template-rows: 39px minmax(0,1fr) 44px; overflow: hidden; border: 1px solid #4b8ab7; background: #061522; box-shadow: 0 15px 42px #000; }
+    .dialog-head { display: flex; align-items: center; gap: 8px; padding: 0 10px; background: linear-gradient(#2c68a0,#102f50); border-bottom: 1px solid #508bb5; font-weight: 600; }
+    .dialog-body { min-height: 0; overflow: auto; padding: 9px; }
+    .dialog-actions { display: flex; align-items: center; gap: 6px; padding: 6px 8px; background: #071a29; border-top: 1px solid var(--line); }
+    .translation-wizard { min-height: 340px; display: grid; grid-template-columns: 290px minmax(0,1fr); gap: 8px; }
+    .translation-choice { width: 100%; min-height: 66px; display: grid; grid-template-columns: 30px minmax(0,1fr); gap: 8px; align-items: start; padding: 8px; border: 1px solid #285d80; background: #061522; text-align: left; }
+    .translation-choice + .translation-choice { margin-top: 6px; }
+    .translation-choice.selected { border-color: var(--gold); background: #174b73; }
+    .translation-choice strong, .translation-choice small { display: block; }
+    .translation-choice small { margin-top: 3px; color: #b4cfdf; }
+    .wizard-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+    .wizard-field { min-width: 0; }
+    .wizard-field.full { grid-column: 1/-1; }
+    .wizard-field label { display: block; margin-bottom: 3px; color: #efc944; font-size: 11px; }
+    .wizard-field input, .wizard-field select { width: 100%; min-height: 31px; padding: 5px 7px; border: 1px solid var(--line); background: var(--input); }
+    .epoch-layout { min-height: 390px; display: grid; grid-template-columns: 250px minmax(0,1fr); border: 1px solid var(--line); }
+    .epoch-list { min-height: 0; overflow: auto; border-right: 1px solid var(--line); background: #06131d; }
+    .epoch-detail { min-height: 0; overflow: auto; }
+    .help-note { margin-top: 8px; padding: 7px 9px; border-left: 3px solid #3c89b9; background: #071a29; color: #abc7d8; font-size: 11px; line-height: 1.35; }
+    .asset-form { height: 100%; min-height: 0; display: grid; grid-template-columns: 150px minmax(300px, 1fr) 260px; }
+    .asset-categories, .asset-library, .asset-detail { min-width: 0; min-height: 0; overflow: auto; }
+    .asset-categories, .asset-library { border-right: 1px solid #2a6288; }
+    .asset-library { display: grid; grid-template-rows: 38px minmax(0, 1fr); }
+    .asset-grid { min-height: 0; overflow: auto; position: relative; }
+    .asset-virtual-rows { display: grid; gap: 6px; padding: 0 7px; box-sizing: border-box; }
+    .asset-virtual-rows .asset-tile { height: 104px; box-sizing: border-box; }
+    .asset-tile { display: grid; place-items: center; align-content: center; gap: 5px; padding: 6px; border: 1px solid #214c69; background: #06131d; text-align: center; }
+    .asset-tile.selected { border-color: var(--gold); background: #174b73; }
+    .asset-tile span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .asset-tile-image { width: 58px; height: 58px; object-fit: contain; }
+    .asset-preview { display: grid; place-items: center; min-height: 145px; border: 1px solid #285c80; background: #020b12; }
+    .asset-detail { padding: 8px; background: #030c14; }
+    .kind-row { width: 100%; display: flex; justify-content: space-between; padding: 7px 9px; border: 0; border-bottom: 1px solid #173d57; background: #06131d; text-align: left; }
+    .kind-row.selected { background: #174b73; box-shadow: inset 3px 0 var(--gold); }
+    @media (max-width: 1180px) {
+      #mrb-editor { min-width: 900px; }
+      .body { grid-template-columns: 180px minmax(0, 1fr); }
+      .split-editor { grid-template-columns: minmax(430px, 54%) minmax(330px, 46%); }
+      .legacy-columns { grid-template-columns: minmax(190px, .8fr) minmax(235px, 1fr) minmax(270px, 1.2fr); }
+      .field-grid { grid-template-columns: 1fr; }
+      .translation-page { grid-template-rows: auto minmax(0, 1fr); }
+      .translation-toolbar { grid-template-columns: minmax(220px, 1fr) auto; }
+      .translation-toolbar .search { grid-column: 1; grid-row: 1; }
+      .translation-page-actions { grid-column: 2; grid-row: 1; }
+      .translation-filters { grid-column: 1 / -1; grid-row: 2; }
+      .translation-inspector-body { grid-template-columns: 1fr 1fr; }
+      .enh-form, .set-form, .entity-assignments, .recipe-record-form, .salvage-form, .attrib-form, .asset-form { grid-template-columns: 1fr; grid-template-rows: auto; overflow: auto; }
+      .enh-image, .enh-basic, .enh-summary, .enh-effects, .set-info, .set-members, .set-bonuses, .recipe-identity, .recipe-levels, .recipe-ingredients { grid-column: 1; grid-row: auto; }
+    }
+    /* Baseline application theme bridge. Game/effect colors remain semantic. */
+    :root {
+      --bg: var(--mids-canvas, #06131f);
+      --panel: var(--mids-panel, #081b2b);
+      --header: var(--mids-raised, #0b2d50);
+      --line: var(--mids-border, #1c5c89);
+      --line-soft: var(--mids-border, #163e5c);
+      --text: var(--mids-text, #eef7fc);
+      --muted: var(--mids-muted, #a8c2d3);
+      --blue: var(--mids-accent, #42b4fa);
+      --input: var(--mids-input, #061a2a);
+      --selected: var(--mids-raised, #123b57);
+      --scroll-track: var(--mids-scroll-track, #06131f);
+      --scroll-thumb: var(--mids-scroll-thumb, #27678f);
+    }
+    #mrb-editor, .editor, .effect-editor, .record-edit-group { border-color: var(--line); }
+    .topbar, .editor-head, .column-head, .record-edit-group > h3 {
+      background: linear-gradient(var(--mids-raised, #25588b), var(--mids-panel, #0d2c4b));
+      border-color: var(--line);
+    }
+    .menubar { background: var(--mids-menu, #02070b); border-color: var(--line); }
+    .menu-popup { background: var(--mids-menu-dropdown, #071a29); border-color: var(--line); }
+    .menu-button:hover, .menu-button:focus-visible, .menu.open > .menu-button,
+    .menu-item:hover:not(:disabled), .menu-item:focus-visible { background: var(--selected); }
+    .sidebar, .list-pane, .legacy-column, .record-bar, .record-head,
+    .list-toolbar, .column-foot, .browser-bottom { background: var(--panel); border-color: var(--line); }
+    .workbench, .record-content, .record-edit, .power-inline-editor,
+    .detail-pane { background: var(--bg); }
+    .nav-button.active, .row-item.selected, tbody tr.selected td { background: var(--selected); }
+    .nav-button.active, .row-item.selected { border-left-color: var(--mids-accent, #42b4fa); }
+    .tabs, .field, .record-edit-intro, .record-note { background: var(--panel); border-color: var(--line); }
+    .tab, .tool-button, .field label { background: var(--panel); border-color: var(--line); }
+    .tab.active, .button, .record-edit-actions { background: var(--mids-raised, #10334e); border-color: var(--line); }
+    .search, .filter-select, .record-edit-field input:not([type="checkbox"]),
+    .record-edit-field select, .record-edit-field textarea,
+    .inline-edit-field input:not([type="checkbox"]), .inline-edit-field select,
+    .inline-edit-field textarea { background: var(--input); border-color: var(--line); color: var(--text); }
+    th, .column-head { background: var(--mids-raised, #0d2d46); }
+    td { border-color: var(--line-soft); color: var(--text); }
+  </style>
+</head>
+<body>
+<div id="mrb-editor">
+  <header class="chrome">
+    <div class="topbar">
+      <div class="brand-mark">MIDS REBORN <small>RESURGENCE</small></div>
+      <div class="title-copy"><strong>Database Package Editor</strong><span>Unified City of Heroes authoring environment</span></div>
+      <div class="top-spacer"></div>
+      <div class="provider"><strong id="package-name">Loading database…</strong><span id="package-subtitle"></span></div>
+      <button class="button" id="validate" type="button">Validate Package</button>
+    </div>
+    <div class="menubar" role="menubar" aria-label="Database Package Editor commands">
+      <div class="menu" data-menu="file">
+        <button class="menu-button" id="menu-file" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false"><u>F</u>ile</button>
+        <div class="menu-popup" role="menu" aria-labelledby="menu-file">
+          <button class="menu-item" id="menu-save" data-command="save" type="button" role="menuitem"><span>Save &amp; Close</span><span class="menu-shortcut">Ctrl+S</span></button>
+          <button class="menu-item" id="menu-save-as" data-command="save-as" type="button" role="menuitem"><span>Save as New Custom Database…</span><span class="menu-shortcut">Ctrl+Shift+S</span></button>
+          <button class="menu-item" id="menu-restore" data-command="restore" type="button" role="menuitem"><span>Restore Previous Version…</span></button>
+          <div class="menu-separator" role="separator"></div>
+          <button class="menu-item" data-command="discard" type="button" role="menuitem"><span>Cancel &amp; Discard</span><span class="menu-shortcut">Esc</span></button>
+        </div>
+      </div>
+      <div class="menu" data-menu="edit">
+        <button class="menu-button" id="menu-edit" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false"><u>E</u>dit</button>
+        <div class="menu-popup" role="menu" aria-labelledby="menu-edit">
+          <button class="menu-item" id="menu-open-editor" data-command="open-editor" type="button" role="menuitem"><span>Edit Current Record…</span></button>
+          <div class="menu-separator" id="menu-record-separator-one" role="separator"></div>
+          <button class="menu-item" id="menu-add-record" data-command="add-record" type="button" role="menuitem"><span>Add Record…</span></button>
+          <button class="menu-item" id="menu-clone-record" data-command="clone-record" type="button" role="menuitem"><span>Clone Selected Record…</span></button>
+          <button class="menu-item" id="menu-edit-record" data-command="edit-record" type="button" role="menuitem"><span>Edit Selected Record…</span></button>
+          <button class="menu-item" id="menu-delete-record" data-command="delete-record" type="button" role="menuitem"><span>Delete Selected Record…</span><span class="menu-shortcut">Delete</span></button>
+          <div class="menu-separator" id="menu-record-separator-two" role="separator"></div>
+          <button class="menu-item" id="menu-move-up" data-command="move-up" type="button" role="menuitem"><span>Move Selected Up</span></button>
+          <button class="menu-item" id="menu-move-down" data-command="move-down" type="button" role="menuitem"><span>Move Selected Down</span></button>
+          <button class="menu-item" id="menu-add-translation" data-command="add-translation" type="button" role="menuitem" hidden><span>Add Build Translation…</span></button>
+          <button class="menu-item" id="menu-delete-translation" data-command="delete-translation" type="button" role="menuitem" hidden><span>Delete Selected Translation…</span></button>
+          <button class="menu-item" id="menu-import-image" data-command="import-image" type="button" role="menuitem" hidden><span>Import / Replace Selected Image…</span></button>
+          <button class="menu-item" id="menu-no-edit" type="button" role="menuitem" disabled hidden><span>No edit commands for this view</span></button>
+        </div>
+      </div>
+      <div class="menu" data-menu="database">
+        <button class="menu-button" id="menu-database" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false"><u>D</u>atabase</button>
+        <div class="menu-popup" role="menu" aria-labelledby="menu-database">
+          <button class="menu-item" data-command="validate" type="button" role="menuitem"><span>Validate Package</span><span class="menu-shortcut">F5</span></button>
+          <button class="menu-item" data-command="overview" type="button" role="menuitem"><span>Package Overview</span></button>
+          <button class="menu-item" data-command="refresh" type="button" role="menuitem"><span>Refresh Current View</span><span class="menu-shortcut">Ctrl+R</span></button>
+          <div class="menu-separator" role="separator"></div>
+          <button class="menu-item" data-command="queries" type="button" role="menuitem"><span>DB Queries…</span></button>
+          <button class="menu-item" data-command="diff" type="button" role="menuitem"><span>DB Diff…</span></button>
+        </div>
+      </div>
+      <div class="menu" data-menu="help">
+        <button class="menu-button" id="menu-help" type="button" role="menuitem" aria-haspopup="true" aria-expanded="false"><u>H</u>elp</button>
+        <div class="menu-popup" role="menu" aria-labelledby="menu-help">
+          <button class="menu-item" data-command="help-editor" type="button" role="menuitem"><span>Database Editor Guide</span><span class="menu-shortcut">F1</span></button>
+          <button class="menu-item" data-command="help-effects" type="button" role="menuitem"><span>Power Effect Field Reference</span></button>
+          <button class="menu-item" data-command="help-translations" type="button" role="menuitem"><span>Build Translation Guide</span></button>
+          <div class="menu-separator" role="separator"></div>
+          <button class="menu-item" data-command="help-contents" type="button" role="menuitem"><span>Mids Help Contents</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="body">
+    <nav class="sidebar" aria-label="Database editors">
+      <div class="nav-label">POWER DATABASE</div>
+      <button class="nav-button active" data-page="powers" data-workbench="power-data" type="button"><span class="nav-icon red">P</span><span>Groups, Sets &amp; Powers</span></button>
+      <button class="nav-button" data-page="entities" type="button"><span class="nav-icon purple">E</span><span>Entities &amp; Pets</span></button>
+      <div class="nav-label">ENHANCEMENTS</div>
+      <button class="nav-button" data-page="enhancements" type="button"><span class="nav-icon green">+</span><span>Enhancements</span></button>
+      <button class="nav-button" data-page="sets" type="button"><span class="nav-icon purple">S</span><span>Invention Sets</span></button>
+      <button class="nav-button" data-page="recipes" type="button"><span class="nav-icon red">R</span><span>Recipes</span></button>
+      <button class="nav-button" data-page="salvage" type="button"><span class="nav-icon">V</span><span>Salvage</span></button>
+      <div class="nav-label">ADVANCED DATA</div>
+      <button class="nav-button" data-page="class-attributes" type="button"><span class="nav-icon green">M</span><span>Attribute Modifiers</span></button>
+      <button class="nav-button" data-page="gcm" type="button"><span class="nav-icon">%</span><span>Global Chance Modifiers</span></button>
+      <button class="nav-button" data-page="compatibility" type="button"><span class="nav-icon">↔</span><span>Build Translations</span></button>
+      <button class="nav-button" data-page="assets" type="button"><span class="nav-icon purple">I</span><span>Images &amp; Assets</span></button>
+    </nav>
+    <main class="workbench" id="mrb-workbench"></main>
+  </div>
+  <footer class="statusbar">
+    <strong id="status">Active database</strong>
+    <span id="schema-status">Schema —</span>
+    <span id="selection-status">Select an editor.</span>
+    <span class="right"></span>
+    <button class="button" id="cancel" type="button">Cancel &amp; Discard</button>
+    <button class="button primary" id="save" type="button" disabled>Loading…</button>
+  </footer>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('mrb-editor');
+  const host = document.getElementById('mrb-workbench');
+  const navButtons = Array.from(root.querySelectorAll('.nav-button[data-page]'));
+  const packageName = document.getElementById('package-name');
+  const packageSubtitle = document.getElementById('package-subtitle');
+  const schemaStatus = document.getElementById('schema-status');
+  const selectionStatus = document.getElementById('selection-status');
+  const saveButton = document.getElementById('save');
+  const menus = Array.from(root.querySelectorAll('.menu'));
+  const menuButtons = Array.from(root.querySelectorAll('.menu-button'));
+  const menuItems = Array.from(root.querySelectorAll('.menu-item[data-command]'));
+  const pending = new Map();
+  const filtersBySection = new Map();
+  let sequence = 0;
+  let page = 'powers';
+  let hostContext = null;
+  let activeRecord = null;
+  let currentCount = 0;
+  let activeWorkbenchCleanup = null;
+  const recordViewStack = [];
+
+  const configs = {
+    overview: { title: 'Package Overview', subtitle: 'Identity, provenance, coverage, and validation', editor: 'overview' },
+    entities: { title: 'Entity Editor', subtitle: 'Entity identities, assigned powersets, and upgrade powers', editor: 'entities' },
+    enhancements: { title: 'Enhancement Editor', subtitle: 'Enhancement records, classes, effects, schedules, and set membership', editor: 'enhancements' },
+    sets: { title: 'Invention Set Editor', subtitle: 'Set members, level limits, PvE bonuses, and PvP/special bonuses', editor: 'sets' },
+    recipes: { title: 'Recipe Editor', subtitle: 'Recipe identities, level entries, costs, and salvage ingredients', editor: 'recipes' },
+    salvage: { title: 'Salvage Editor', subtitle: 'Salvage identity, rarity, origin, level range, and recipe usage', editor: 'salvage' },
+    'class-attributes': { title: 'AttribMod Editor', subtitle: 'Attribute modifier tables by archetype and character level', editor: 'class-attributes' },
+    gcm: { title: 'Global Chance Modifiers Editor', subtitle: 'Effect identifiers using global chance-modifier behavior', editor: 'gcm' },
+    assets: { title: 'Images & Asset Editor', subtitle: 'Shared, inherited, and custom Mids image assignments', editor: 'assets' },
+    compatibility: { title: 'Build Translations', subtitle: 'Legacy names, provider aliases, and current targets', editor: 'compatibility' }
+  };
+
+  const typedEditorPages = new Set(['powers', 'entities', 'enhancements', 'sets', 'recipes', 'salvage', 'class-attributes', 'gcm']);
+  const editableRecordSections = new Set(['archetypes', 'powersets', 'powers', 'entities', 'enhancements', 'sets', 'recipes', 'salvage', 'class-attributes', 'gcm']);
+
+  function canAuthor() { return Boolean(hostContext && hostContext.canAuthor); }
+  function sourceIsCustom() { return Boolean(hostContext && hostContext.sourceIsCustom); }
+  function hasUnsavedDraft() { return Boolean(hostContext && hostContext.hasUnsavedDraft); }
+  function authoringModeText() {
+    if (sourceIsCustom()) return 'Custom database · editable';
+    if (hasUnsavedDraft()) return 'Unsaved provider edits · current database unchanged until saved';
+    return 'Provider database · Save & Close updates this database';
+  }
+  function saveActionText() {
+    return 'Save & Close';
+  }
+  function updateHostChrome() {
+    if (!hostContext) return;
+    packageName.textContent = '● ' + (hostContext.name || 'Active database');
+    packageSubtitle.textContent = ' · ' + authoringModeText();
+    schemaStatus.textContent = 'Schema ' + String(hostContext.schema || '—') + ' · ' + String(hostContext.version || '');
+    saveButton.textContent = saveActionText();
+    saveButton.disabled = false;
+  }
+
+  function authoringSection() { return page === 'powers' ? 'powers' : page; }
+  function selectedRecordExists() {
+    return Boolean(activeRecord || root.querySelector('tr.selected, .row-item.selected, .asset-tile.selected'));
+  }
+  function setActiveRecord(record) {
+    activeRecord = record;
+    updateMenuState();
+  }
+  function closeMenus(returnFocus) {
+    const openButton = root.querySelector('.menu.open > .menu-button');
+    menus.forEach(menu => {
+      menu.classList.remove('open');
+      menu.querySelector('.menu-button').setAttribute('aria-expanded', 'false');
+    });
+    if (returnFocus && openButton) openButton.focus();
+  }
+  function enabledMenuItems(menu) {
+    return Array.from(menu.querySelectorAll('.menu-item:not([hidden]):not(:disabled)'));
+  }
+  function openMenu(menu, focusItem) {
+    closeMenus(false);
+    menu.classList.add('open');
+    menu.querySelector('.menu-button').setAttribute('aria-expanded', 'true');
+    if (focusItem) enabledMenuItems(menu)[0]?.focus();
+  }
+  function updateMenuState() {
+    if (!hostContext) return;
+    const authoring = canAuthor();
+    const hasSelection = selectedRecordExists();
+    const typedArea = typedEditorPages.has(page);
+    const saveLabel = document.querySelector('#menu-save > span:first-child');
+    saveLabel.textContent = saveActionText();
+    document.getElementById('menu-save-as').hidden = !sourceIsCustom();
+    document.getElementById('menu-restore').disabled = !hostContext.canRestorePrevious;
+
+    const genericIds = ['menu-open-editor', 'menu-add-record', 'menu-clone-record', 'menu-edit-record',
+      'menu-delete-record', 'menu-move-up', 'menu-move-down'];
+    genericIds.forEach(id => document.getElementById(id).hidden = !typedArea);
+    document.getElementById('menu-record-separator-one').hidden = !typedArea;
+    document.getElementById('menu-record-separator-two').hidden = !typedArea;
+    document.querySelector('#menu-open-editor > span').textContent = 'Edit Current Record…';
+    const canEditSelection = authoring && activeRecord && editableRecordSections.has(activeRecord.section);
+    document.getElementById('menu-open-editor').disabled = !canEditSelection;
+    document.getElementById('menu-add-record').disabled = !authoring;
+    ['menu-clone-record', 'menu-delete-record', 'menu-move-up', 'menu-move-down']
+      .forEach(id => document.getElementById(id).disabled = !authoring || !hasSelection);
+    document.getElementById('menu-edit-record').disabled = !canEditSelection;
+
+    const compatibility = page === 'compatibility';
+    document.getElementById('menu-add-translation').hidden = !compatibility;
+    document.getElementById('menu-delete-translation').hidden = !compatibility;
+    document.getElementById('menu-add-translation').disabled = !authoring;
+    document.getElementById('menu-delete-translation').disabled = !authoring ||
+      !String(activeRecord?.id || '').startsWith('legacy:');
+
+    const assets = page === 'assets';
+    document.getElementById('menu-import-image').hidden = !assets;
+    document.getElementById('menu-import-image').disabled = !authoring || !activeRecord;
+    document.getElementById('menu-no-edit').hidden = typedArea || compatibility || assets;
+  }
+
+  function executeCommand(command) {
+    closeMenus(false);
+    if (command === 'save') requestAction('saveDatabase', 'save');
+    else if (command === 'save-as') requestAction('saveDatabaseAs', 'save-as');
+    else if (command === 'restore') requestAction('restorePrevious', 'restore');
+    else if (command === 'discard') requestAction('closeEditor', 'close');
+    else if (command === 'open-editor' || command === 'edit-record') editActiveRecord();
+    else if (['add-record', 'clone-record', 'delete-record', 'move-up', 'move-down'].includes(command))
+      mutateActiveRecord(command.replace('-record', '').replace('move-', 'move-'));
+    else if (command === 'add-translation') openTranslationWizard();
+    else if (command === 'delete-translation') requestAction('deleteTranslation', 'compatibility', { id: String(activeRecord?.id || '') });
+    else if (command === 'import-image') requestAction('importAsset', 'assets', { id: String(activeRecord?.id || '') });
+    else if (command === 'validate') post({ type: 'validate', requestId: nextRequest() });
+    else if (command === 'overview') navigate('overview', false);
+    else if (command === 'refresh') navigate(page, false);
+    else if (command === 'queries' || command === 'diff') requestAction('openUtility', command);
+    else if (command === 'help-editor') requestAction('openHelp', 'database-editor');
+    else if (command === 'help-effects') requestAction('openHelp', 'database-effects');
+    else if (command === 'help-translations') requestAction('openHelp', 'database-translations');
+    else if (command === 'help-contents') requestAction('openHelp', 'overview');
+  }
+
+  menuButtons.forEach((button, index) => {
+    button.addEventListener('click', event => {
+      event.stopPropagation();
+      const menu = button.closest('.menu');
+      if (menu.classList.contains('open')) closeMenus(true);
+      else openMenu(menu, false);
+    });
+    button.addEventListener('pointerenter', () => {
+      const open = root.querySelector('.menu.open');
+      const menu = button.closest('.menu');
+      if (open && open !== menu) openMenu(menu, false);
+    });
+    button.addEventListener('keydown', event => {
+      if (event.key === 'ArrowDown' || event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openMenu(button.closest('.menu'), true);
+      } else if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        const direction = event.key === 'ArrowRight' ? 1 : -1;
+        menuButtons[(index + direction + menuButtons.length) % menuButtons.length].focus();
+      }
+    });
+  });
+  menuItems.forEach(item => {
+    item.addEventListener('click', () => !item.disabled && executeCommand(item.dataset.command));
+    item.addEventListener('keydown', event => {
+      const menu = item.closest('.menu');
+      const items = enabledMenuItems(menu);
+      const index = items.indexOf(item);
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        const direction = event.key === 'ArrowDown' ? 1 : -1;
+        items[(index + direction + items.length) % items.length]?.focus();
+      } else if (event.key === 'Home' || event.key === 'End') {
+        event.preventDefault();
+        items[event.key === 'Home' ? 0 : items.length - 1]?.focus();
+      } else if (event.key === 'Escape') {
+        event.preventDefault();
+        closeMenus(true);
+      } else if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        const menuIndex = menus.indexOf(menu);
+        const direction = event.key === 'ArrowRight' ? 1 : -1;
+        openMenu(menus[(menuIndex + direction + menus.length) % menus.length], true);
+      }
+    });
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!event.target.closest('.menu')) closeMenus(false);
+  });
+  document.addEventListener('keydown', event => {
+    const key = event.key.toLowerCase();
+    const altMenu = event.altKey ? ({ f: 'file', e: 'edit', d: 'database', h: 'help' })[key] : null;
+    if (altMenu) {
+      event.preventDefault();
+      openMenu(root.querySelector(`.menu[data-menu="${altMenu}"]`), true);
+      return;
+    }
+    if (event.key === 'F1') { event.preventDefault(); executeCommand('help-editor'); }
+    else if (event.key === 'F5') { event.preventDefault(); executeCommand('validate'); }
+    else if (event.ctrlKey && event.shiftKey && key === 's' && sourceIsCustom()) { event.preventDefault(); executeCommand('save-as'); }
+    else if (event.ctrlKey && key === 's') { event.preventDefault(); executeCommand('save'); }
+    else if (event.ctrlKey && key === 'r') { event.preventDefault(); executeCommand('refresh'); }
+    else if (event.key === 'Delete' && !document.getElementById('menu-delete-record').disabled) { event.preventDefault(); executeCommand('delete-record'); }
+    else if (event.key === 'Escape' && !root.querySelector('.menu.open')) window.close();
+  });
+
+  function post(message) {
+    if (window.chrome && window.chrome.webview) window.chrome.webview.postMessage(message);
+  }
+  function nextRequest() { sequence += 1; return sequence; }
+  function sectionBelongsToCurrentPage(section) {
+    if (page === 'powers') return ['power-groups', 'archetypes', 'powersets', 'powers'].includes(section);
+    if (page === 'compatibility') return ['compatibility', 'compatibility-epochs'].includes(section);
+    return section === page;
+  }
+  function requestSection(section, query, filters, callback, offset = 0) {
+    if (!sectionBelongsToCurrentPage(section)) return;
+    const requestId = nextRequest();
+    pending.set(requestId, { section: section, page: page, callback: callback });
+    post({ type: 'loadSection', requestId: requestId, section: section, query: query || '', filters: filters || [], offset: offset });
+  }
+  function createVirtualSource(viewport, bounds, paint, onFirstPage) {
+    let section = '';
+    let query = '';
+    let filters = [];
+    let generation = 0;
+    let count = 0;
+    let pageSize = 300;
+    let loaded = false;
+    let scrollScheduled = false;
+    let revision = 0;
+    let lastPaintKey = '';
+    const records = new Map();
+    const inFlight = new Set();
+
+    function requestPage(offset) {
+      if (inFlight.has(offset) || (loaded && offset >= count)) return;
+      inFlight.add(offset);
+      const requestedGeneration = generation;
+      requestSection(section, query, filters, message => {
+        if (requestedGeneration !== generation) return;
+        inFlight.delete(offset);
+        pageSize = message.pageSize || pageSize;
+        count = message.count || 0;
+        loaded = true;
+        (message.items || []).forEach((item, index) => records.set(message.offset + index, item));
+        revision += 1;
+        refresh();
+        if (offset === 0 && onFirstPage) onFirstPage(message);
+      }, offset);
+    }
+
+    function refresh(force = false) {
+      const range = bounds(count);
+      const paintKey = `${generation}:${revision}:${count}:${range.start}:${range.end}:${loaded}`;
+      if (force || paintKey !== lastPaintKey) {
+        paint(count, records, range.start, range.end, loaded);
+        lastPaintKey = paintKey;
+      }
+      if (!loaded) { requestPage(0); return; }
+      if (!count) return;
+      const first = Math.max(0, range.start - 100);
+      const last = Math.min(count - 1, range.end + 100);
+      for (let offset = Math.floor(first / pageSize) * pageSize; offset <= last; offset += pageSize) {
+        if (!records.has(offset)) requestPage(offset);
+      }
+    }
+
+    viewport.addEventListener('scroll', () => {
+      if (scrollScheduled) return;
+      scrollScheduled = true;
+      window.requestAnimationFrame(() => { scrollScheduled = false; refresh(); });
+    }, { passive: true });
+
+    return {
+      clear() {
+        generation += 1;
+        count = 0;
+        loaded = true;
+        records.clear();
+        inFlight.clear();
+        lastPaintKey = '';
+        viewport.scrollTop = 0;
+        refresh();
+      },
+      reload(nextSection, nextQuery, nextFilters) {
+        generation += 1;
+        section = nextSection;
+        query = nextQuery || '';
+        filters = nextFilters || [];
+        count = 0;
+        loaded = false;
+        records.clear();
+        inFlight.clear();
+        lastPaintKey = '';
+        viewport.scrollTop = 0;
+        refresh();
+      },
+      refresh,
+      get count() { return count; }
+    };
+  }
+  function requestRecord(section, id, callback) {
+    if (!sectionBelongsToCurrentPage(section)) return;
+    const requestId = nextRequest();
+    pending.set(requestId, { section: section, page: page, callback: callback });
+    post({ type: 'loadRecord', requestId: requestId, section: section, id: String(id) });
+  }
+  function requestAction(type, section, details, callback) {
+    const requestId = nextRequest();
+    pending.set(requestId, { section: section, page: page, callback: callback || null });
+    post(Object.assign({ type: type, requestId: requestId, section: section || page }, details || {}));
+  }
+  function editActiveRecord() {
+    const content = document.querySelector('.record-screen .record-content');
+    if (activeRecord && !activeRecord.editor && activeRecord.section && activeRecord.id !== undefined && activeRecord.section !== 'power-groups') {
+      requestRecord(activeRecord.section, String(activeRecord.id), record => openRecordScreen(activeRecord.section, record, null, true));
+      return;
+    }
+    if (!activeRecord || !activeRecord.editor || !content) {
+      setStatus('Open a record with editable data first.');
+      return;
+    }
+    if (activeRecord.section === 'powers') renderPowerEditor(content, activeRecord.section, activeRecord);
+    else renderRecordEditor(content, activeRecord.section, activeRecord);
+  }
+  function mutateActiveRecord(command, section, record) {
+    const target = record || activeRecord;
+    const targetSection = section || target?.section || authoringSection();
+    if (command !== 'add' && (!target || target.id === undefined || target.id === null)) {
+      setStatus('Select a record before using ' + command + '.');
+      return;
+    }
+    if (command === 'delete' && !window.confirm(`Delete ${target.title || target.name || 'the selected record'} from this editing draft?`)) return;
+    requestAction('mutateRecord', targetSection, {
+      command: command,
+      id: target && target.id !== undefined ? String(target.id) : '',
+      contextId: target?.contextId ? String(target.contextId) : ''
+    }, message => {
+      if (!message.changed) return;
+      if (message.record) openRecordScreen(targetSection, message.record, host.querySelector('.record-screen') ? null : undefined);
+      else navigate(page, false);
+    });
+  }
+  function setPageForRecord(nextPage) {
+    pending.clear();
+    page = nextPage;
+    activeRecord = null;
+    navButtons.forEach(button => button.classList.toggle('active', button.dataset.page === page));
+    updateMenuState();
+  }
+  function captureRecordView() {
+    const element = host.firstElementChild;
+    if (!element) return null;
+    return {
+      element, page, activeRecord, count: currentCount, status: selectionStatus.textContent,
+      scroll: Array.from(element.querySelectorAll('*')).filter(item => item.scrollTop || item.scrollLeft)
+        .map(item => ({ item, top: item.scrollTop, left: item.scrollLeft }))
+    };
+  }
+  function returnToPreviousView() {
+    const previous = recordViewStack.pop();
+    if (!previous) { navigate(page, false); return; }
+    setPageForRecord(previous.page);
+    host.replaceChildren(previous.element);
+    currentCount = previous.count;
+    setActiveRecord(previous.activeRecord);
+    setStatus(previous.status);
+    previous.scroll.forEach(position => { position.item.scrollTop = position.top; position.item.scrollLeft = position.left; });
+  }
+  function openRelatedRecord(related) {
+    if (!related || !related.section || related.id === undefined || related.id === null) return;
+    const returnView = captureRecordView();
+    setPageForRecord(related.section);
+    requestRecord(related.section, String(related.id), record => openRecordScreen(related.section, record, returnView));
+  }
+  function node(tag, className, text) {
+    const value = document.createElement(tag);
+    if (className) value.className = className;
+    if (text !== undefined) value.textContent = text;
+    return value;
+  }
+  function setStatus(text) { selectionStatus.textContent = text; }
+
+  function recordImageFallback(className, alt, failedSource) {
+    const fallback = node('span', (className || 'record-icon') + ' image-fallback', (alt || '?').trim().charAt(0).toUpperCase() || '?');
+    fallback.title = (alt || 'Record') + ' image unavailable';
+    if (failedSource) fallback.dataset.failedSrc = failedSource;
+    return fallback;
+  }
+
+  function recordImage(url, className, alt, fallbackWhenMissing) {
+    if (!url) return fallbackWhenMissing ? recordImageFallback(className, alt) : null;
+    const image = node('img', className || 'record-icon');
+    image.src = url;
+    image.alt = alt || '';
+    image.loading = 'lazy';
+    image.addEventListener('error', () => {
+      image.replaceWith(recordImageFallback(className, alt, image.currentSrc || image.src));
+    });
+    return image;
+  }
+
+  function mutationButtons(section) {
+    const fragment = document.createDocumentFragment();
+    const commands = [['Up', 'move-up'], ['Down', 'move-down'], ['Add…', 'add'], ['Clone…', 'clone'], ['Edit…', 'edit'], ['Delete', 'delete']];
+    commands.forEach(([label, command]) => {
+      const button = node('button', 'tool-button', label);
+      button.type = 'button';
+      button.disabled = !canAuthor();
+      button.title = button.disabled ? 'This database cannot be authored.' : 'Use the unified database workspace.';
+      button.addEventListener('click', () => command === 'edit' ? editActiveRecord() : mutateActiveRecord(command, section || page));
+      fragment.appendChild(button);
+    });
+    return fragment;
+  }
+
+  function editorFrame(title, subtitle, editorName) {
+    const editor = node('section', 'editor');
+    editor.dataset.legacyEditor = editorName;
+    const head = node('header', 'editor-head');
+    const iconMap = {
+      powers: ['P', 'red'], entities: ['E', 'purple'], enhancements: ['+', 'green'],
+      sets: ['S', 'purple'], recipes: ['R', 'red'], salvage: ['V', ''],
+      'class-attributes': ['M', 'green'], gcm: ['%', ''], compatibility: ['↔', ''], assets: ['I', 'purple']
+    };
+    const iconDefinition = iconMap[editorName] || ['D', ''];
+    head.appendChild(node('span', 'nav-icon ' + iconDefinition[1], iconDefinition[0]));
+    const titleBlock = node('div', 'editor-title');
+    titleBlock.append(node('h1', '', title), node('p', '', subtitle));
+    const actions = node('div', 'editor-actions');
+    const queries = node('button', 'tool-button', 'DB Queries');
+    queries.type = 'button';
+    queries.addEventListener('click', () => requestAction('openUtility', 'queries'));
+    const diff = node('button', 'tool-button', 'DB Diff');
+    diff.type = 'button';
+    diff.addEventListener('click', () => requestAction('openUtility', 'diff'));
+    actions.append(queries, diff);
+    head.append(titleBlock, actions);
+    const content = node('div', 'editor-content');
+    editor.append(head, content);
+    host.replaceChildren(editor);
+    return { editor: editor, actions: actions, content: content };
+  }
+
+  function renderFilters(container, message, reload, append) {
+    container.querySelectorAll('.filter-select').forEach(item => item.remove());
+    (message.filters || []).forEach(definition => {
+      const select = node('select', 'filter-select');
+      select.dataset.filterKey = definition.key;
+      select.setAttribute('aria-label', definition.label);
+      const all = node('option', '', 'All ' + definition.label.toLowerCase());
+      all.value = '';
+      select.appendChild(all);
+      (definition.options || []).forEach(option => {
+        const item = node('option', '', option.label);
+        item.value = option.value;
+        item.selected = option.value === definition.selected;
+        select.appendChild(item);
+      });
+      select.addEventListener('change', () => {
+        const current = filtersBySection.get(page) || new Map();
+        if (select.value) current.set(definition.key, select.value);
+        else current.delete(definition.key);
+        filtersBySection.set(page, current);
+        reload();
+      });
+      if (append) container.appendChild(select);
+      else container.prepend(select);
+    });
+  }
+
+  function createVirtualTable(container, onSelect, onOpen) {
+    const table = node('table', 'virtual-table');
+    const thead = node('thead');
+    const headings = node('tr');
+    const tbody = node('tbody');
+    const empty = node('div', 'empty', 'No records match the current filters.');
+    empty.hidden = true;
+    thead.appendChild(headings);
+    table.append(thead, tbody);
+    container.replaceChildren(table, empty);
+    let columns = ['Name', 'Details'];
+    let selectedId = null;
+
+    function gap(rows) {
+      if (!rows) return null;
+      const row = node('tr', 'virtual-gap');
+      const cell = node('td');
+      cell.colSpan = columns.length;
+      cell.style.height = `${rows * 40}px`;
+      row.appendChild(cell);
+      return row;
+    }
+
+    return {
+      viewport: container,
+      setColumns(labels) {
+        columns = labels || columns;
+        headings.replaceChildren(...columns.map(label => node('th', '', label)));
+      },
+      resetSelection() { selectedId = null; },
+      selectFirst() { tbody.querySelector('tr[data-record-id]')?.click(); },
+      bounds(count) {
+        const first = Math.max(0, Math.floor(Math.max(0, container.scrollTop - thead.offsetHeight) / 40));
+        const start = Math.max(0, Math.floor(Math.max(0, first - 10) / 20) * 20);
+        return { start, end: Math.min(count, start + Math.ceil(container.clientHeight / 40) + 50) };
+      },
+      paint(count, records, start, end, loaded) {
+        empty.hidden = !loaded || count !== 0;
+        const fragment = document.createDocumentFragment();
+        const before = gap(start);
+        if (before) fragment.appendChild(before);
+        for (let index = start; index < end; index += 1) {
+          const item = records.get(index);
+          const row = node('tr', item ? '' : 'virtual-loading');
+          if (item) {
+            row.dataset.recordId = item.id;
+            if (item.id === selectedId) row.classList.add('selected');
+            (item.cells || [item.name, item.meta]).forEach((value, cellIndex) => {
+              const cell = node('td');
+              if (cellIndex === 0) {
+                const image = recordImage(item.icon, 'row-icon', item.name);
+                if (image) cell.appendChild(image);
+              }
+              cell.appendChild(document.createTextNode(value || '—'));
+              row.appendChild(cell);
+            });
+            row.addEventListener('click', () => {
+              selectedId = item.id;
+              tbody.querySelectorAll('tr[data-record-id]').forEach(entry => entry.classList.toggle('selected', entry === row));
+              onSelect(item);
+            });
+            if (onOpen) row.addEventListener('dblclick', () => onOpen(item));
+          } else {
+            const cell = node('td');
+            cell.colSpan = columns.length;
+            row.appendChild(cell);
+          }
+          fragment.appendChild(row);
+        }
+        const after = gap(count - end);
+        if (after) fragment.appendChild(after);
+        tbody.replaceChildren(fragment);
+      }
+    };
+  }
+
+  function createVirtualTableSource(container, onSelect, onOpen, onFirstPage) {
+    const view = createVirtualTable(container, onSelect, onOpen);
+    const source = createVirtualSource(view.viewport,
+      count => view.bounds(count),
+      (count, records, start, end, loaded) => view.paint(count, records, start, end, loaded),
+      message => {
+        view.setColumns(message.columns);
+        source.refresh(true);
+        if (onFirstPage) onFirstPage(message);
+        view.selectFirst();
+      });
+    return { reload(section, query, filters) { view.resetSelection(); source.reload(section, query, filters); }, source, view };
+  }
+
+  function createVirtualAssetGrid(grid, onSelect, onFirstPage) {
+    const space = node('div', 'virtual-space');
+    const rows = node('div', 'virtual-rows asset-virtual-rows');
+    space.appendChild(rows);
+    grid.replaceChildren(space);
+    let selectedId = null;
+    const columns = () => Math.max(1, Math.floor((grid.clientWidth - 8) / 128));
+    const source = createVirtualSource(grid,
+      count => {
+        const size = columns();
+        const firstRow = Math.floor(grid.scrollTop / 110);
+        const startRow = Math.max(0, Math.floor(Math.max(0, firstRow - 2) / 4) * 4);
+        return {
+          start: startRow * size,
+          end: Math.min(count, (startRow + Math.ceil(grid.clientHeight / 110) + 12) * size)
+        };
+      },
+      (count, records, start, end, loaded) => {
+        const size = columns();
+        space.style.height = `${Math.ceil(count / size) * 110 + 14}px`;
+        rows.style.top = `${Math.floor(start / size) * 110 + 7}px`;
+        rows.style.gridTemplateColumns = `repeat(${size}, minmax(0, 1fr))`;
+        const fragment = document.createDocumentFragment();
+        for (let index = start; index < end; index += 1) {
+          const item = records.get(index);
+          const tile = node('button', 'asset-tile' + (item?.id === selectedId ? ' selected' : ''));
+          tile.type = 'button';
+          if (item) {
+            tile.dataset.recordId = item.id;
+            const image = recordImage(item.icon, 'asset-tile-image', item.name);
+            if (image) tile.appendChild(image);
+            tile.appendChild(node('span', '', item.name));
+            tile.addEventListener('click', () => {
+              selectedId = item.id;
+              rows.querySelectorAll('.asset-tile').forEach(entry => entry.classList.toggle('selected', entry === tile));
+              onSelect(item);
+            });
+          } else tile.disabled = true;
+          fragment.appendChild(tile);
+        }
+        if (!count && loaded) fragment.appendChild(node('div', 'empty', 'No matching images.'));
+        rows.replaceChildren(fragment);
+      },
+      message => {
+        if (onFirstPage) onFirstPage(message);
+        rows.querySelector('.asset-tile[data-record-id]')?.click();
+      });
+    const observer = new ResizeObserver(() => source.refresh(true));
+    observer.observe(grid);
+    return {
+      reload(section, query, filters) { selectedId = null; source.reload(section, query, filters); },
+      dispose() { observer.disconnect(); },
+      source
+    };
+  }
+
+  function renderRecord(container, message, selectedGroupId) {
+    setActiveRecord(message);
+    container.replaceChildren();
+    container.classList.remove('table-workspace-active');
+    const head = node('div', 'record-head');
+    const title = node('div', 'record-title');
+    const image = recordImage(message.icon, 'record-icon', message.title);
+    const copy = node('div');
+    copy.append(node('h2', '', message.title || 'Record'), node('p', '', message.subtitle || ''));
+    if (image) title.appendChild(image);
+    title.appendChild(copy);
+    head.appendChild(title);
+    const tabs = node('div', 'tabs');
+    const body = node('div', 'record-body');
+    const groups = message.groups || [];
+    const selectedGroup = groups.find(group => group.id === selectedGroupId) || groups[0];
+    groups.forEach(group => {
+      const button = node('button', 'tab' + (group === selectedGroup ? ' active' : ''), group.title || 'Details');
+      button.type = 'button';
+      button.dataset.groupId = group.id || '';
+      button.addEventListener('click', () => {
+        tabs.querySelectorAll('.tab').forEach(entry => entry.classList.remove('active'));
+        button.classList.add('active');
+        renderGroup(body, group);
+      });
+      tabs.appendChild(button);
+    });
+    container.append(head, tabs, body);
+    if (selectedGroup) renderGroup(body, selectedGroup);
+    else body.appendChild(node('div', 'empty', 'No detail groups are available.'));
+    setStatus((message.title || 'Record') + ' · ' + (message.subtitle || ''));
+  }
+
+  function renderGroup(container, group) {
+    const workspace = Boolean(group.table && group.table.workspace);
+    container.classList.toggle('table-workspace-body', workspace);
+    if (container.parentElement) container.parentElement.classList.toggle('table-workspace-active', workspace);
+    container.replaceChildren();
+    appendGroupContents(container, group);
+  }
+
+  function appendGroupContents(container, group) {
+    if ((group.fields || []).length) {
+      const fields = node('div', 'field-grid');
+      group.fields.forEach(field => {
+        const row = node('div', 'field');
+        row.append(node('label', '', field.label), node('div', '', field.value || '—'));
+        fields.appendChild(row);
+      });
+      container.appendChild(fields);
+    }
+    if (group.effects) renderEffectCards(container, group.effects);
+    if (group.table) {
+      const wrap = node('div', 'record-table' + (group.table.workspace ? ' workspace-table' : '') + (group.table.matrix ? ' level-matrix' : ''));
+      const table = node('table');
+      if (!group.table.workspace) table.appendChild(node('caption', '', group.table.title || group.title));
+      const thead = node('thead');
+      const heading = node('tr');
+      (group.table.headers || []).forEach(value => heading.appendChild(node('th', '', value)));
+      thead.appendChild(heading);
+      const tbody = node('tbody');
+      (group.table.rows || []).forEach(values => {
+        const row = node('tr');
+        values.forEach(value => row.appendChild(node('td', '', value || '—')));
+        tbody.appendChild(row);
+      });
+      table.append(thead, tbody);
+      wrap.appendChild(table);
+      container.appendChild(wrap);
+    }
+    if (group.note) container.appendChild(node('div', 'record-note', group.note));
+    if (!(group.fields || []).length && !(group.effects || []).length && !group.table && !group.note) container.appendChild(node('div', 'empty', 'No values are stored for this group.'));
+  }
+
+  function renderEffectCards(container, effects) {
+    const list = node('div', 'effect-list');
+    effects.forEach(effect => {
+      const card = node('article', 'effect-card');
+      card.setAttribute('aria-label', `Effect ${effect.index}: ${effect.kind}`);
+
+      const head = node('div', 'effect-card-head');
+      head.appendChild(node('span', 'effect-kind-icon', (effect.kind || '?').slice(0, 1).toUpperCase()));
+      const headCopy = node('div', 'effect-card-head-copy');
+      headCopy.append(node('span', 'effect-chance', effect.chance || 'Chance not stored'), node('span', 'effect-number', `Effect ${effect.index}`));
+      head.appendChild(headCopy);
+      const badges = node('div', 'effect-badges');
+      badges.append(node('span', 'effect-badge', effect.recipient || 'Unspecified'), node('span', 'effect-badge', effect.mode || 'Any'));
+      if (effect.requiresToHit) badges.appendChild(node('span', 'effect-badge attention', 'To-hit check'));
+      if (effect.cancelOnMiss) badges.appendChild(node('span', 'effect-badge attention', 'Stops on miss'));
+      head.appendChild(badges);
+
+      const outcome = node('div', 'effect-outcome');
+      const name = node('div', 'effect-name', effect.kind || 'Effect');
+      name.appendChild(node('small', '', effect.detail || 'No subtype'));
+      outcome.append(name, node('div', 'effect-summary', effect.outcome || 'No effect summary is available.'));
+
+      const condition = node('div', 'effect-condition' + (effect.condition === 'Always' ? ' always' : ''));
+      condition.append(node('strong', '', 'Applies when'), node('code', '', effect.condition || 'Always'));
+
+      const technical = document.createElement('details');
+      technical.className = 'effect-technical';
+      technical.appendChild(node('summary', '', 'Technical details'));
+      const technicalGrid = node('div', 'effect-technical-grid');
+      (effect.technical || []).forEach(item => {
+        const field = node('div', 'effect-technical-item');
+        field.append(node('label', '', item.label), node('div', '', item.value || '—'));
+        technicalGrid.appendChild(field);
+      });
+      const source = node('div', 'effect-technical-item effect-source');
+      source.append(node('label', '', 'Source'), node('div', '', effect.source || 'Runtime'));
+      technicalGrid.appendChild(source);
+      technical.appendChild(technicalGrid);
+
+      card.append(head, outcome);
+      if (effect.reference) card.appendChild(effectReferenceRow(effect.reference));
+      card.append(condition, technical);
+      list.appendChild(card);
+    });
+    container.appendChild(list);
+  }
+
+  function effectReferenceRow(reference, pending) {
+    const row = node('div', 'effect-reference');
+    const name = node('span', 'effect-reference-name', reference.name || reference.uid || 'No target recorded');
+    if (reference.uid) name.appendChild(node('small', '', reference.uid));
+    row.appendChild(name);
+    if (pending) row.appendChild(node('span', 'effect-reference-missing', 'Apply Changes to follow this edited reference.'));
+    else if (reference.id !== undefined && reference.id !== null) {
+      const open = node('button', 'button', reference.label || 'Open referenced record');
+      open.type = 'button';
+      open.addEventListener('click', () => openRelatedRecord(reference));
+      row.appendChild(open);
+    } else row.appendChild(node('span', 'effect-reference-missing', 'Target not found in this database.'));
+    if (!pending && reference.powers?.length) {
+      const powers = node('details', 'effect-reference-powers');
+      powers.appendChild(node('summary', '', `Summoned powers (${reference.powers.length})`));
+      const list = node('div', 'effect-reference-power-list');
+      reference.powers.forEach(power => {
+        const open = node('button', 'button', power.name || power.uid);
+        open.type = 'button';
+        open.title = power.uid;
+        open.addEventListener('click', () => openRelatedRecord(power));
+        list.appendChild(open);
+      });
+      powers.appendChild(list);
+      row.appendChild(powers);
+    }
+    return row;
+  }
+
+  function draftEffectReference(draft) {
+    const kind = String(effectDraftValue(draft, 'EffectType', draft.display?.kind || ''));
+    const section = kind === 'GrantPower' || kind === 'ExecutePower' ? 'powers'
+      : kind === 'EntCreate' || kind === 'EntCreate_x' ? 'entities' : null;
+    if (!section) return null;
+    const uid = String(effectDraftValue(draft, 'Summon', '') || '').trim();
+    const saved = draft.display?.reference;
+    const current = saved && saved.kind === kind && saved.uid === uid;
+    return {
+      reference: current ? saved : { name: uid, uid, label: '', section },
+      pending: !current
+    };
+  }
+
+  function cloneEditorData(value) {
+    return value === undefined || value === null ? value : JSON.parse(JSON.stringify(value));
+  }
+
+  function appendInlineEditorField(host, field, options) {
+    const settings = options || {};
+    const wrap = node('div', 'inline-edit-field' + (field.type === 'textarea' || field.type === 'flags' ? ' wide' : ''));
+    const id = `${settings.prefix || 'inline'}-${field.key.replaceAll('.', '-')}`;
+    const label = node('label', '', field.label || field.key);
+    label.htmlFor = id;
+    if (field.type === 'flags') {
+      const selected = new Set(String(field.value ?? '').split(',').map(value => value.trim()).filter(value => value && value !== 'None'));
+      const editor = document.createElement('details');
+      editor.className = 'flags-editor';
+      editor.id = id;
+      editor.dataset.editorKey = field.key;
+      const summary = document.createElement('summary');
+      const list = node('div', 'flag-options');
+      const choices = [];
+      const refresh = notify => {
+        const checked = choices.filter(choice => choice.input.checked);
+        field.value = checked.length ? checked.map(choice => choice.value).join(', ') : 'None';
+        summary.textContent = checked.length ? checked.map(choice => choice.label).join(', ') : 'None';
+        summary.title = summary.textContent;
+        if (notify && settings.onChange) settings.onChange(editor, field);
+      };
+      (field.flagOptions || []).forEach(option => {
+        const choice = document.createElement('label');
+        choice.className = 'flag-option';
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.value = option.value;
+        input.checked = selected.has(option.value);
+        choice.append(input, node('span', '', option.label || option.value));
+        list.appendChild(choice);
+        choices.push({ input: input, value: option.value, label: option.label || option.value });
+        input.addEventListener('change', () => refresh(true));
+      });
+      refresh(false);
+      editor.append(summary, list);
+      wrap.append(label, editor);
+      if (field.hint) wrap.appendChild(node('small', '', field.hint));
+      host.appendChild(wrap);
+      return editor;
+    }
+    let input;
+    if (field.type === 'textarea') input = document.createElement('textarea');
+    else if (field.type === 'select') {
+      input = document.createElement('select');
+      (field.options || []).forEach(value => {
+        const option = node('option', '', value);
+        option.value = value;
+        option.selected = value === String(field.value ?? '');
+        input.appendChild(option);
+      });
+    } else {
+      input = document.createElement('input');
+      input.type = field.type === 'checkbox' ? 'checkbox' : field.type === 'number' ? 'number' : 'text';
+    }
+    input.id = id;
+    if (settings.record) input.dataset.recordEditorKey = field.key;
+    if (field.type === 'checkbox') {
+      input.checked = String(field.value).toLowerCase() === 'true';
+      const check = node('div', 'check-editor');
+      check.append(input, document.createTextNode('Enabled'));
+      wrap.append(label, check);
+    } else {
+      input.value = field.value ?? '';
+      if (field.step) input.step = field.step;
+      wrap.append(label, input);
+    }
+    const update = () => {
+      field.value = input.type === 'checkbox' ? input.checked : input.value;
+      if (settings.onChange) settings.onChange(input, field);
+    };
+    input.addEventListener('input', update);
+    input.addEventListener('change', update);
+    if (field.hint) wrap.appendChild(node('small', '', field.hint));
+    host.appendChild(wrap);
+    return input;
+  }
+
+  function effectDraftValue(draft, key, fallback) {
+    for (const group of draft.groups || []) {
+      const field = (group.fields || []).find(candidate => candidate.key === key);
+      if (field) return field.value;
+    }
+    return fallback;
+  }
+
+  function effectDraftPercent(draft) {
+    const probability = Number(effectDraftValue(draft, 'BaseProbability', 1));
+    if (!Number.isFinite(probability)) return 'Chance not stored';
+    return `${Math.round(probability * 10000) / 100}% chance`;
+  }
+
+  function effectDraftDetail(draft) {
+    const kind = String(effectDraftValue(draft, 'EffectType', 'Effect'));
+    if (kind === 'Damage') return String(effectDraftValue(draft, 'DamageType', 'Damage'));
+    if (kind === 'Mez' || kind === 'MezProtect' || kind === 'MezResist')
+      return String(effectDraftValue(draft, 'MezType', 'Mez'));
+    return String(effectDraftValue(draft, 'ETModifies', '')) || 'No subtype';
+  }
+
+  function renderEditableEffectCards(container, drafts, effectTemplate, rerender) {
+    container.replaceChildren();
+    const addBar = node('div', 'effect-add-bar');
+    const add = node('button', 'button primary', 'Add Effect');
+    add.type = 'button';
+    add.addEventListener('click', () => {
+      const template = cloneEditorData(effectTemplate);
+      if (!template) return;
+      drafts.push({
+        clientId: `new-${Date.now()}-${drafts.length}`,
+        sourceIndex: -1,
+        groups: template.groups || [],
+        display: { kind: 'None', detail: 'New effect', outcome: 'Apply Changes to calculate this effect summary.', condition: 'Always' },
+        changed: true,
+        open: true
+      });
+      rerender();
+    });
+    addBar.append(add, node('span', '', 'New effects are added as draft cards; nothing changes until the whole power is applied.'));
+    container.appendChild(addBar);
+
+    const list = node('div', 'effect-list editable-effect-list');
+    drafts.forEach((draft, index) => {
+      const display = draft.display || {};
+      const card = node('article', 'effect-card editing' + (draft.changed ? ' changed' : ''));
+      card.dataset.effectClientId = draft.clientId;
+      const head = node('div', 'effect-card-head');
+      const kindText = String(effectDraftValue(draft, 'EffectType', display.kind || 'Effect'));
+      head.appendChild(node('span', 'effect-kind-icon', (kindText || '?').slice(0, 1).toUpperCase()));
+      const headCopy = node('div', 'effect-card-head-copy');
+      const chance = node('span', 'effect-chance', effectDraftPercent(draft));
+      const number = node('span', 'effect-number', `Effect ${index + 1}`);
+      headCopy.append(chance, number);
+      head.appendChild(headCopy);
+      const badges = node('div', 'effect-badges');
+      badges.append(
+        node('span', 'effect-badge recipient-badge', String(effectDraftValue(draft, 'ToWho', display.recipient || 'Unspecified'))),
+        node('span', 'effect-badge mode-badge', String(effectDraftValue(draft, 'PvMode', display.mode || 'Any'))));
+      head.appendChild(badges);
+      const actions = node('div', 'effect-card-actions');
+      const action = (text, title, handler, disabled) => {
+        const button = node('button', 'tool-button', text);
+        button.type = 'button';
+        button.title = title;
+        button.disabled = Boolean(disabled);
+        button.addEventListener('click', handler);
+        actions.appendChild(button);
+      };
+      action('↑', 'Move effect up', () => { [drafts[index - 1], drafts[index]] = [drafts[index], drafts[index - 1]]; rerender(); }, index === 0);
+      action('↓', 'Move effect down', () => { [drafts[index + 1], drafts[index]] = [drafts[index], drafts[index + 1]]; rerender(); }, index === drafts.length - 1);
+      action('⧉', 'Duplicate effect', () => {
+        const copy = cloneEditorData(draft);
+        copy.clientId = `copy-${Date.now()}-${index}`;
+        copy.changed = true;
+        copy.open = true;
+        drafts.splice(index + 1, 0, copy);
+        rerender();
+      });
+      action('×', 'Delete effect', () => { drafts.splice(index, 1); rerender(); });
+      head.appendChild(actions);
+
+      const outcome = node('div', 'effect-outcome');
+      const effectName = node('div', 'effect-name', kindText || 'Effect');
+      effectName.appendChild(node('small', 'effect-detail', effectDraftDetail(draft)));
+      outcome.append(effectName, node('div', 'effect-summary', display.outcome || 'Apply Changes to calculate this effect summary.'));
+      const referenceHost = node('div', 'effect-reference-host');
+      const updateReference = () => {
+        const linked = draftEffectReference(draft);
+        referenceHost.replaceChildren(...(linked ? [effectReferenceRow(linked.reference, linked.pending)] : []));
+      };
+      updateReference();
+      const condition = node('div', 'effect-condition' + ((display.condition || 'Always') === 'Always' ? ' always' : ''));
+      condition.append(node('strong', '', 'Applies when'), node('code', '', display.condition || 'Always'));
+      const changedNote = node('div', 'effect-draft-note', 'Unsaved technical values — Apply Changes to refresh the calculated summary.');
+      changedNote.hidden = !draft.changed;
+
+      const technical = document.createElement('details');
+      technical.className = 'effect-technical editable';
+      technical.open = Boolean(draft.open);
+      technical.addEventListener('toggle', () => draft.open = technical.open);
+      technical.appendChild(node('summary', '', 'Technical details — editable'));
+      const sections = node('div', 'effect-edit-sections');
+      const markChanged = () => {
+        draft.changed = true;
+        card.classList.add('changed');
+        changedNote.hidden = false;
+        const nextKind = String(effectDraftValue(draft, 'EffectType', 'Effect'));
+        effectName.firstChild.nodeValue = nextKind;
+        effectName.querySelector('.effect-detail').textContent = effectDraftDetail(draft);
+        chance.textContent = effectDraftPercent(draft);
+        badges.querySelector('.recipient-badge').textContent = String(effectDraftValue(draft, 'ToWho', 'Unspecified'));
+        badges.querySelector('.mode-badge').textContent = String(effectDraftValue(draft, 'PvMode', 'Any'));
+        updateReference();
+      };
+      (draft.groups || []).forEach(group => {
+        const section = node('section', 'effect-edit-section');
+        section.appendChild(node('h4', '', group.title || 'Effect data'));
+        const fields = node('div', 'editable-field-grid');
+        (group.fields || []).forEach(field => appendInlineEditorField(fields, field, {
+          prefix: `effect-${draft.clientId}`,
+          onChange: markChanged
+        }));
+        section.appendChild(fields);
+        sections.appendChild(section);
+      });
+      technical.appendChild(sections);
+      card.append(head, outcome, referenceHost, condition, changedNote, technical);
+      list.appendChild(card);
+    });
+    container.appendChild(list);
+    if (!drafts.length) container.appendChild(node('div', 'empty', 'This power has no effects. Use Add Effect to create one.'));
+  }
+
+  function renderPowerEditor(container, section, record) {
+    if (!record?.editor) {
+      setStatus('This power does not expose editable data.');
+      return;
+    }
+    setActiveRecord(record);
+    const selectedGroupId = container.querySelector('.tabs .tab.active')?.dataset.groupId || 'identity';
+    container.replaceChildren();
+    container.classList.remove('table-workspace-active');
+    container.classList.add('power-edit-mode');
+    const form = node('form', 'power-inline-editor');
+    const head = node('div', 'record-head');
+    const title = node('div', 'record-title');
+    const image = recordImage(record.icon, 'record-icon', record.title);
+    if (image) title.appendChild(image);
+    const copy = node('div');
+    copy.append(node('h2', '', record.title || 'Power'), node('p', '', record.subtitle || ''));
+    title.appendChild(copy);
+    head.appendChild(title);
+    head.appendChild(node('div', 'power-edit-notice', sourceIsCustom()
+      ? 'Editing this power in the current custom database draft.'
+      : 'Editing a draft of the selected provider. Save & Close writes it to that database; Cancel discards it.'));
+
+    const tabs = node('div', 'tabs');
+    const body = node('div', 'record-body');
+    const editorGroups = new Map((record.editor.groups || []).map(group => [group.id, cloneEditorData(group)]));
+    const displayGroups = record.groups || [];
+    const displayEffects = (displayGroups.find(group => group.effects)?.effects || []);
+    const drafts = (record.editor.effects || []).map((effect, index) => ({
+      clientId: `existing-${effect.index}`,
+      sourceIndex: effect.index,
+      groups: cloneEditorData(effect.groups || []),
+      display: cloneEditorData(displayEffects[index] || {}),
+      changed: false,
+      open: false
+    }));
+    let activeGroupId = displayGroups.some(group => group.id === selectedGroupId) ? selectedGroupId : (displayGroups[0]?.id || 'identity');
+
+    const renderActiveGroup = () => {
+      const group = displayGroups.find(candidate => candidate.id === activeGroupId) || displayGroups[0];
+      body.replaceChildren();
+      if (!group) return;
+      if (group.effects) {
+        renderEditableEffectCards(body, drafts, record.editor.effectTemplate, renderActiveGroup);
+        return;
+      }
+      const editorGroup = editorGroups.get(group.id);
+      if (!editorGroup) {
+        appendGroupContents(body, group);
+        return;
+      }
+      const fields = node('div', 'field-grid editable-field-grid');
+      (editorGroup.fields || []).forEach(field => appendInlineEditorField(fields, field, {
+        prefix: `power-${group.id}`,
+        record: true
+      }));
+      body.appendChild(fields);
+      if (group.note && !(editorGroup.fields || []).some(field => field.key === 'DescLong'))
+        body.appendChild(node('div', 'record-note', group.note));
+    };
+
+    displayGroups.forEach(group => {
+      const button = node('button', 'tab' + (group.id === activeGroupId ? ' active' : ''), group.title || 'Details');
+      button.type = 'button';
+      button.dataset.groupId = group.id || '';
+      button.addEventListener('click', () => {
+        activeGroupId = group.id;
+        tabs.querySelectorAll('.tab').forEach(entry => entry.classList.toggle('active', entry === button));
+        renderActiveGroup();
+      });
+      tabs.appendChild(button);
+    });
+
+    const actions = node('div', 'power-edit-actions');
+    const cancel = node('button', 'button', 'Cancel');
+    cancel.type = 'button';
+    cancel.addEventListener('click', () => {
+      container.classList.remove('power-edit-mode');
+      renderRecord(container, record, activeGroupId);
+    });
+    const apply = node('button', 'button primary', 'Apply Changes');
+    apply.type = 'submit';
+    actions.append(cancel, apply);
+    form.append(head, tabs, body, actions);
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      apply.disabled = true;
+      const values = {};
+      editorGroups.forEach(group => (group.fields || []).forEach(field => values[field.key] = field.value));
+      const effects = drafts.map(draft => ({
+        sourceIndex: draft.sourceIndex,
+        values: Object.fromEntries((draft.groups || []).flatMap(group => (group.fields || []).map(field => [field.key, field.value])))
+      }));
+      requestAction('updateRecord', section, { id: String(record.id), values: values, effects: effects }, message => {
+        apply.disabled = false;
+        if (message.changed && message.record) openRecordScreen(section, message.record, null);
+      });
+    });
+    container.appendChild(form);
+    renderActiveGroup();
+    setStatus('Editing ' + (record.title || 'power') + ' in place.');
+  }
+
+  function renderRecordEditor(container, section, record) {
+    setActiveRecord(record);
+    container.classList.remove('table-workspace-active');
+    container.replaceChildren();
+    const editor = node('form', 'record-edit');
+    const intro = node('div', 'record-edit-intro');
+    intro.append(node('strong', '', 'Editing in the unified workspace'),
+      document.createTextNode(sourceIsCustom()
+        ? 'Changes remain in this custom database until Save & Close.'
+        : 'Applying keeps changes in an in-memory draft. Save & Close writes the selected provider database.'));
+    editor.appendChild(intro);
+    const groups = node('div', 'record-edit-groups');
+
+    function appendField(host, field, effectIndex) {
+      const wrap = node('div', 'record-edit-field' + (field.type === 'textarea' ? ' wide' : ''));
+      const id = `edit-${effectIndex === undefined ? 'record' : 'effect-' + effectIndex}-${field.key.replaceAll('.', '-')}`;
+      const label = node('label', '', field.label || field.key);
+      label.htmlFor = id;
+      let input;
+      if (field.type === 'textarea') input = document.createElement('textarea');
+      else if (field.type === 'select') {
+        input = document.createElement('select');
+        (field.options || []).forEach(value => {
+          const option = node('option', '', value);
+          option.value = value;
+          option.selected = value === String(field.value ?? '');
+          input.appendChild(option);
+        });
+      } else {
+        input = document.createElement('input');
+        input.type = field.type === 'checkbox' ? 'checkbox' : field.type === 'number' ? 'number' : 'text';
+      }
+      input.id = id;
+      input.dataset.editorKey = field.key;
+      if (effectIndex !== undefined) input.dataset.effectIndex = String(effectIndex);
+      if (field.type === 'checkbox') {
+        input.checked = String(field.value).toLowerCase() === 'true';
+        const check = node('div', 'check-editor');
+        check.append(input, document.createTextNode('Enabled'));
+        wrap.append(label, check);
+      } else {
+        input.value = field.value ?? '';
+        if (field.step) input.step = field.step;
+        wrap.append(label, input);
+      }
+      if (field.hint) wrap.appendChild(node('small', '', field.hint));
+      host.appendChild(wrap);
+    }
+
+    (record.editor.groups || []).forEach(group => {
+      const panel = node('section', 'record-edit-group');
+      panel.appendChild(node('h3', '', group.title || 'Details'));
+      const fields = node('div', 'record-edit-fields');
+      (group.fields || []).forEach(field => appendField(fields, field));
+      panel.appendChild(fields);
+      groups.appendChild(panel);
+    });
+
+    if ((record.editor.effects || []).length) {
+      const effects = node('section', 'effect-editor-list');
+      effects.appendChild(node('h3', '', `Effects (${record.editor.effects.length})`));
+      record.editor.effects.forEach(effect => {
+        const details = document.createElement('details');
+        details.className = 'effect-editor';
+        if (effect.index === 0) details.open = true;
+        details.appendChild(node('summary', '', effect.title || `Effect ${effect.index + 1}`));
+        const body = node('div', 'effect-editor-body');
+        (effect.groups || []).forEach(group => {
+          const sectionPanel = node('section', 'effect-editor-section');
+          sectionPanel.appendChild(node('h4', '', group.title || 'Effect data'));
+          const fields = node('div', 'record-edit-fields');
+          (group.fields || []).forEach(field => appendField(fields, field, effect.index));
+          sectionPanel.appendChild(fields);
+          body.appendChild(sectionPanel);
+        });
+        details.appendChild(body);
+        effects.appendChild(details);
+      });
+      groups.appendChild(effects);
+    }
+
+    editor.appendChild(groups);
+    const actions = node('div', 'record-edit-actions');
+    const cancel = node('button', 'button', 'Cancel');
+    cancel.type = 'button';
+    cancel.addEventListener('click', () => renderPurposeBuiltRecord(container, section, record));
+    const apply = node('button', 'button primary', 'Apply Changes');
+    apply.type = 'submit';
+    actions.append(cancel, apply);
+    editor.appendChild(actions);
+    editor.addEventListener('submit', event => {
+      event.preventDefault();
+      apply.disabled = true;
+      const values = {};
+      const effectValues = new Map();
+      editor.querySelectorAll('[data-editor-key]').forEach(input => {
+        const value = input.type === 'checkbox' ? input.checked : input.value;
+        if (input.dataset.effectIndex === undefined) values[input.dataset.editorKey] = value;
+        else {
+          const index = Number(input.dataset.effectIndex);
+          if (!effectValues.has(index)) effectValues.set(index, {});
+          effectValues.get(index)[input.dataset.editorKey] = value;
+        }
+      });
+      const effects = Array.from(effectValues, ([index, effect]) => ({ index: index, values: effect }));
+      requestAction('updateRecord', section, { id: String(record.id), values: values, effects: effects }, message => {
+        apply.disabled = false;
+        if (message.changed && message.record) openRecordScreen(section, message.record, null);
+      });
+    });
+    container.appendChild(editor);
+    setStatus('Editing ' + (record.title || 'record') + ' in the unified workspace.');
+  }
+
+  function dataGroup(group, className) {
+    const panel = node('section', 'data-group' + (className ? ' ' + className : ''));
+    panel.appendChild(node('div', 'group-title', group ? group.title : 'Details'));
+    const body = node('div', 'group-body');
+    if (group) appendGroupContents(body, group);
+    else body.appendChild(node('div', 'empty', 'No values are available.'));
+    panel.appendChild(body);
+    if (group && group.related) {
+      const actions = node('div', 'group-actions');
+      const open = node('button', 'button primary', group.related.label || 'Open related record');
+      open.type = 'button';
+      open.addEventListener('click', () => openRelatedRecord(group.related));
+      actions.appendChild(open);
+      panel.appendChild(actions);
+    }
+    return panel;
+  }
+
+  function renderPurposeBuiltRecord(container, section, message) {
+    setActiveRecord(message);
+    const groups = message.groups || [];
+    const byId = id => groups.find(group => group.id === id);
+    container.replaceChildren();
+
+    if (section === 'enhancements') {
+      const layout = node('div', 'enh-form');
+      const imagePanel = node('section', 'enh-image');
+      const image = recordImage(message.icon, 'editor-record-image', message.title);
+      if (image) imagePanel.appendChild(image);
+      imagePanel.appendChild(node('small', '', 'Mids image'));
+      const summary = node('section', 'enh-summary');
+      summary.append(dataGroup(byId('availability')), dataGroup(byId('power-data')));
+      layout.append(imagePanel,
+        dataGroup(byId('identity'), 'enh-basic'),
+        summary,
+        dataGroup(byId('effects'), 'enh-effects'));
+      container.appendChild(layout);
+    } else if (section === 'sets') {
+      const layout = node('div', 'set-form');
+      layout.append(
+        dataGroup(byId('identity'), 'set-info'),
+        dataGroup(byId('members'), 'set-members'),
+        dataGroup(byId('bonuses') || byId('special-bonuses'), 'set-bonuses'));
+      const extra = byId('special-bonuses');
+      if (extra && extra !== byId('bonuses')) layout.querySelector('.set-bonuses .group-body').appendChild(dataGroup(extra));
+      container.appendChild(layout);
+    } else if (section === 'entities') {
+      const layout = node('div', 'entity-form');
+      layout.append(dataGroup(byId('identity'), 'entity-identity'));
+      const assignments = node('div', 'entity-assignments');
+      assignments.append(dataGroup(byId('powersets')), dataGroup(byId('upgrades')));
+      layout.appendChild(assignments);
+      container.appendChild(layout);
+    } else if (section === 'recipes') {
+      const layout = node('div', 'recipe-record-form');
+      layout.append(dataGroup(byId('identity'), 'recipe-identity'), dataGroup(byId('levels'), 'recipe-levels'));
+      const ingredients = byId('ingredients');
+      if (ingredients) layout.appendChild(dataGroup(ingredients, 'recipe-ingredients'));
+      container.appendChild(layout);
+    } else {
+      renderRecord(container, message);
+      return;
+    }
+
+    setStatus((message.title || 'Record') + ' · ' + (message.subtitle || ''));
+  }
+
+  function renderTableWorkbench(section) {
+    const config = configs[section];
+    const frame = editorFrame(config.title, config.subtitle, config.editor);
+    const listing = node('div', 'listing-screen');
+    const filter = node('div', 'listing-filter');
+    filter.appendChild(node('strong', '', 'Find:'));
+    const search = node('input', 'search');
+    search.type = 'search';
+    search.placeholder = 'Filter records…';
+    filter.append(search, node('span', 'top-spacer'), node('span', 'readonly-note', authoringModeText()));
+    const railLayout = node('div', 'rail-layout');
+    const listPane = node('div', 'table-pane');
+    const tableHost = node('div', 'table-scroll');
+    const commands = node('div', 'commands');
+    commands.appendChild(mutationButtons(section));
+    listPane.append(tableHost, commands);
+    const rail = node('aside', 'command-rail');
+    const view = node('button', 'button primary', canAuthor() ? 'Edit Selected' : 'View Selected');
+    view.disabled = true;
+    const add = node('button', 'button', 'Add New');
+    const clone = node('button', 'button', 'Clone Selected');
+    const remove = node('button', 'button', 'Delete Selected');
+    add.disabled = clone.disabled = remove.disabled = !canAuthor();
+    add.addEventListener('click', () => mutateActiveRecord('add', section));
+    clone.addEventListener('click', () => mutateActiveRecord('clone', section));
+    remove.addEventListener('click', () => mutateActiveRecord('delete', section));
+    rail.append(view, add, clone, remove, node('hr'), node('div', 'record-note', 'Select a record in the list. Double-click opens its complete editor view.'));
+    railLayout.append(listPane, rail);
+    listing.append(filter, railLayout);
+    frame.content.appendChild(listing);
+    let selected = null;
+    const openSelected = item => requestRecord(section, item.id, record => openRecordScreen(section, record));
+    view.addEventListener('click', () => selected && openSelected(selected));
+    let timer = 0;
+    const catalog = createVirtualTableSource(tableHost, item => {
+      selected = item;
+      setActiveRecord({ section: section, id: item.id, title: item.name, name: item.name });
+      view.disabled = false;
+      setStatus(item.name + ' · ' + (item.meta || ''));
+    }, openSelected, message => {
+      currentCount = message.count || 0;
+      renderFilters(filter, message, reload);
+      setStatus(`${currentCount} records · scroll to browse`);
+    });
+    const reload = () => {
+      const filters = Array.from((filtersBySection.get(section) || new Map()).values());
+      selected = null;
+      view.disabled = true;
+      catalog.reload(section, search.value, filters);
+    };
+    search.addEventListener('input', () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(reload, 140);
+    });
+    reload();
+  }
+
+  function renderRecipeWorkbench() {
+    const section = 'recipes';
+    const config = configs[section];
+    const frame = editorFrame(config.title, config.subtitle, config.editor);
+    const search = node('input', 'search');
+    search.type = 'search';
+    search.placeholder = 'Find recipe or enhancement…';
+    frame.actions.appendChild(search);
+    const layout = node('div', 'recipe-editor');
+    const master = node('section', 'recipe-master');
+    const tableHost = node('div', 'table-scroll');
+    const actions = node('div', 'recipe-actions');
+    actions.appendChild(mutationButtons(section));
+    actions.append(node('span', 'top-spacer'), node('span', 'readonly-note', 'Recipes use stable names; the list position is not an authoring identity.'));
+    master.append(tableHost, actions);
+    const detail = node('section', 'recipe-detail');
+    detail.appendChild(node('div', 'empty', 'Select a recipe to inspect its identity, level variants, and ingredients.'));
+    layout.append(master, detail);
+    frame.content.appendChild(layout);
+    let timer = 0;
+    const catalog = createVirtualTableSource(tableHost,
+      item => requestRecord(section, item.id, record => renderPurposeBuiltRecord(detail, section, record)),
+      null,
+      message => {
+        currentCount = message.count || 0;
+        renderFilters(frame.actions, message, reload);
+        setStatus(`${currentCount} recipes · scroll to browse`);
+      });
+    const reload = () => {
+      const filters = Array.from((filtersBySection.get(section) || new Map()).values());
+      catalog.reload(section, search.value, filters);
+    };
+    search.addEventListener('input', () => { window.clearTimeout(timer); timer = window.setTimeout(reload, 140); });
+    reload();
+  }
+
+  function renderGcmWorkbench() {
+    const section = 'gcm';
+    const config = configs[section];
+    const frame = editorFrame(config.title, config.subtitle, config.editor);
+    const search = node('input', 'search');
+    search.type = 'search';
+    search.placeholder = 'Find modifier identifier…';
+    frame.actions.appendChild(search);
+    const layout = node('div', 'gcm-editor');
+    const list = node('section', 'gcm-list');
+    const rail = node('aside', 'gcm-actions');
+    const remove = node('button', 'button', 'Remove Selected Modifier');
+    const add = node('button', 'button primary', 'Add New Modifier');
+    remove.disabled = true;
+    add.disabled = !canAuthor();
+    const selected = node('div', 'record-note', 'Select an identifier to inspect its runtime order and purpose.');
+    const importButton = node('button', 'button', 'Import Modifiers from JSON…');
+    const exportButton = node('button', 'button', 'Export Modifiers to JSON…');
+    rail.append(remove, add, importButton, exportButton, selected);
+    remove.addEventListener('click', () => mutateActiveRecord('delete', section));
+    add.addEventListener('click', () => mutateActiveRecord('add', section));
+    importButton.addEventListener('click', () => setStatus('JSON import remains inside this unified workspace and will be added with its validation step.'));
+    exportButton.addEventListener('click', () => setStatus('JSON export remains inside this unified workspace and will be added with its validation step.'));
+    Array.from(rail.querySelectorAll('button')).forEach(button => { if (!canAuthor()) button.disabled = true; });
+    layout.append(list, rail);
+    frame.content.appendChild(layout);
+    let timer = 0;
+    const catalog = createVirtualTableSource(list, item => requestRecord(section, item.id, record => {
+        setActiveRecord(record);
+        selected.textContent = (record.title || 'Modifier') + ' · ' + (record.subtitle || 'Global chance modifier');
+        setStatus(selected.textContent);
+      }), null, message => { currentCount = message.count || 0; });
+    const reload = () => catalog.reload(section, search.value, []);
+    search.addEventListener('input', () => { window.clearTimeout(timer); timer = window.setTimeout(reload, 140); });
+    reload();
+  }
+
+  function renderAssetWorkbench() {
+    const section = 'assets';
+    const config = configs[section];
+    const frame = editorFrame(config.title, config.subtitle, config.editor);
+    const layout = node('div', 'asset-form');
+    const categories = node('section', 'asset-categories');
+    categories.appendChild(node('div', 'pane-title', 'Image Category'));
+    const library = node('section', 'asset-library');
+    const filter = node('div', 'listing-filter');
+    const search = node('input', 'search');
+    search.type = 'search';
+    search.placeholder = 'Image key or assigned record';
+    filter.append(node('strong', '', 'Find:'), search);
+    const grid = node('div', 'asset-grid');
+    library.append(filter, grid);
+    const detail = node('section', 'asset-detail');
+    detail.appendChild(node('div', 'empty', 'Select an image to inspect its source and package identity.'));
+    layout.append(categories, library, detail);
+    frame.content.appendChild(layout);
+    let activeCategory = '';
+    let timer = 0;
+
+    function showDetail(item) {
+      requestRecord(section, item.id, record => {
+        setActiveRecord(record);
+        detail.replaceChildren();
+        detail.appendChild(node('div', 'group-title', 'Selected Image'));
+        const preview = node('div', 'asset-preview');
+        const image = recordImage(record.icon, 'asset-preview-image', record.title);
+        if (image) preview.appendChild(image);
+        detail.appendChild(preview);
+        const group = (record.groups || [])[0];
+        if (group) appendGroupContents(detail, group);
+        const actions = node('div', 'commands');
+        const replace = node('button', 'button primary', 'Import / Replace…');
+        const remove = node('button', 'button', 'Remove Custom');
+        replace.disabled = !canAuthor();
+        remove.disabled = true;
+        replace.addEventListener('click', () => requestAction('importAsset', section, { id: String(record.id || '') }));
+        remove.title = 'Removal is available only for assets imported into this custom database.';
+        actions.append(replace, remove);
+        detail.appendChild(actions);
+        setStatus(record.title + ' · ' + record.subtitle);
+      });
+    }
+
+    const catalog = createVirtualAssetGrid(grid, showDetail, message => {
+        currentCount = message.count || 0;
+        categories.querySelectorAll('.kind-row').forEach(item => item.remove());
+        const categoryFilter = (message.filters || []).find(item => item.key === 'category');
+        const all = node('button', 'kind-row' + (!activeCategory ? ' selected' : ''));
+        all.type = 'button';
+        all.append(node('span', '', 'All Images'), node('small', '', String(message.count || 0)));
+        all.addEventListener('click', () => { activeCategory = ''; reload(); });
+        categories.appendChild(all);
+        ((categoryFilter && categoryFilter.options) || []).forEach(option => {
+          const button = node('button', 'kind-row' + (activeCategory === option.value ? ' selected' : ''));
+          button.type = 'button';
+          button.append(node('span', '', option.label), node('small', '', ''));
+          button.addEventListener('click', () => { activeCategory = option.value; reload(); });
+          categories.appendChild(button);
+        });
+        setStatus(`${currentCount} images · scroll to browse`);
+    });
+    activeWorkbenchCleanup = () => catalog.dispose();
+    function reload() {
+      catalog.reload(section, search.value, activeCategory ? [activeCategory] : []);
+    }
+
+    search.addEventListener('input', () => { window.clearTimeout(timer); timer = window.setTimeout(reload, 140); });
+    reload();
+  }
+
+  function showDialog(titleText) {
+    const shade = node('div', 'dialog-shade');
+    const dialog = node('section', 'dialog');
+    const head = node('header', 'dialog-head');
+    head.append(node('strong', '', titleText), node('span', 'top-spacer'), node('span', 'readonly-note', 'Database Package Editor'));
+    const body = node('div', 'dialog-body');
+    const actions = node('footer', 'dialog-actions');
+    dialog.append(head, body, actions);
+    shade.appendChild(dialog);
+    host.appendChild(shade);
+    return { shade: shade, body: body, actions: actions, close: () => shade.remove() };
+  }
+
+  function fieldValue(group, label) {
+    const field = (group && group.fields || []).find(item => item.label === label);
+    return field ? field.value : '';
+  }
+
+  function renderCompatibilityDetail(container, message) {
+    setActiveRecord(message);
+    container.replaceChildren();
+    const groups = message.groups || [];
+    const legacy = groups.find(group => group.id === 'legacy-reference') || groups[0];
+    const resolution = groups.find(group => group.id === 'resolution') || groups[1];
+    const evidence = groups.find(group => group.id === 'evidence') || groups[2];
+    const owner = fieldValue(legacy, 'Entry ownership');
+
+    const inspector = node('section', 'translation-inspector');
+    const head = node('header', 'translation-inspector-head');
+    const title = node('div', 'translation-inspector-title');
+    const heading = node('h2', '', message.title || 'Translation');
+    heading.title = message.title || 'Translation';
+    const subtitle = node('p', '', message.subtitle || 'Legacy compatibility');
+    subtitle.title = subtitle.textContent;
+    title.append(heading, subtitle);
+    head.appendChild(title);
+    if (owner) head.appendChild(node('span', 'ownership' + (owner.startsWith('Reviewed') ? ' reviewed' : ''), owner));
+
+    const body = node('div', 'translation-inspector-body');
+    [legacy, resolution, evidence].forEach(group => {
+      const section = node('section', 'translation-inspector-section');
+      section.appendChild(node('h3', '', group ? group.title : 'Details'));
+      if (group) appendGroupContents(section, group);
+      else section.appendChild(node('div', 'empty', 'No values are available.'));
+      body.appendChild(section);
+    });
+
+    const actions = node('footer', 'translation-inspector-actions');
+    const test = node('button', 'tool-button', 'Test Selected Entry');
+    test.addEventListener('click', () => setStatus('Translation resolves to ' + (fieldValue(resolution, 'Current canonical target') || 'no current target') + '.'));
+    const remove = node('button', 'tool-button', 'Delete Reviewed Entry');
+    remove.disabled = !canAuthor() || !owner.startsWith('Reviewed') || !String(message.id || '').startsWith('legacy:');
+    remove.addEventListener('click', () => requestAction('deleteTranslation', 'compatibility', { id: String(message.id || '') }));
+    actions.append(test, remove, node('span', 'readonly-note', authoringModeText()));
+
+    inspector.append(head, body, actions);
+    container.appendChild(inspector);
+    setStatus((message.title || 'Translation') + ' · ' + (message.subtitle || 'Legacy compatibility'));
+  }
+
+  function renderCompatibilityWorkbench() {
+    const section = 'compatibility';
+    const config = configs[section];
+    const frame = editorFrame(config.title, 'Static-index epochs, exact historical identities, reviewed aliases, and current canonical targets', config.editor);
+    const search = node('input', 'search');
+    search.type = 'search';
+    search.placeholder = 'Find legacy identity or current target…';
+    const add = node('button', 'tool-button', 'Add Translation…');
+    add.disabled = !canAuthor();
+    add.title = add.disabled ? 'Open a database to add a reviewed translation.' : 'Add a reviewed translation.';
+    add.addEventListener('click', openTranslationWizard);
+    const epochs = node('button', 'tool-button', 'Historical Epochs…');
+    epochs.addEventListener('click', openHistoricalEpochBrowser);
+    const pageLayout = node('div', 'translation-page');
+    const toolbar = node('div', 'translation-toolbar');
+    const filterHost = node('div', 'translation-filters');
+    const pageActions = node('div', 'translation-page-actions');
+    pageActions.append(add, epochs);
+    toolbar.append(search, filterHost, pageActions);
+    const layout = node('div', 'translation-workbench');
+    const list = node('section', 'translation-list');
+    const detail = node('section', 'translation-detail');
+    detail.appendChild(node('div', 'empty', 'Select a compatibility entry to inspect its source identity, resolution, and evidence.'));
+    layout.append(list, detail);
+    pageLayout.append(toolbar, layout);
+    frame.content.appendChild(pageLayout);
+    let timer = 0;
+    const catalog = createVirtualTableSource(list,
+      item => requestRecord(section, item.id, record => renderCompatibilityDetail(detail, record)),
+      null,
+      message => {
+        currentCount = message.count || 0;
+        renderFilters(filterHost, message, reload, true);
+        setStatus(`${currentCount} compatibility entries · scroll to browse`);
+      });
+    const reload = () => {
+      const activeFilters = Array.from((filtersBySection.get(section) || new Map()).values());
+      catalog.reload(section, search.value, activeFilters);
+    };
+    search.addEventListener('input', () => { window.clearTimeout(timer); timer = window.setTimeout(reload, 140); });
+    reload();
+  }
+
+  function openTranslationWizard() {
+    const modal = showDialog('Add Build Translation');
+    const layout = node('div', 'translation-wizard');
+    const choices = node('section');
+    const definitions = [
+      ['N', 'Legacy full-name translation', 'Normal choice for a renamed power, enhancement, or set. No static index is required.'],
+      ['#', 'Reviewed static-index override', 'Advanced exception when an imported epoch cannot establish the old identity safely.'],
+      ['Ø', 'Intentionally unmapped', 'Retain an obsolete identity for diagnostics without assigning a current target.']
+    ];
+    const help = node('div', 'help-note');
+    const messages = [
+      'Enter the exact historical full identity. A power display name by itself is rejected because it may exist in more than one set.',
+      'Select the historical epoch and document why its imported index identity needs a reviewed override.',
+      'Record why the historical identity has no meaningful current planner target.'
+    ];
+    let selectedMode = 0;
+    definitions.forEach((definition, index) => {
+      const button = node('button', 'translation-choice' + (index === 0 ? ' selected' : ''));
+      button.type = 'button';
+      button.append(node('span', 'record-icon', definition[0]), node('span'));
+      button.lastElementChild.append(node('strong', '', definition[1]), node('small', '', definition[2]));
+      button.addEventListener('click', () => {
+        selectedMode = index;
+        choices.querySelectorAll('.translation-choice').forEach(item => item.classList.remove('selected'));
+        button.classList.add('selected');
+        help.textContent = messages[index];
+        updateAccept();
+      });
+      choices.appendChild(button);
+    });
+    const fields = node('section');
+    const heading = node('div', 'record-head');
+    heading.append(node('h2', '', 'Legacy Reference'), node('p', '', 'Static index is optional; the exact historical full identity is the normal textual key.'));
+    const fieldGrid = node('div', 'wizard-fields');
+    const inputs = {};
+    const addField = (label, placeholder, full, selectValues) => {
+      const wrapper = node('div', 'wizard-field' + (full ? ' full' : ''));
+      wrapper.appendChild(node('label', '', label));
+      let input;
+      if (selectValues) {
+        input = document.createElement('select');
+        selectValues.forEach(value => input.appendChild(node('option', '', value)));
+      } else {
+        input = document.createElement('input');
+        input.placeholder = placeholder;
+      }
+      const key = label.startsWith('Record type') ? 'kind' :
+        label.startsWith('Legacy static') ? 'staticIndex' :
+        label.startsWith('Legacy name') ? 'legacyName' :
+        label.startsWith('Legacy full') ? 'legacyFullName' : 'targetDataKey';
+      inputs[key] = input;
+      input.addEventListener('input', () => updateAccept());
+      wrapper.appendChild(input);
+      fieldGrid.appendChild(wrapper);
+      return input;
+    };
+    addField('Record type', '', false, ['Power', 'Enhancement', 'Enhancement Set']);
+    addField('Legacy static index · optional', 'Leave blank for name-based translations');
+    addField('Legacy name · optional', 'Display or leaf name');
+    addField('Legacy full identity', 'Group.Set.Record', true);
+    addField('Current canonical target', 'Choose a current database record', true);
+    help.textContent = messages[0];
+    fields.append(heading, fieldGrid, help);
+    layout.append(choices, fields);
+    modal.body.appendChild(layout);
+    const note = node('span', 'readonly-note', sourceIsCustom()
+      ? 'The Builder validates identity, applicability, and evidence.'
+      : 'Accepted changes stay in an unsaved draft until you save the selected provider database.');
+    const cancel = node('button', 'button', 'Cancel');
+    cancel.addEventListener('click', modal.close);
+    const accept = node('button', 'button primary', 'Add Reviewed Translation');
+    function updateAccept() {
+      if (!accept) return;
+      const hasIdentity = inputs.legacyFullName && inputs.legacyFullName.value.trim().length > 0;
+      const hasTarget = selectedMode === 2 || inputs.targetDataKey && inputs.targetDataKey.value.trim().length > 0;
+      accept.disabled = !canAuthor() || !hasIdentity || !hasTarget;
+    }
+    accept.addEventListener('click', () => {
+      requestAction('addTranslation', 'compatibility', {
+        mode: String(selectedMode),
+        kind: inputs.kind.value,
+        staticIndex: inputs.staticIndex.value.trim(),
+        legacyName: inputs.legacyName.value.trim(),
+        legacyFullName: inputs.legacyFullName.value.trim(),
+        targetDataKey: inputs.targetDataKey.value.trim()
+      });
+      modal.close();
+    });
+    updateAccept();
+    modal.actions.append(note, node('span', 'top-spacer'), cancel, accept);
+  }
+
+  function openHistoricalEpochBrowser() {
+    const modal = showDialog('Historical Version Epochs');
+    const layout = node('div', 'epoch-layout');
+    const list = node('section', 'epoch-list');
+    const detail = node('section', 'epoch-detail');
+    detail.appendChild(node('div', 'empty', 'Select an epoch to inspect its build tags, imported index identities, and source evidence.'));
+    layout.append(list, detail);
+    modal.body.appendChild(layout);
+    const close = node('button', 'button', 'Close');
+    close.addEventListener('click', modal.close);
+    const importButton = node('button', 'button', 'Import Historical Snapshot…');
+    importButton.disabled = !canAuthor();
+    modal.actions.append(importButton, node('span', 'top-spacer'), close);
+    requestSection('compatibility-epochs', '', [], message => {
+      list.replaceChildren();
+      (message.items || []).forEach(item => {
+        const button = node('button', 'row-item');
+        button.type = 'button';
+        button.append(node('span', '', item.name), node('small', '', item.meta || ''));
+        button.addEventListener('click', () => {
+          list.querySelectorAll('.row-item').forEach(entry => entry.classList.remove('selected'));
+          button.classList.add('selected');
+          requestRecord('compatibility-epochs', item.id, record => renderRecord(detail, record));
+        });
+        list.appendChild(button);
+      });
+      if (list.firstElementChild) list.firstElementChild.click();
+      else list.appendChild(node('div', 'empty', 'No historical database epochs are stored in this package.'));
+    });
+  }
+
+  function createPowerColumn(title, placeholder) {
+    const host = node('section', 'legacy-column');
+    const head = node('header', 'column-head');
+    const heading = node('strong', '', title);
+    const count = node('small', '', '0');
+    head.append(heading, count);
+    const list = node('div', 'column-list');
+    const foot = node('footer', 'column-foot pane-tools');
+    const filterRow = node('div', 'tool-row');
+    const search = node('input', 'column-search');
+    search.type = 'search';
+    search.placeholder = placeholder;
+    const up = node('button', 'tiny', 'Up');
+    const down = node('button', 'tiny', 'Down');
+    up.disabled = down.disabled = !canAuthor();
+    filterRow.append(search, up, down);
+    const actionRow = node('div', 'tool-row');
+    const open = node('button', 'tiny', 'Edit');
+    const remove = node('button', 'tiny', 'Delete');
+    const add = node('button', 'tiny', 'Add');
+    const clone = node('button', 'tiny', 'Clone');
+    remove.disabled = add.disabled = clone.disabled = !canAuthor();
+    actionRow.append(open, remove, add, clone);
+    foot.append(filterRow, actionRow);
+    host.append(head, list, foot);
+    return { host: host, heading: heading, count: count, list: list, search: search, open: open, add: add, clone: clone, remove: remove, up: up, down: down };
+  }
+
+  function createVirtualPowerColumn(column, select, open) {
+    const space = node('div', 'virtual-space');
+    const rows = node('div', 'virtual-rows');
+    space.appendChild(rows);
+    column.list.replaceChildren(space);
+    let selectedId = null;
+    let currentSection = '';
+    const source = createVirtualSource(column.list,
+      count => {
+        const first = Math.floor(column.list.scrollTop / 40);
+        const start = Math.max(0, Math.floor(Math.max(0, first - 8) / 20) * 20);
+        return { start, end: Math.min(count, start + Math.ceil(column.list.clientHeight / 40) + 50) };
+      },
+      (count, records, start, end, loaded) => {
+        space.style.height = `${count * 40}px`;
+        rows.style.top = `${start * 40}px`;
+        const fragment = document.createDocumentFragment();
+        for (let index = start; index < end; index += 1) {
+          const item = records.get(index);
+          const button = node('button', 'row-item' + (item?.id === selectedId ? ' selected' : ''));
+          button.type = 'button';
+          if (item) {
+            button.dataset.recordId = item.id;
+            const label = node('span', 'record-title');
+            const image = recordImage(item.icon, 'record-icon', item.name, currentSection === 'power-groups');
+            if (image) label.appendChild(image);
+            label.appendChild(node('span', '', item.name));
+            button.append(label, node('small', '', item.meta || ''));
+            button.addEventListener('click', () => {
+              selectedId = item.id;
+              rows.querySelectorAll('.row-item').forEach(entry => entry.classList.toggle('selected', entry === button));
+              select(item);
+            });
+            button.addEventListener('dblclick', () => open(item));
+          } else button.disabled = true;
+          fragment.appendChild(button);
+        }
+        if (!count && loaded) fragment.appendChild(node('div', 'empty', 'No matching records.'));
+        rows.replaceChildren(fragment);
+      },
+      message => {
+        column.count.textContent = String(message.count || 0);
+        rows.querySelector('.row-item[data-record-id]')?.click();
+      });
+    return {
+      clear() {
+        selectedId = null;
+        column.count.textContent = '0';
+        source.clear();
+      },
+      reload(section, query, filters) {
+        selectedId = null;
+        currentSection = section;
+        column.count.textContent = '0';
+        source.reload(section, query, filters);
+      },
+      source
+    };
+  }
+
+  function renderPowerWorkbench() {
+    const frame = editorFrame('Power Database Browser', 'The 3.x Group / Set / Power workflow with complete 4.0 record detail', 'powers');
+    frame.editor.dataset.workbench = 'power-data';
+    const body = node('div', 'power-editor');
+    const controls = node('div', 'power-controls');
+    controls.appendChild(node('strong', '', 'Filter By:'));
+    const mode = node('div', 'mode-group');
+    const groupMode = node('button', 'mode-button active', 'Groups');
+    groupMode.type = 'button';
+    groupMode.dataset.browserMode = 'groups';
+    const classMode = node('button', 'mode-button', 'Classes');
+    classMode.type = 'button';
+    classMode.dataset.browserMode = 'classes';
+    mode.append(groupMode, classMode);
+    const playable = node('label', 'check');
+    const playableInput = document.createElement('input');
+    playableInput.type = 'checkbox';
+    playableInput.checked = true;
+    playable.append(playableInput, document.createTextNode('Playable only'));
+    controls.append(mode, playable, node('span', 'readonly-note', 'Select an archetype or group, then a powerset, then a power. All database powers are shown.'));
+    const columns = node('div', 'legacy-columns');
+    const rootColumn = createPowerColumn('Groups', 'Filter groups…');
+    const setColumn = createPowerColumn('Powersets', 'Filter powersets…');
+    const powerColumn = createPowerColumn('Powers', 'Filter powers…');
+    columns.append(rootColumn.host, setColumn.host, powerColumn.host);
+    const bottom = node('div', 'browser-bottom');
+    const massOperation = node('button', 'button', 'Mass Operation…');
+    massOperation.disabled = !canAuthor();
+    massOperation.addEventListener('click', () => setStatus('Mass operations will run inside this workspace; select a concrete group, powerset, or power first.'));
+    const path = node('span', 'path', 'Select a power to view its canonical identity.');
+    bottom.append(massOperation, node('span', 'top-spacer'), path);
+    body.append(controls, columns, bottom);
+    frame.content.appendChild(body);
+    let browserMode = 'groups';
+    let selectedRoot = null;
+    let selectedSet = null;
+    let selectedPower = null;
+    let rootTimer = 0;
+    let setTimer = 0;
+    let powerTimer = 0;
+    const rootList = createVirtualPowerColumn(rootColumn, item => {
+      selectedRoot = item;
+      setActiveRecord({ section: browserMode === 'groups' ? 'power-groups' : 'archetypes', id: item.id, title: item.name, name: item.name });
+      selectedSet = null;
+      selectedPower = null;
+      path.textContent = item.key || item.name;
+      setStatus(item.name + ' · ' + (item.meta || ''));
+      loadSets();
+    }, item => browserMode === 'classes' && viewRecord('archetypes', item));
+    const setList = createVirtualPowerColumn(setColumn, item => {
+      selectedSet = item;
+      setActiveRecord({ section: 'powersets', id: item.id, title: item.name, name: item.name });
+      selectedPower = null;
+      path.textContent = item.key || item.name;
+      setStatus(item.name + ' · ' + (item.meta || ''));
+      loadPowers();
+    }, item => viewRecord('powersets', item));
+    const powerList = createVirtualPowerColumn(powerColumn, item => {
+      selectedPower = item;
+      setActiveRecord({ section: 'powers', id: item.id, title: item.name, name: item.name, contextId: selectedSet?.id });
+      path.textContent = item.key || item.name;
+      setStatus(item.name + ' · ' + (item.meta || ''));
+    }, item => viewRecord('powers', item));
+
+    function viewRecord(section, item) {
+      if (!item) return;
+      requestRecord(section, item.id, record => openRecordScreen(section, record));
+    }
+
+    function loadRoots() {
+      rootColumn.heading.textContent = browserMode === 'groups' ? 'Groups' : 'Archetypes';
+      const section = browserMode === 'groups' ? 'power-groups' : 'archetypes';
+      const filters = browserMode === 'classes' && playableInput.checked ? ['kind=Playable'] : [];
+      selectedRoot = null;
+      selectedSet = null;
+      selectedPower = null;
+      setList.clear();
+      powerList.clear();
+      rootList.reload(section, rootColumn.search.value, filters);
+    }
+    function loadSets() {
+      if (!selectedRoot) return;
+      const filter = browserMode === 'groups' ? 'group=' + selectedRoot.key : 'class=' + selectedRoot.key;
+      selectedSet = null;
+      selectedPower = null;
+      powerList.clear();
+      setList.reload('powersets', setColumn.search.value, [filter]);
+    }
+    function loadPowers() {
+      if (!selectedSet) return;
+      const filters = ['powerset=' + selectedSet.key];
+      selectedPower = null;
+      powerList.reload('powers', powerColumn.search.value, filters);
+    }
+    function setMode(value) {
+      browserMode = value;
+      rootColumn.search.value = '';
+      setColumn.search.value = '';
+      powerColumn.search.value = '';
+      groupMode.classList.toggle('active', value === 'groups');
+      classMode.classList.toggle('active', value === 'classes');
+      playable.style.display = value === 'classes' ? 'inline-flex' : 'none';
+      loadRoots();
+    }
+    groupMode.addEventListener('click', () => setMode('groups'));
+    classMode.addEventListener('click', () => setMode('classes'));
+    rootColumn.search.addEventListener('input', () => { window.clearTimeout(rootTimer); rootTimer = window.setTimeout(loadRoots, 140); });
+    setColumn.search.addEventListener('input', () => { window.clearTimeout(setTimer); setTimer = window.setTimeout(loadSets, 140); });
+    powerColumn.search.addEventListener('input', () => { window.clearTimeout(powerTimer); powerTimer = window.setTimeout(loadPowers, 140); });
+    playableInput.addEventListener('change', loadRoots);
+    rootColumn.open.addEventListener('click', () => browserMode === 'classes' && viewRecord('archetypes', selectedRoot));
+    setColumn.open.addEventListener('click', () => viewRecord('powersets', selectedSet));
+    powerColumn.open.addEventListener('click', () => viewRecord('powers', selectedPower));
+    rootColumn.up.addEventListener('click', () => mutateActiveRecord('move-up', browserMode === 'groups' ? 'power-groups' : 'archetypes', selectedRoot));
+    rootColumn.down.addEventListener('click', () => mutateActiveRecord('move-down', browserMode === 'groups' ? 'power-groups' : 'archetypes', selectedRoot));
+    rootColumn.add.addEventListener('click', () => mutateActiveRecord('add', browserMode === 'groups' ? 'power-groups' : 'archetypes', selectedRoot));
+    rootColumn.clone.addEventListener('click', () => mutateActiveRecord('clone', browserMode === 'groups' ? 'power-groups' : 'archetypes', selectedRoot));
+    rootColumn.remove.addEventListener('click', () => mutateActiveRecord('delete', browserMode === 'groups' ? 'power-groups' : 'archetypes', selectedRoot));
+    setColumn.up.addEventListener('click', () => mutateActiveRecord('move-up', 'powersets', selectedSet));
+    setColumn.down.addEventListener('click', () => mutateActiveRecord('move-down', 'powersets', selectedSet));
+    setColumn.add.addEventListener('click', () => mutateActiveRecord('add', 'powersets', selectedSet));
+    setColumn.clone.addEventListener('click', () => mutateActiveRecord('clone', 'powersets', selectedSet));
+    setColumn.remove.addEventListener('click', () => mutateActiveRecord('delete', 'powersets', selectedSet));
+    powerColumn.up.addEventListener('click', () => mutateActiveRecord('move-up', 'powers', selectedPower));
+    powerColumn.down.addEventListener('click', () => mutateActiveRecord('move-down', 'powers', selectedPower));
+    powerColumn.add.addEventListener('click', () => mutateActiveRecord('add', 'powers', selectedPower || { section: 'powers', contextId: selectedSet?.id }));
+    powerColumn.clone.addEventListener('click', () => mutateActiveRecord('clone', 'powers', selectedPower));
+    powerColumn.remove.addEventListener('click', () => mutateActiveRecord('delete', 'powers', selectedPower));
+    playable.style.display = 'none';
+    loadRoots();
+  }
+
+  function openRecordScreen(section, record, returnView, startEditing) {
+    const previous = returnView === undefined ? captureRecordView() : returnView;
+    if (previous) recordViewStack.push(previous);
+    pending.clear();
+    const config = configs[page] || configs[section] || { title: 'Database Record', subtitle: '', editor: section };
+    const frame = editorFrame(config.title, 'Database / ' + config.title, config.editor);
+    const screen = node('div', 'record-screen');
+    const bar = node('div', 'record-bar');
+    const back = node('button', 'button', '← Back');
+    back.addEventListener('click', returnToPreviousView);
+    const image = recordImage(record.icon, 'record-icon', record.title);
+    bar.appendChild(back);
+    if (image) bar.appendChild(image);
+    bar.append(node('strong', '', record.title || 'Record'), node('span', 'top-spacer'));
+    if (canAuthor() && record.editor) {
+      const edit = node('button', 'button primary', 'Edit…');
+      edit.addEventListener('click', () => section === 'powers'
+        ? renderPowerEditor(content, section, record)
+        : renderRecordEditor(content, section, record));
+      bar.appendChild(edit);
+    }
+    bar.appendChild(node('span', 'readonly-note', authoringModeText()));
+    const content = node('div', 'record-content');
+    screen.append(bar, content);
+    frame.content.appendChild(screen);
+    renderPurposeBuiltRecord(content, section, record);
+    if (startEditing && record.editor) {
+      if (section === 'powers') renderPowerEditor(content, section, record);
+      else renderRecordEditor(content, section, record);
+    }
+  }
+
+  function navigate(nextPage, remember) {
+    pending.clear();
+    if (activeWorkbenchCleanup) activeWorkbenchCleanup();
+    activeWorkbenchCleanup = null;
+    recordViewStack.length = 0;
+    page = nextPage;
+    activeRecord = null;
+    navButtons.forEach(button => button.classList.toggle('active', button.dataset.page === page));
+    if (remember) localStorage.setItem('mrb.database-editor.page', page);
+    if (page === 'powers') renderPowerWorkbench();
+    else if (page === 'recipes') renderRecipeWorkbench();
+    else if (page === 'gcm') renderGcmWorkbench();
+    else if (page === 'compatibility') renderCompatibilityWorkbench();
+    else if (page === 'assets') renderAssetWorkbench();
+    else renderTableWorkbench(page);
+    updateMenuState();
+  }
+
+  function receive(message) {
+    if (!message || !message.type) return;
+    if (message.type === 'hostContext') {
+      hostContext = message;
+      updateHostChrome();
+      updateMenuState();
+      const remembered = localStorage.getItem('mrb.database-editor.page');
+      const allowed = navButtons.some(button => button.dataset.page === remembered);
+      navigate(allowed ? remembered : 'powers', false);
+      return;
+    }
+    if (message.type === 'validationResult') {
+      setStatus(message.message || 'Validation complete.');
+      return;
+    }
+    if (message.type === 'actionResult') {
+      const request = pending.get(message.requestId);
+      pending.delete(message.requestId);
+      if (message.changed && hostContext && !sourceIsCustom()) {
+        hostContext.hasUnsavedDraft = true;
+        updateHostChrome();
+        updateMenuState();
+      }
+      setStatus(message.message || 'Database action complete.');
+      if (request?.callback) request.callback(message);
+      else if (message.close) window.close();
+      else if (message.refresh !== false) navigate(page, false);
+      return;
+    }
+    if (message.type === 'bridgeError') {
+      setStatus('Error: ' + (message.message || 'Unknown database editor error'));
+      return;
+    }
+    const request = pending.get(message.requestId);
+    if (!request || request.section !== message.section || request.page !== page) return;
+    pending.delete(message.requestId);
+    request.callback(message);
+  }
+
+  navButtons.forEach(button => button.addEventListener('click', () => navigate(button.dataset.page, true)));
+  document.getElementById('validate').addEventListener('click', () => post({ type: 'validate', requestId: nextRequest() }));
+  document.getElementById('cancel').addEventListener('click', () => requestAction('closeEditor', 'close'));
+  saveButton.addEventListener('click', () => requestAction('saveDatabase', 'save'));
+  if (window.chrome && window.chrome.webview) window.chrome.webview.addEventListener('message', event => receive(event.data));
+  window.mrbEditor = {
+    receive: receive,
+    getState: () => ({
+      page: page,
+      activeRecord: activeRecord,
+      hostContext: hostContext,
+      filters: Array.from((filtersBySection.get(page) || new Map()).values()),
+      count: currentCount
+    })
+  };
+  post({ type: 'ready', requestId: nextRequest() });
+})();
+</script>
+</body>
+</html>

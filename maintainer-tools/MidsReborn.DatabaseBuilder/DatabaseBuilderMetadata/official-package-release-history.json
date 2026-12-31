@@ -1,0 +1,451 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "provider": 1,
+      "version": "2026.12.2801",
+      "archiveSha256": "1a97f424e7799f9e70a70b2854036fa7b43c85a9d5015a9d88d82517764858dd",
+      "runtimeFingerprint": "c2051581a3f90256d07b3a04412c6abb5242c05d2004508d57fecea48b692d1d",
+      "canonicalPath": "C:\\Users\\jason\\.codex\\worktrees\\mids4-release-recovery\\MidsReborn\\ProviderDatabases\\Homecoming\\homecoming.mrbdb",
+      "preparedAtUtc": "2026-12-28T16:50:51.3715828+00:00",
+      "content": {
+        "sections": [
+          {
+            "name": "MidsRuntime",
+            "entryPath": "runtime/mids_runtime.pb",
+            "sha256": "c2d74013eaeb0aeead8a53f719b9007ac652db87466bd1880979340b23f0de98",
+            "recordCount": 470,
+            "uncompressedLength": 8185804
+          },
+          {
+            "name": "MidsRuntime:Archetype",
+            "entryPath": "runtime/records/archetype.pb",
+            "sha256": "bb933c0a4b0f00f843a3444d6e462580f8dcef008d7ccb9030de6bfdc00eb0bb",
+            "recordCount": 24,
+            "uncompressedLength": 9008
+          },
+          {
+            "name": "MidsRuntime:Enhancement",
+            "entryPath": "runtime/records/enhancement.pb",
+            "sha256": "d244059648d1d5c2af5db7ebab7c1c26b3c77f14e080372e5b27d37e0174aca5",
+            "recordCount": 2208,
+            "uncompressedLength": 621588
+          },
+          {
+            "name": "MidsRuntime:EnhancementSet",
+            "entryPath": "runtime/records/enhancementset.pb",
+            "sha256": "23c48c544bc95eb7be01252a197ecdc30f47481c32550b549e1b5316e7038b01",
+            "recordCount": 227,
+            "uncompressedLength": 60114
+          },
+          {
+            "name": "MidsRuntime:Entity",
+            "entryPath": "runtime/records/entity.pb",
+            "sha256": "dec524ed5c75d65f466d37eca47546982a7b6689802f5cdf35740a9094cb9aec",
+            "recordCount": 384,
+            "uncompressedLength": 84381
+          },
+          {
+            "name": "MidsRuntime:Power",
+            "entryPath": "runtime/records/power.pb",
+            "sha256": "3022f3a6c78ac814ec7cabad036d3c82c4bf25b00a34794e9440ea4eafdb0173",
+            "recordCount": 9212,
+            "uncompressedLength": 11810052
+          },
+          {
+            "name": "MidsRuntime:Powerset",
+            "entryPath": "runtime/records/powerset.pb",
+            "sha256": "453d280f8556f48e6438876ad1ce7ccafc9b6fbdee2d43839e2b82e1171babaa",
+            "recordCount": 3439,
+            "uncompressedLength": 813415
+          },
+          {
+            "name": "MidsRuntime:Recipe",
+            "entryPath": "runtime/records/recipe.pb",
+            "sha256": "6f90f028aa135bd096260440e34f50b7035678f89e7a56ff9e49be6299063506",
+            "recordCount": 1118,
+            "uncompressedLength": 418287
+          },
+          {
+            "name": "MidsRuntime:Salvage",
+            "entryPath": "runtime/records/salvage.pb",
+            "sha256": "f7c8e416003f6f5febf5b5b21d65537e97e148c9a044225da421f55c20e86ae1",
+            "recordCount": 110,
+            "uncompressedLength": 9243
+          },
+          {
+            "name": "Archetype",
+            "entryPath": "sections/archetype.pb",
+            "sha256": "bf156e897de11983817e6f21cca9a90655f6068f4be4987cbbb88ec62614ee89",
+            "recordCount": 24,
+            "uncompressedLength": 14285566
+          },
+          {
+            "name": "CalculationRule",
+            "entryPath": "sections/calculationrule.pb",
+            "sha256": "17a19cc277a8364aaa43aeb013fd254e3ee031edbafef102ee38be91a4dc5bee",
+            "recordCount": 5,
+            "uncompressedLength": 19339
+          },
+          {
+            "name": "ClassTable",
+            "entryPath": "sections/classtable.pb",
+            "sha256": "5f7569a534d0ff4d2ef1cd1dd2f5475eb8935abd50940c5b21ccb98e0c5a00f2",
+            "recordCount": 33,
+            "uncompressedLength": 5253214
+          },
+          {
+            "name": "Enhancement",
+            "entryPath": "sections/enhancement.pb",
+            "sha256": "cbd637d777c7183e336373e25f2efb6f5c772924732c334fef9c909ba8bd591b",
+            "recordCount": 2468,
+            "uncompressedLength": 6796201
+          },
+          {
+            "name": "EnhancementCatalog",
+            "entryPath": "sections/enhancement_catalog.pb",
+            "sha256": "f5e9a50690ec2838bfb67a88563b0750f49e6fc10859bef31238f3d1201e6eb9",
+            "recordCount": 2547,
+            "uncompressedLength": 4344786
+          },
+          {
+            "name": "EnhancementSet",
+            "entryPath": "sections/enhancementset.pb",
+            "sha256": "ba3f6d663e6dbf1069a67b3cd5f8470ff6d153c4fb4860ed21759816e29d7b65",
+            "recordCount": 227,
+            "uncompressedLength": 10368520
+          },
+          {
+            "name": "Entity",
+            "entryPath": "sections/entity.pb",
+            "sha256": "6bee38c6e6c34c4d66b5afa06309272e3705312f5d13bcf9de4844d463645926",
+            "recordCount": 384,
+            "uncompressedLength": 1137064
+          },
+          {
+            "name": "LegacyCompatibility",
+            "entryPath": "sections/legacy_compatibility.pb",
+            "sha256": "1d08efd7a017fa77f53ac05c49bb901604a6ec715f9a0f4a32790291eb500592",
+            "recordCount": 6828,
+            "uncompressedLength": 8064889
+          },
+          {
+            "name": "Metadata",
+            "entryPath": "sections/metadata.pb",
+            "sha256": "f8b69f8ce3db432bb0706407f8377bd25effe9de5fb9d3f3fa76d26ecdb72904",
+            "recordCount": 4,
+            "uncompressedLength": 170256
+          },
+          {
+            "name": "Origin",
+            "entryPath": "sections/origin.pb",
+            "sha256": "bce58e5d3ba1f9a3b8cbc9d66b27d2de8d718625a1919c8c58610664cbcb8a9a",
+            "recordCount": 5,
+            "uncompressedLength": 1985
+          },
+          {
+            "name": "PlannerInputs",
+            "entryPath": "sections/planner_inputs.pb",
+            "sha256": "0a0d0b11e1fb7699b955c0eb1df101f00fcd8163046f1c4eef47d66c27d30227",
+            "recordCount": 247,
+            "uncompressedLength": 218620
+          },
+          {
+            "name": "PlannerState",
+            "entryPath": "sections/planner_state.pb",
+            "sha256": "989af8afc285c6ff2caa64ea437018b9f136cd1b65694ff0f3e680398bbd0f32",
+            "recordCount": 345,
+            "uncompressedLength": 88467
+          },
+          {
+            "name": "Power",
+            "entryPath": "sections/power.pb",
+            "sha256": "d82d6fde72dd5d8becfff5becf50edc5879d7cb38c3420f630c3c01913857523",
+            "recordCount": 9212,
+            "uncompressedLength": 98596667
+          },
+          {
+            "name": "Powerset",
+            "entryPath": "sections/powerset.pb",
+            "sha256": "7a75e4caf6ae855fa872bc340c56a4ea41537f41fd71081737dfd3c6bc78850a",
+            "recordCount": 3439,
+            "uncompressedLength": 7067085
+          },
+          {
+            "name": "Presentation",
+            "entryPath": "sections/presentation.pb",
+            "sha256": "031c1aad1819d9ce2c0194b4e1c2b81628405a7a37371e01fd2cb11d75558e2c",
+            "recordCount": 4500,
+            "uncompressedLength": 868591
+          },
+          {
+            "name": "Progression",
+            "entryPath": "sections/progression.pb",
+            "sha256": "07698eb1e899451fc6b416e6e575185032fdb1dbfcae6e4d503f9199b6bcb9c4",
+            "recordCount": 51,
+            "uncompressedLength": 316
+          },
+          {
+            "name": "ProviderRuntime",
+            "entryPath": "sections/provider_runtime.pb",
+            "sha256": "c3647ae338c55f3ad876b99efc456f5b9b7db405fa61206ff99af5c2e4425969",
+            "recordCount": 12,
+            "uncompressedLength": 29271
+          },
+          {
+            "name": "Recipe",
+            "entryPath": "sections/recipe.pb",
+            "sha256": "38f8c472941114eb7e34669a821507c6781c76367cec5040f8ef7ad9aed165af",
+            "recordCount": 1118,
+            "uncompressedLength": 16779242
+          },
+          {
+            "name": "Salvage",
+            "entryPath": "sections/salvage.pb",
+            "sha256": "71c1f1288ef21004e6c884e142e5a06236434f7df8c65e47ae13a8d9c894a316",
+            "recordCount": 110,
+            "uncompressedLength": 168394
+          },
+          {
+            "name": "SetBonus",
+            "entryPath": "sections/setbonus.pb",
+            "sha256": "290611a38b04e3958e78c72cabf62f2f87769498974d733acd05da0cd0d87160",
+            "recordCount": 226,
+            "uncompressedLength": 430509
+          },
+          {
+            "name": "StaticPlanner",
+            "entryPath": "sections/static_planner.pb",
+            "sha256": "6a53355e44dbb8b915a9e04ec9f168519665e521dddf9fd122cee982d28e8546",
+            "recordCount": 13,
+            "uncompressedLength": 665
+          }
+        ],
+        "runtimeFingerprint": "c2051581a3f90256d07b3a04412c6abb5242c05d2004508d57fecea48b692d1d"
+      }
+    },
+    {
+      "provider": 1,
+      "version": "2026.12.2901",
+      "archiveSha256": "2d5cf5fa1753fe45c69fa4a34ace376995b5eb8a637f1c8e9b0e2b86b1b461e7",
+      "runtimeFingerprint": "601fe6fc6d865168f554be0b3323a082a22d95d5ae8d9ec4dd145611061b4dc6",
+      "canonicalPath": "C:\\Users\\jason\\.codex\\worktrees\\mids4-release-recovery\\MidsReborn\\ProviderDatabases\\Homecoming\\homecoming.mrbdb",
+      "preparedAtUtc": "2026-12-29T16:05:47.2262287+00:00",
+      "content": {
+        "sections": [
+          {
+            "name": "MidsRuntime",
+            "entryPath": "runtime/mids_runtime.pb",
+            "sha256": "a44374542ff02e634a03b1c892c9f402bcc4db534ae6317798ada13cbb3aa441",
+            "recordCount": 473,
+            "uncompressedLength": 8186852
+          },
+          {
+            "name": "MidsRuntime:Archetype",
+            "entryPath": "runtime/records/archetype.pb",
+            "sha256": "bb933c0a4b0f00f843a3444d6e462580f8dcef008d7ccb9030de6bfdc00eb0bb",
+            "recordCount": 24,
+            "uncompressedLength": 9008
+          },
+          {
+            "name": "MidsRuntime:Enhancement",
+            "entryPath": "runtime/records/enhancement.pb",
+            "sha256": "d244059648d1d5c2af5db7ebab7c1c26b3c77f14e080372e5b27d37e0174aca5",
+            "recordCount": 2208,
+            "uncompressedLength": 621588
+          },
+          {
+            "name": "MidsRuntime:EnhancementSet",
+            "entryPath": "runtime/records/enhancementset.pb",
+            "sha256": "23c48c544bc95eb7be01252a197ecdc30f47481c32550b549e1b5316e7038b01",
+            "recordCount": 227,
+            "uncompressedLength": 60114
+          },
+          {
+            "name": "MidsRuntime:Entity",
+            "entryPath": "runtime/records/entity.pb",
+            "sha256": "dec524ed5c75d65f466d37eca47546982a7b6689802f5cdf35740a9094cb9aec",
+            "recordCount": 384,
+            "uncompressedLength": 84381
+          },
+          {
+            "name": "MidsRuntime:Power",
+            "entryPath": "runtime/records/power.pb",
+            "sha256": "75d67bf46a1d2a4ada4bbb18e26288385acac242419668589e16ce007b565f54",
+            "recordCount": 9212,
+            "uncompressedLength": 11810561
+          },
+          {
+            "name": "MidsRuntime:Powerset",
+            "entryPath": "runtime/records/powerset.pb",
+            "sha256": "453d280f8556f48e6438876ad1ce7ccafc9b6fbdee2d43839e2b82e1171babaa",
+            "recordCount": 3439,
+            "uncompressedLength": 813415
+          },
+          {
+            "name": "MidsRuntime:Recipe",
+            "entryPath": "runtime/records/recipe.pb",
+            "sha256": "6f90f028aa135bd096260440e34f50b7035678f89e7a56ff9e49be6299063506",
+            "recordCount": 1118,
+            "uncompressedLength": 418287
+          },
+          {
+            "name": "MidsRuntime:Salvage",
+            "entryPath": "runtime/records/salvage.pb",
+            "sha256": "f7c8e416003f6f5febf5b5b21d65537e97e148c9a044225da421f55c20e86ae1",
+            "recordCount": 110,
+            "uncompressedLength": 9243
+          },
+          {
+            "name": "Archetype",
+            "entryPath": "sections/archetype.pb",
+            "sha256": "bf156e897de11983817e6f21cca9a90655f6068f4be4987cbbb88ec62614ee89",
+            "recordCount": 24,
+            "uncompressedLength": 14285566
+          },
+          {
+            "name": "CalculationRule",
+            "entryPath": "sections/calculationrule.pb",
+            "sha256": "17a19cc277a8364aaa43aeb013fd254e3ee031edbafef102ee38be91a4dc5bee",
+            "recordCount": 5,
+            "uncompressedLength": 19339
+          },
+          {
+            "name": "ClassTable",
+            "entryPath": "sections/classtable.pb",
+            "sha256": "5f7569a534d0ff4d2ef1cd1dd2f5475eb8935abd50940c5b21ccb98e0c5a00f2",
+            "recordCount": 33,
+            "uncompressedLength": 5253214
+          },
+          {
+            "name": "Enhancement",
+            "entryPath": "sections/enhancement.pb",
+            "sha256": "cbd637d777c7183e336373e25f2efb6f5c772924732c334fef9c909ba8bd591b",
+            "recordCount": 2468,
+            "uncompressedLength": 6796201
+          },
+          {
+            "name": "EnhancementCatalog",
+            "entryPath": "sections/enhancement_catalog.pb",
+            "sha256": "f5e9a50690ec2838bfb67a88563b0750f49e6fc10859bef31238f3d1201e6eb9",
+            "recordCount": 2547,
+            "uncompressedLength": 4344786
+          },
+          {
+            "name": "EnhancementSet",
+            "entryPath": "sections/enhancementset.pb",
+            "sha256": "ba3f6d663e6dbf1069a67b3cd5f8470ff6d153c4fb4860ed21759816e29d7b65",
+            "recordCount": 227,
+            "uncompressedLength": 10368520
+          },
+          {
+            "name": "Entity",
+            "entryPath": "sections/entity.pb",
+            "sha256": "6bee38c6e6c34c4d66b5afa06309272e3705312f5d13bcf9de4844d463645926",
+            "recordCount": 384,
+            "uncompressedLength": 1137064
+          },
+          {
+            "name": "LegacyCompatibility",
+            "entryPath": "sections/legacy_compatibility.pb",
+            "sha256": "1d08efd7a017fa77f53ac05c49bb901604a6ec715f9a0f4a32790291eb500592",
+            "recordCount": 6828,
+            "uncompressedLength": 8064889
+          },
+          {
+            "name": "Metadata",
+            "entryPath": "sections/metadata.pb",
+            "sha256": "f8b69f8ce3db432bb0706407f8377bd25effe9de5fb9d3f3fa76d26ecdb72904",
+            "recordCount": 4,
+            "uncompressedLength": 170256
+          },
+          {
+            "name": "Origin",
+            "entryPath": "sections/origin.pb",
+            "sha256": "bce58e5d3ba1f9a3b8cbc9d66b27d2de8d718625a1919c8c58610664cbcb8a9a",
+            "recordCount": 5,
+            "uncompressedLength": 1985
+          },
+          {
+            "name": "PlannerInputs",
+            "entryPath": "sections/planner_inputs.pb",
+            "sha256": "0a0d0b11e1fb7699b955c0eb1df101f00fcd8163046f1c4eef47d66c27d30227",
+            "recordCount": 247,
+            "uncompressedLength": 218620
+          },
+          {
+            "name": "PlannerState",
+            "entryPath": "sections/planner_state.pb",
+            "sha256": "3ae1bdae29544dc7167f6c63266bd29c33c9629011c9d454428ea8de01d9d551",
+            "recordCount": 354,
+            "uncompressedLength": 92286
+          },
+          {
+            "name": "Power",
+            "entryPath": "sections/power.pb",
+            "sha256": "b74d9bb8e7dce0b2a8b2437836b1f615deba87fb50ef3418d6eb91d35a98fd58",
+            "recordCount": 9212,
+            "uncompressedLength": 98597277
+          },
+          {
+            "name": "Powerset",
+            "entryPath": "sections/powerset.pb",
+            "sha256": "7a75e4caf6ae855fa872bc340c56a4ea41537f41fd71081737dfd3c6bc78850a",
+            "recordCount": 3439,
+            "uncompressedLength": 7067085
+          },
+          {
+            "name": "Presentation",
+            "entryPath": "sections/presentation.pb",
+            "sha256": "2690fa3d48adf9207493d9a7cf266de7bf7aecd0a07352f987c6f4d5aa53bbb3",
+            "recordCount": 4501,
+            "uncompressedLength": 868831
+          },
+          {
+            "name": "Progression",
+            "entryPath": "sections/progression.pb",
+            "sha256": "07698eb1e899451fc6b416e6e575185032fdb1dbfcae6e4d503f9199b6bcb9c4",
+            "recordCount": 51,
+            "uncompressedLength": 316
+          },
+          {
+            "name": "ProviderRuntime",
+            "entryPath": "sections/provider_runtime.pb",
+            "sha256": "c3647ae338c55f3ad876b99efc456f5b9b7db405fa61206ff99af5c2e4425969",
+            "recordCount": 12,
+            "uncompressedLength": 29271
+          },
+          {
+            "name": "Recipe",
+            "entryPath": "sections/recipe.pb",
+            "sha256": "38f8c472941114eb7e34669a821507c6781c76367cec5040f8ef7ad9aed165af",
+            "recordCount": 1118,
+            "uncompressedLength": 16779242
+          },
+          {
+            "name": "Salvage",
+            "entryPath": "sections/salvage.pb",
+            "sha256": "71c1f1288ef21004e6c884e142e5a06236434f7df8c65e47ae13a8d9c894a316",
+            "recordCount": 110,
+            "uncompressedLength": 168394
+          },
+          {
+            "name": "SetBonus",
+            "entryPath": "sections/setbonus.pb",
+            "sha256": "290611a38b04e3958e78c72cabf62f2f87769498974d733acd05da0cd0d87160",
+            "recordCount": 226,
+            "uncompressedLength": 430509
+          },
+          {
+            "name": "StaticPlanner",
+            "entryPath": "sections/static_planner.pb",
+            "sha256": "6a53355e44dbb8b915a9e04ec9f168519665e521dddf9fd122cee982d28e8546",
+            "recordCount": 13,
+            "uncompressedLength": 665
+          }
+        ],
+        "runtimeFingerprint": "601fe6fc6d865168f554be0b3323a082a22d95d5ae8d9ec4dd145611061b4dc6"
+      }
+    }
+  ]
+}

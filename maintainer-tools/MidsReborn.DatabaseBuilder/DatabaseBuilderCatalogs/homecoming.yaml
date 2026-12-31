@@ -1,0 +1,1905 @@
+schema_version: 3
+provider: homecoming
+catalog_revision: 9
+review:
+  status: complete
+  reviewed_source_revision: 20261101_1741
+  reviewed_by: Metalios
+  reviewed_at_utc: 2026-12-06T16:23:16.5129750+00:00
+  notes: Reviewed Homecoming database update
+entries:
+- id: catalog:homecoming:accolade:born-in-battle
+  target_key: power:Temporary_Powers.Accolades.Born_In_Battle
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 0
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Born_In_Battle
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/48805-open-beta-patch-notes-for-february-14th-2024-issue-27-page-7-release-candidate-2/
+    revision: February 14 2024 Homecoming patch notes
+    locator: Accolades / Born in Battle
+    note: Homecoming's badge patch notes describe an earnable Born in Battle accolade and correct its progress meter; current Omni retains the matching player Auto power.
+- id: catalog:homecoming:accolade:crey-cbx-9-pistol
+  target_key: power:Temporary_Powers.Accolades.Crey_CBX-9_Pistol
+  disposition: selectable
+  surface: accolade
+  audience: all
+  display_group: Accolades
+  order: 1
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Crey_CBX-9_Pistol
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Crey CBX-9 Pistol
+    note: Homecoming's live notes list Crey CBX-9 Pistol as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:demonic-aura
+  target_key: power:Temporary_Powers.Accolades.Demonic_Aura
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 2
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Demonic_Aura
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Demonic Aura
+    note: Homecoming's live notes list Demonic Aura as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:eye-of-the-magus
+  target_key: power:Temporary_Powers.Accolades.Eye_of_the_Magus
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 3
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Eye_of_the_Magus
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Eye of the Magus
+    note: Homecoming's live notes list Eye of the Magus as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:force-of-nature
+  target_key: power:Temporary_Powers.Accolades.Force_of_Nature
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 4
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Force_of_Nature
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Force of Nature
+    note: Homecoming's live notes list Force of Nature as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:freedom-phalanx-reserve
+  target_key: power:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 5
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/36274-blueside-and-redside-accolade-cheat-sheet/
+    revision: June 24 2022 Homecoming badge route guide
+    locator: Freedom Phalanx Reserve accolade badge route
+    note: The Homecoming player guide records an earnable Freedom Phalanx Reserve accolade and its badge route; current Omni retains the corresponding visible Auto power Temporary_Powers.Accolades.Freedom_Phalanx_Reserve.
+- id: catalog:homecoming:accolade:geas-of-the-kind-ones
+  target_key: power:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 6
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Geas of the Kind Ones
+    note: Homecoming's live notes list Geas of the Kind Ones as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:high-pain-threshold
+  target_key: power:Temporary_Powers.Accolades.High_Pain_Threshold
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 7
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.High_Pain_Threshold
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/48805-open-beta-patch-notes-for-february-14th-2024-issue-27-page-7-release-candidate-2/
+    revision: February 14 2024 Homecoming patch notes
+    locator: Accolades / High Pain Threshold
+    note: Homecoming's badge patch notes correct the earnable High Pain Threshold accolade's requirement; current Omni retains the matching player Auto power.
+- id: catalog:homecoming:accolade:invader
+  target_key: power:Temporary_Powers.Accolades.Invader
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 8
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Invader
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/36274-blueside-and-redside-accolade-cheat-sheet/
+    revision: June 24 2022 Homecoming badge route guide
+    locator: Invader accolade badge route
+    note: The Homecoming player guide records an earnable Invader accolade and its badge route; current Omni retains the corresponding visible Auto power Temporary_Powers.Accolades.Invader.
+- id: catalog:homecoming:replacement:Temporary_Powers.Accolades.Mark_and_Recall:Temporary_Powers.Accolades.MarkRecall
+  target_key: power:Temporary_Powers.Accolades.MarkRecall
+  historical_target_key: power:Temporary_Powers.Accolades.Mark_and_Recall
+  disposition: selectable
+  surface: accolade
+  audience: all
+  display_group: Historical accolade parity
+  order: 0
+  reason: The historical exact target is absent from current Omni; a provider rename, replacement, or retirement requires review.
+  evidence:
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/patch-notes/issue-28/page-1/issue-28-page-1-r22/
+    revision: Issue 28 Page 1
+    locator: Accolades / Between Realities / Mark and Recall
+    note: Homecoming's published patch notes identify Between Realities as granting Mark and Recall; the current Omni record supplies its MarkRecall identity and mechanics.
+- id: catalog:homecoming:accolade:marshall
+  target_key: power:Temporary_Powers.Accolades.Marshall
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 10
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Marshall
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/36274-blueside-and-redside-accolade-cheat-sheet/
+    revision: June 24 2022 Homecoming badge route guide
+    locator: Marshal accolade badge route
+    note: The Homecoming player guide records an earnable Marshal accolade and its badge route; current Omni retains the corresponding visible Auto power Temporary_Powers.Accolades.Marshall.
+- id: catalog:homecoming:accolade:megalomaniac
+  target_key: power:Temporary_Powers.Accolades.Megalomaniac
+  disposition: selectable
+  surface: accolade
+  audience: villain_side
+  display_group: Accolades
+  order: 11
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Megalomaniac
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Megalomaniac
+    note: Homecoming's live notes list Megalomaniac as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:portable-workbench
+  target_key: power:Temporary_Powers.Accolades.Portable_Workbench
+  historical_target_key: power:Temporary_Powers.Accolades.Portable_Workbench
+  expected_source_hash: 1df04aee219793908cd161c13bf89ff1fb593d2f1048129513a3de0b7bea2afc
+  disposition: intentionally_excluded
+  surface: unspecified
+  audience: all
+  order: 0
+  reason: Portable Workbench is a crafting utility with no character-build effect. The old Accolade record is a hidden one-time grant token, so neither it nor its Prestige utility payload is a planner choice.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Portable_Workbench
+    note: Current Omni grant token revokes itself and grants Prestige.Prestige_Utility.Portable_Workbench, which only summons a crafting table; retain the old identity for an explicit legacy repair report.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/32758-patch-notes-for-november-26th-2021-issue-27-page-3/
+    revision: November 26 2021 Homecoming live patch notes
+    locator: Portable Workbench
+    note: Homecoming describes Portable Workbench as a mobile crafting NPC. Current Omni shows no character stat bonus, supporting its exclusion from a build planner despite historical picker placement.
+- id: catalog:homecoming:accolade:portal-jockey
+  target_key: power:Temporary_Powers.Accolades.Portal_Jockey
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 13
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Portal_Jockey
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/36274-blueside-and-redside-accolade-cheat-sheet/
+    revision: June 24 2022 Homecoming badge route guide
+    locator: Portal Jockey accolade badge route
+    note: The Homecoming player guide records an earnable Portal Jockey accolade and its badge route; current Omni retains the corresponding visible Auto power Temporary_Powers.Accolades.Portal_Jockey.
+- id: catalog:homecoming:accolade:riwe-accolade-power
+  target_key: power:Temporary_Powers.Accolades.RIWE_Accolade_Power
+  disposition: selectable
+  surface: accolade
+  audience: all
+  display_group: Accolades
+  order: 14
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.RIWE_Accolade_Power
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/51585-active-accolade-powers-5-of-these-how-to-get-bias/
+    revision: May 2024 Homecoming player acquisition guide
+    locator: Elusive Mind
+    note: The player guide describes earning the Elusive Mind accolade through its Rikti invasion badges; current Omni identifies RIWE_Accolade_Power as Elusive Mind.
+- id: catalog:homecoming:replacement:Temporary_Powers.Accolades.Sheer_Willpower:Temporary_Powers.Accolades.SFC_Accolade_Power
+  target_key: power:Temporary_Powers.Accolades.SFC_Accolade_Power
+  historical_target_key: power:Temporary_Powers.Accolades.Sheer_Willpower
+  disposition: selectable
+  surface: accolade
+  audience: all
+  display_group: Historical accolade parity
+  order: 0
+  reason: The historical exact target is absent from current Omni; a provider rename, replacement, or retirement requires review.
+  evidence:
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/patch-notes/issue-28/page-1/issue-28-page-1-r22/
+    revision: Issue 28 Page 1
+    locator: Accolades / Strike Force Commander / Sheer Willpower
+    note: Homecoming's published patch notes identify Strike Force Commander and its variants as granting Sheer Willpower; the current Omni SFC_Accolade_Power record supplies its identity and mechanics.
+- id: catalog:homecoming:accolade:stolen-immobilizer-ray
+  target_key: power:Temporary_Powers.Accolades.Stolen_Immobilizer_Ray
+  disposition: selectable
+  surface: accolade
+  audience: all
+  display_group: Accolades
+  order: 16
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Stolen_Immobilizer_Ray
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Stolen Immobilizer Ray
+    note: Homecoming's live notes list Stolen Immobilizer Ray as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:accolade:task-force-commander
+  target_key: power:Temporary_Powers.Accolades.Task_Force_Commander
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 17
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Task_Force_Commander
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/36274-blueside-and-redside-accolade-cheat-sheet/
+    revision: June 24 2022 Homecoming badge route guide
+    locator: Task Force Commander accolade badge route
+    note: The Homecoming player guide records an earnable Task Force Commander accolade and its badge route; current Omni retains the corresponding visible Auto power Temporary_Powers.Accolades.Task_Force_Commander.
+- id: catalog:homecoming:accolade:the-atlas-medallion
+  target_key: power:Temporary_Powers.Accolades.The_Atlas_Medallion
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 18
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.The_Atlas_Medallion
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/36274-blueside-and-redside-accolade-cheat-sheet/
+    revision: June 24 2022 Homecoming badge route guide
+    locator: Atlas Medallion accolade badge route
+    note: The Homecoming player guide records an earnable Atlas Medallion accolade and its badge route; current Omni retains the corresponding visible Auto power Temporary_Powers.Accolades.The_Atlas_Medallion.
+- id: catalog:homecoming:accolade:vanguard-medal
+  target_key: power:Temporary_Powers.Accolades.Vanguard_Medal
+  disposition: selectable
+  surface: accolade
+  audience: hero_side
+  display_group: Accolades
+  order: 19
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Accolades.Vanguard_Medal
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: Accolades / Vanguard Medal
+    note: Homecoming's live notes list Vanguard Medal as a normal active combat Accolade power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:temporary:combat-shield
+  target_key: power:Temporary_Powers.Day_Job_Powers.Combat_Shield
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 0
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Day_Job_Powers.Combat_Shield
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/14546-day-job-accolade-powers-and-ways-to-charge-up-2-at-once/
+    revision: January 25 2020 Homecoming day-job guide
+    locator: Gladiator / Combat Shield
+    note: The Homecoming guide records Combat Shield as an earned Gladiator day-job accolade power charged by logging out in a PvP zone or arena; current Omni retains that exact player power.
+- id: catalog:homecoming:temporary:alt-defense-amplifier-1-hour
+  target_key: power:Temporary_Powers.Temporary_Powers.Alt_Defense_Amplifier_1_hour
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 1
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Alt_Defense_Amplifier_1_hour
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/32758-patch-notes-for-november-26th-2021-issue-27-page-3/
+    revision: November 26 2021 live patch notes
+    locator: P2W Amplifiers; Temporary Powers / Defense Amplifier
+    note: Homecoming's live notes identify Defense Amplifier as a player Temporary Power and discuss P2W Amplifiers; current Omni identifies this one-hour variant and its duration.
+- id: catalog:homecoming:temporary:alt-offense-amplifier-1-hour
+  target_key: power:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 2
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/32758-patch-notes-for-november-26th-2021-issue-27-page-3/
+    revision: November 26 2021 live patch notes
+    locator: P2W Amplifiers; Temporary Powers / Offense Amplifier
+    note: Homecoming's live notes identify Offense Amplifier as a player Temporary Power and discuss P2W Amplifiers; current Omni identifies this one-hour variant and its duration.
+- id: catalog:homecoming:temporary:alt-survival-amplifier-1-hour
+  target_key: power:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 3
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/32758-patch-notes-for-november-26th-2021-issue-27-page-3/
+    revision: November 26 2021 live patch notes
+    locator: P2W Amplifiers; Temporary Powers / Survival Amplifier
+    note: Homecoming's live notes identify Survival Amplifier as a player Temporary Power and discuss P2W Amplifiers; current Omni identifies this one-hour variant and its duration.
+- id: catalog:homecoming:temporary:anger-monument
+  target_key: power:Temporary_Powers.Temporary_Powers.Anger_Monument
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 4
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Anger_Monument
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/34543-cathedral-of-pain-trial-rewards-should-affect-mastermind-pets/
+    revision: February 2022 Homecoming trial reward discussion
+    locator: Cathedral of Pain trial rewards
+    note: Players report obtaining the named week-long Cathedral of Pain reward buff; current Omni retains the matching player power.
+- id: catalog:homecoming:temporary:arachnos-power-shield
+  target_key: power:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 5
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/57910-do-you-hoard-temps/
+    revision: June 2025 Homecoming player inventory report
+    locator: Arachnos Power Shield
+    note: A player reports acquiring and using Arachnos Power Shield on Homecoming characters; current Omni contains the matching player Temporary Power.
+- id: catalog:homecoming:temporary:confusion-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Confusion_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 6
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Confusion_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Confusion Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Confusion_Resistance'.
+- id: catalog:homecoming:temporary:cryonite-armor
+  target_key: power:Temporary_Powers.Temporary_Powers.Cryonite_Armor
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 7
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Cryonite_Armor
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/23979-temporary-powers-changes-compiled-and-described/
+    revision: December 2020 Homecoming temporary-power discussion
+    locator: Siren's Call zone-control temporary rewards
+    note: The player inventory identifies this named Siren's Call reward; current Omni retains the matching player Temporary Power.
+- id: catalog:homecoming:temporary:crystal-of-resilience
+  target_key: power:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 8
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/34543-cathedral-of-pain-trial-rewards-should-affect-mastermind-pets/
+    revision: February 2022 Homecoming trial reward discussion
+    locator: Cathedral of Pain trial rewards
+    note: Players report obtaining the named week-long Cathedral of Pain reward buff; current Omni retains the matching player power.
+- id: catalog:homecoming:temporary:fear-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Fear_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 9
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Fear_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Fear Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Fear_Resistance'.
+- id: catalog:homecoming:temporary:fire-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Fire_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 10
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Fire_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Fire Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Fire_Resistance'.
+- id: catalog:homecoming:temporary:grant-invisibility
+  target_key: power:Temporary_Powers.Temporary_Powers.Grant_Invisibility
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 11
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Grant_Invisibility
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Grant Invisibility
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Grant_Invisibility'.
+- id: catalog:homecoming:temporary:grheroalignmentpower
+  target_key: power:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 12
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: New PvP Accolades / Justice / Call to Justice
+    note: Homecoming's live notes identify Call to Justice as the Hero alignment power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:temporary:grroguealignmentpower
+  target_key: power:Temporary_Powers.Temporary_Powers.GRRogueAlignmentPower
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 13
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.GRRogueAlignmentPower
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/51105-alignment-powers-in-modern-coh/
+    revision: April 2024 Homecoming alignment-power discussion
+    locator: Rogue and Vigilante alignment powers
+    note: Players identify Duplicity and Fear Incarnate as current Rogue and Vigilante alignment powers; current Omni retains this matching player power.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/23089-radson-needs-more-dmg/
+    revision: October 2020 Homecoming player combat report
+    locator: Rogue temporary power Duplicity
+    note: A player reports using the Rogue alignment power Duplicity during a Homecoming Incarnate Trial; current Omni names GRRogueAlignmentPower Duplicity.
+- id: catalog:homecoming:temporary:grvigilantealignmentpower
+  target_key: power:Temporary_Powers.Temporary_Powers.GRVigilanteAlignmentPower
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 14
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.GRVigilanteAlignmentPower
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/51105-alignment-powers-in-modern-coh/
+    revision: April 2024 Homecoming alignment-power discussion
+    locator: Rogue and Vigilante alignment powers
+    note: Players identify Duplicity and Fear Incarnate as current Rogue and Vigilante alignment powers; current Omni retains this matching player power.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/5121-alignment-missions/
+    revision: June 2019 Homecoming alignment experience
+    locator: Vigilante Fear Incarnate
+    note: A player describes receiving Fear Incarnate while maintaining Vigilante alignment and losing it upon changing alignment; current Omni names GRVigilanteAlignmentPower Fear Incarnate.
+- id: catalog:homecoming:temporary:grvillainalignmentpower
+  target_key: power:Temporary_Powers.Temporary_Powers.GRVillainAlignmentPower
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 15
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.GRVillainAlignmentPower
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: New PvP Accolades / Rampage / Frenzy
+    note: Homecoming's live notes identify Frenzy as the Villain alignment power; current Omni supplies its exact identity and mechanics.
+- id: catalog:homecoming:temporary:heart-of-a-storm-elemental
+  target_key: power:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 16
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/34543-cathedral-of-pain-trial-rewards-should-affect-mastermind-pets/
+    revision: February 2022 Homecoming trial reward discussion
+    locator: Cathedral of Pain trial rewards
+    note: Players report obtaining the named week-long Cathedral of Pain reward buff; current Omni retains the matching player power.
+- id: catalog:homecoming:temporary:increase-attack-speed
+  target_key: power:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 17
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Increase Attack Speed (Recharge)
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Increase_Attack_Speed'.
+- id: catalog:homecoming:temporary:increase-flight-speed
+  target_key: power:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 18
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Increase Strength to Fly Speed
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Increase_Flight_Speed'.
+- id: catalog:homecoming:temporary:increase-jump-speed
+  target_key: power:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 19
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Increase Strength to Jump Speed/Height
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Increase_Jump_Speed'.
+- id: catalog:homecoming:temporary:increase-perception
+  target_key: power:Temporary_Powers.Temporary_Powers.Increase_Perception
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 20
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Increase_Perception
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Increase Perception
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Increase_Perception'.
+- id: catalog:homecoming:temporary:increase-run-speed
+  target_key: power:Temporary_Powers.Temporary_Powers.Increase_Run_Speed
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 21
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Increase_Run_Speed
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Increase Run Speed
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Increase_Run_Speed'.
+- id: catalog:homecoming:temporary:knockback-increase
+  target_key: power:Temporary_Powers.Temporary_Powers.Knockback_Increase
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 22
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Knockback_Increase
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Knockback Increase
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Knockback_Increase'.
+- id: catalog:homecoming:temporary:knockback-protection
+  target_key: power:Temporary_Powers.Temporary_Powers.Knockback_Protection
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 23
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Knockback_Protection
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Knockback Protection
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Knockback_Protection'.
+- id: catalog:homecoming:temporary:lethal-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Lethal_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 24
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Lethal_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Lethal Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Lethal_Resistance'.
+- id: catalog:homecoming:temporary:mayhem-flight-pack
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 25
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/15742-no-reward-petition-for-safeguard-turns-out-to-be-delayed-reward-raptor-pack/
+    revision: 2020 Homecoming player mission report
+    locator: Protect Atlas Park Bank / Raptor Pack
+    note: A player reports receiving the Raptor Pack after completing a Safeguard mission; current Omni identifies Mayhem_Flight_Pack as Raptor Pack.
+- id: catalog:homecoming:temporary:mayhem-increase-endurance
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 26
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/22486-vanguard-merits-potential-there-for-more-alternatives
+    revision: September 2020 Homecoming Mayhem and Safeguard reward discussion
+    locator: existing Safeguard and Mayhem bonus powers
+    note: The player lists this existing Mayhem or Safeguard bonus power while proposing an additional way to reacquire it; current Omni retains the matching Mayhem power.
+- id: catalog:homecoming:temporary:mayhem-increase-health
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 27
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/22486-vanguard-merits-potential-there-for-more-alternatives
+    revision: September 2020 Homecoming Mayhem and Safeguard reward discussion
+    locator: existing Safeguard and Mayhem bonus powers
+    note: The player lists this existing Mayhem or Safeguard bonus power while proposing an additional way to reacquire it; current Omni retains the matching Mayhem power.
+- id: catalog:homecoming:temporary:mayhem-increase-movement-speed
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 28
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/22486-vanguard-merits-potential-there-for-more-alternatives
+    revision: September 2020 Homecoming Mayhem and Safeguard reward discussion
+    locator: existing Safeguard and Mayhem bonus powers
+    note: The player lists this existing Mayhem or Safeguard bonus power while proposing an additional way to reacquire it; current Omni retains the matching Mayhem power.
+- id: catalog:homecoming:temporary:mayhem-increase-regeneration
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 29
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/22486-vanguard-merits-potential-there-for-more-alternatives
+    revision: September 2020 Homecoming Mayhem and Safeguard reward discussion
+    locator: existing Safeguard and Mayhem bonus powers
+    note: The player lists this existing Mayhem or Safeguard bonus power while proposing an additional way to reacquire it; current Omni retains the matching Mayhem power.
+- id: catalog:homecoming:temporary:mayhem-low-g-pack
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 30
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/22486-vanguard-merits-potential-there-for-more-alternatives
+    revision: September 2020 Homecoming Mayhem and Safeguard reward discussion
+    locator: existing Safeguard and Mayhem bonus powers
+    note: The player lists this existing Mayhem or Safeguard bonus power while proposing an additional way to reacquire it; current Omni retains the matching Mayhem power.
+- id: catalog:homecoming:temporary:mayhem-store-kinetic-shield
+  target_key: power:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 31
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/23979-temporary-powers-changes-compiled-and-described/
+    revision: December 2020 Homecoming temporary-power discussion
+    locator: Siren's Call zone-control temporary rewards
+    note: The player inventory identifies this named Siren's Call reward; current Omni retains the matching player Temporary Power.
+- id: catalog:homecoming:temporary:sleep-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Sleep_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 32
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Sleep_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Sleep Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Sleep_Resistance'.
+- id: catalog:homecoming:temporary:slow-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Slow_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 33
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Slow_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Slow Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Slow_Resistance'.
+- id: catalog:homecoming:temporary:smashing-resistance
+  target_key: power:Temporary_Powers.Temporary_Powers.Smashing_Resistance
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 34
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Smashing_Resistance
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/20126-base-empowerment-temporary-powers/
+    revision: June 15 2020 recorded Homecoming crafting guide
+    locator: Base Empowerment / Summary Table / Smash Resistance
+    note: The Homecoming guide records this named buff as craftable at an Arcane or Tech Empowering Station; current Omni has the matching visible Temporary Power 'Temporary_Powers.Temporary_Powers.Smashing_Resistance'.
+- id: catalog:homecoming:temporary:the-perfect-eye
+  target_key: power:Temporary_Powers.Temporary_Powers.The_Perfect_Eye
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 35
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.The_Perfect_Eye
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/23979-temporary-powers-changes-compiled-and-described/
+    revision: December 2020 Homecoming temporary-power discussion
+    locator: Cathedral of Pain rewards
+    note: The player inventory identifies this named Cathedral of Pain reward; current Omni retains its matching visible Temporary Power.
+- id: catalog:homecoming:temporary:the-true-furnace
+  target_key: power:Temporary_Powers.Temporary_Powers.The_True_Furnace
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 36
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.The_True_Furnace
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/23979-temporary-powers-changes-compiled-and-described/
+    revision: December 2020 Homecoming temporary-power discussion
+    locator: Cathedral of Pain rewards
+    note: The player inventory identifies this named Cathedral of Pain reward; current Omni retains its matching visible Temporary Power.
+- id: catalog:homecoming:temporary:warburg-biological
+  target_key: power:Temporary_Powers.Temporary_Powers.Warburg_Biological
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 37
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Warburg_Biological
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/53965-warburg-nuke-powers/
+    revision: September 2024 Homecoming Warburg reward report
+    locator: Warburg rocket / Biological Mutagens
+    note: The player describes the Warburg rocket acquisition route and identifies Biological Mutagens as one of the obtainable powers; current Omni matches the name.
+- id: catalog:homecoming:temporary:wedding-band
+  target_key: power:Temporary_Powers.Temporary_Powers.Wedding_Band
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 38
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Wedding_Band
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/11823-best-useful-temp-powers/
+    revision: October 2019 Homecoming player mission report
+    locator: Stephanie Peebles / Wedding Band
+    note: A player reports completing the Stephanie Peebles arc and receiving Wedding Band; current Omni retains the matching power.
+- id: catalog:homecoming:temporary:wedding-band-fb
+  target_key: power:Temporary_Powers.Temporary_Powers.Wedding_Band_FB
+  disposition: selectable
+  surface: temporary
+  audience: all
+  display_group: Temporary Powers
+  order: 39
+  reason: Curated player-facing placement; current mechanics come from the Homecoming JSON export.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Temporary_Powers.Temporary_Powers.Wedding_Band_FB
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: recorded_live_verification
+    reference: https://forums.homecomingservers.com/topic/53723-curious-about-temp-power-utility/
+    revision: August 2024 Homecoming player reacquisition report
+    locator: Wedding Band replay / five-minute reward
+    note: A player reports replaying the arc after using Wedding Band and receiving a five-minute version; current Omni identifies Wedding_Band_FB as Wedding Band (Echo).
+- id: catalog:homecoming:prestige:alt-cheetah-travel-power
+  target_key: power:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power
+  historical_target_key: power:Inherent.Inherent.Alt_Cheetah_Travel_Power
+  expected_source_hash: 0058f666e60589623bda99d9b747f32b5a21b1bc76d4f07ce657d1d5ebbce385
+  expected_historical_source_hash: f6ddd699f740fa15f54b176bf23de7a050df464880bf20e841d932fda4c2ffde
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 0
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Alt_Cheetah_Travel_Power -> power:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/alt_cheetah_travel_power.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:alt-coyote-travel-power
+  target_key: power:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power
+  historical_target_key: power:Inherent.Inherent.Alt_Coyote_Travel_Power
+  expected_source_hash: f2ee797e3e4f526ab487f2fc6eb716f79eb3a163b79d896f84a7bc9b9e3b7239
+  expected_historical_source_hash: c5927d330ad12dc50019c513bdd9c2d0a4a83198a9f6fb39ccea982a099613d3
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 1
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Alt_Coyote_Travel_Power -> power:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/alt_coyote_travel_power.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Prestige_Travel.Alt_Coyote_Travel_Power
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Prestige_Travel.Alt_Coyote_Travel_Power power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:alt-hover-board
+  target_key: power:Prestige.Prestige_Travel.Alt_Hover_Board
+  historical_target_key: power:Inherent.Inherent.Alt_Hover_Board
+  expected_source_hash: 27a5c7e27529cd1f58a0d1f0ea91bb09be204de106a9a303bcaf45d5cdc30e3d
+  expected_historical_source_hash: 1ca866df770cc8de37f8603fe7c856228fe2adb9f9005116961df3ebebbae6d6
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 2
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Alt_Hover_Board -> power:Prestige.Prestige_Travel.Alt_Hover_Board
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/28070-patch-notes-for-april-20th-2021-issue-27-page-2/
+    revision: April 20 2021 live patch notes
+    locator: Prestige and Temporary Powers / Rocket Board
+    note: Homecoming identifies Rocket Board as a player Prestige flight power; current Omni displays the Alt_Hover_Board target as Rocket Board.
+- id: catalog:homecoming:prestige:alt-magic-carpet
+  target_key: power:Prestige.Prestige_Travel.Alt_Magic_Carpet
+  historical_target_key: power:Inherent.Inherent.Alt_Magic_Carpet
+  expected_source_hash: 8bacf67ab9b9d857524772d6ff79726273532bc1f7a7645c4dfd1f443c44b5d1
+  expected_historical_source_hash: fc9d7359dc0f3063e34a2fb958349bc33550351537def97cf66e1c9e2bd97d14
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 3
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Alt_Magic_Carpet -> power:Prestige.Prestige_Travel.Alt_Magic_Carpet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/28070-patch-notes-for-april-20th-2021-issue-27-page-2/
+    revision: April 20 2021 live patch notes
+    locator: Prestige and Temporary Powers / Magic Carpet
+    note: Homecoming identifies Magic Carpet as a player Prestige flight power; current Omni displays the Alt_Magic_Carpet target as Flying Carpet.
+- id: catalog:homecoming:prestige:alt-panther-travel-power
+  target_key: power:Prestige.Prestige_Travel.Alt_Panther_Travel_Power
+  historical_target_key: power:Inherent.Inherent.Alt_Panther_Travel_Power
+  expected_source_hash: d59719f836454c442ae04bd33c8bc8ce547353994f2e5d02dcd5f9c9eac3656e
+  expected_historical_source_hash: ecbb54e5b2c570e8159396cab23bc9dbe7eae7facf0f7c9bd57b41439a5871f7
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 4
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Alt_Panther_Travel_Power -> power:Prestige.Prestige_Travel.Alt_Panther_Travel_Power
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/28070-patch-notes-for-april-20th-2021-issue-27-page-2/
+    revision: April 20 2021 live patch notes
+    locator: Prestige and Temporary Powers / Panther Travel Power
+    note: Homecoming identifies Panther Travel Power as a player travel power; current Omni supplies the visible Prestige grant target and effects.
+- id: catalog:homecoming:prestige:alt-void-skiff
+  target_key: power:Prestige.Prestige_Travel.Alt_Void_Skiff
+  historical_target_key: power:Inherent.Inherent.Alt_Void_Skiff
+  expected_source_hash: 16a7463e126073cd343a37228441ac133877c3f964db2ff21d9f5bd9fd0aa6cf
+  expected_historical_source_hash: 38b758d776bfeb770212c47f2bcc391b25dfe948aea7a6cd484828dfabdf16f0
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 5
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Alt_Void_Skiff -> power:Prestige.Prestige_Travel.Alt_Void_Skiff
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/28070-patch-notes-for-april-20th-2021-issue-27-page-2/
+    revision: April 20 2021 live patch notes
+    locator: Prestige and Temporary Powers / Void Skiff
+    note: Homecoming identifies Void Skiff as a player Prestige flight power; current Omni supplies the visible Prestige grant target and effects.
+- id: catalog:homecoming:prestige:prestige-athletic-run
+  target_key: power:Prestige.Prestige_Travel.Prestige_Athletic_Run
+  historical_target_key: power:Inherent.Inherent.Prestige_Atletic_Run
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 31
+  reason: Athletic Run is removable in-game, so Mids models it as an optional Prestige selection instead of an unconditional inherent grant.
+  evidence:
+  - kind: historical_mhd
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 2912aabbfb7ca178534b756a6e19f9400b1210b3
+    locator: prestige:Prestige.Prestige_Travel.Prestige_Athletic_Run
+    note: Historical picker inventory places Athletic Run on the Prestige surface.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/patch-notes/issue-27/page-7/issue-27-page-7-r11/
+    revision: Issue 27 Page 7
+    locator: Access to Travel / Athletic Run
+    note: Homecoming's published patch notes say new characters start with Athletic Run and can swap it at S.T.A.R.T.; the planner models that removable choice as selectable.
+- id: catalog:homecoming:prestige:prestige-beast-run
+  target_key: power:Prestige.Prestige_Travel.Prestige_Beast_Run
+  historical_target_key: power:Inherent.Inherent.Prestige_Beast_Run
+  expected_source_hash: 66911ba6ec55b7a1720658633a6492dd0ecb98b8cd99a1af11da8df08657927f
+  expected_historical_source_hash: a21bfbbd942538d0184ec04d00accc403cb71423785cc8573e33bca76a136aee
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 7
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Prestige_Beast_Run -> power:Prestige.Prestige_Travel.Prestige_Beast_Run
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/28070-patch-notes-for-april-20th-2021-issue-27-page-2/
+    revision: April 20 2021 live patch notes
+    locator: Prestige and Temporary Powers / Beast Run
+    note: Homecoming identifies Beast Run as a player Prestige Run power; current Omni supplies the visible Prestige grant target and effects.
+- id: catalog:homecoming:prestige:prestige-bestbuy-sprintp
+  target_key: power:Inherent.Inherent.prestige_BestBuy_Sprintp
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 8
+  reason: Prestige Power Dash is an optional S.T.A.R.T. vendor acquisition and remains selectable in the Prestige flyout rather than being granted by the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_BestBuy_Sprintp
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24686-patch-notes-for-december-1st-2020-winter-event/
+    revision: December 1 2020 live patch notes
+    locator: P2W vendor / Travel / Prestige Sprints
+    note: Homecoming's patch notes place Prestige Sprints in the P2W vendor Travel category; current Omni names this variant Prestige Power Dash.
+- id: catalog:homecoming:prestige:prestige-bluewisp-pet
+  target_key: power:Prestige.Combat_Pets.prestige_BlueWisp_Pet
+  historical_target_key: power:Inherent.Inherent.prestige_BlueWisp_Pet
+  expected_source_hash: 96b6fc4906d2f6837a0a8fbf47f1d967f6b5427c1db1342f2dc6868fc66aaba0
+  expected_historical_source_hash: 9330ababd4a6ad5f9555ed2d6fcf3142dcb095c912f82ed36724a8140cd221e6
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 9
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_BlueWisp_Pet -> power:Prestige.Combat_Pets.prestige_BlueWisp_Pet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/prestige_bluewisp_pet.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Combat_Pets.prestige_BlueWisp_Pet
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Combat_Pets.prestige_BlueWisp_Pet power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:prestige-dvd-glidep
+  target_key: power:Inherent.Inherent.prestige_DVD_Glidep
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 10
+  reason: Prestige Power Slide is an optional S.T.A.R.T. vendor acquisition and remains selectable in the Prestige flyout rather than being granted by the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_DVD_Glidep
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24686-patch-notes-for-december-1st-2020-winter-event/
+    revision: December 1 2020 live patch notes
+    locator: P2W vendor / Travel / Prestige Sprints
+    note: Homecoming's patch notes place Prestige Sprints in the P2W vendor Travel category; current Omni names this variant Prestige Power Slide.
+- id: catalog:homecoming:prestige:prestige-eb-sprintp
+  target_key: power:Inherent.Inherent.prestige_EB_Sprintp
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 11
+  reason: Prestige Power Quick is an optional S.T.A.R.T. vendor acquisition and remains selectable in the Prestige flyout rather than being granted by the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_EB_Sprintp
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24686-patch-notes-for-december-1st-2020-winter-event/
+    revision: December 1 2020 live patch notes
+    locator: P2W vendor / Travel / Prestige Sprints
+    note: Homecoming's patch notes place Prestige Sprints in the P2W vendor Travel category; current Omni names this variant Prestige Power Quick.
+- id: catalog:homecoming:prestige:prestige-gamestop-sprintp
+  target_key: power:Inherent.Inherent.prestige_Gamestop_Sprintp
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 12
+  reason: Prestige Power Rush is an optional S.T.A.R.T. vendor acquisition and remains selectable in the Prestige flyout rather than being granted by the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_Gamestop_Sprintp
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24686-patch-notes-for-december-1st-2020-winter-event/
+    revision: December 1 2020 live patch notes
+    locator: P2W vendor / Travel / Prestige Sprints
+    note: Homecoming's patch notes place Prestige Sprints in the P2W vendor Travel category; current Omni names this variant Prestige Power Rush.
+- id: catalog:homecoming:prestige:prestige-generic-sprintp
+  target_key: power:Inherent.Inherent.prestige_generic_Sprintp
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 13
+  reason: Prestige Power Surge is an optional S.T.A.R.T. vendor acquisition and remains selectable in the Prestige flyout rather than being granted by the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_generic_Sprintp
+    note: Reviewed catalog placement; provider mechanics come from the retained Homecoming JSON record.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24686-patch-notes-for-december-1st-2020-winter-event/
+    revision: December 1 2020 live patch notes
+    locator: P2W vendor / Travel / Prestige Sprints
+    note: Homecoming's patch notes place Prestige Sprints in the P2W vendor Travel category; current Omni names this variant Prestige Power Surge.
+- id: catalog:homecoming:prestige:prestige-jump-pack-temp
+  target_key: power:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp
+  historical_target_key: power:Inherent.Inherent.prestige_Jump_Pack_Temp
+  expected_source_hash: 5b803b9c8b12016961d46b5d9d176d040af308c0f28bc1fc166a34db45844915
+  expected_historical_source_hash: 3ab2b6c4b52119e25c3e896b4cf23faed72cbbd5223deaa74ff06950bd49d022
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 14
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_Jump_Pack_Temp -> power:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: P2W Powers / Jump Pack
+    note: Homecoming lists Jump Pack among P2W Powers; current Omni supplies the visible Prestige grant target and effects.
+- id: catalog:homecoming:prestige:prestige-ninja-run
+  target_key: power:Prestige.Prestige_Travel.Prestige_Ninja_Run
+  historical_target_key: power:Inherent.Inherent.Prestige_Ninja_Run
+  expected_source_hash: bb43ed0d0079760e6756f1278caab2fb206df8571c06a0b1568566582f18d8a3
+  expected_historical_source_hash: d2316bf4432ee079b83b7c4e6e733ced00e9227f0c586807e1f0dfa823206ff4
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 15
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Prestige_Ninja_Run -> power:Prestige.Prestige_Travel.Prestige_Ninja_Run
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/28070-patch-notes-for-april-20th-2021-issue-27-page-2/
+    revision: April 20 2021 live patch notes
+    locator: Prestige and Temporary Powers / Ninja Run
+    note: Homecoming identifies Ninja Run as a player Prestige Run power; current Omni supplies the visible Prestige grant target and effects.
+- id: catalog:homecoming:prestige:prestige-powerdrone-pet
+  target_key: power:Prestige.Combat_Pets.prestige_PowerDrone_Pet
+  historical_target_key: power:Inherent.Inherent.prestige_PowerDrone_Pet
+  expected_source_hash: 20c4197fc443be8c258bfa33aededfd1a66110066efc8a5a1f87c208fad25295
+  expected_historical_source_hash: ccabe9d74c2935d484969b04ebebad27fcfc83d17b55288e68309b1731793be8
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 16
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_PowerDrone_Pet -> power:Prestige.Combat_Pets.prestige_PowerDrone_Pet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/prestige_powerdrone_pet.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Combat_Pets.prestige_PowerDrone_Pet
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Combat_Pets.prestige_PowerDrone_Pet power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:prestige-poweroscillator-pet
+  target_key: power:Prestige.Combat_Pets.prestige_PowerOscillator_Pet
+  historical_target_key: power:Inherent.Inherent.prestige_PowerOscillator_Pet
+  expected_source_hash: 0cc65ae3af6d913b39fffa9f59d00a19ab6c8f070a2b0e3e3c952f384f0ef05a
+  expected_historical_source_hash: 3ac68ecd17b07662b07eac43c282007e9b581c3417ce5457a6cf7eb42c9aa0e1
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 17
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_PowerOscillator_Pet -> power:Prestige.Combat_Pets.prestige_PowerOscillator_Pet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/prestige_poweroscillator_pet.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Combat_Pets.prestige_PowerOscillator_Pet
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Combat_Pets.prestige_PowerOscillator_Pet power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:prestige-redwisp-pet
+  target_key: power:Prestige.Combat_Pets.prestige_RedWisp_Pet
+  historical_target_key: power:Inherent.Inherent.prestige_RedWisp_Pet
+  expected_source_hash: 277b39af5bb9ad059b511be8e4df11c8de8d202f398ad8b5afff7e1b346af882
+  expected_historical_source_hash: 2a43c44da713b78c4d76c8fc214aa4adbbbb7689d68c1703d36ad224b8cf2941
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 18
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_RedWisp_Pet -> power:Prestige.Combat_Pets.prestige_RedWisp_Pet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/prestige_redwisp_pet.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Combat_Pets.prestige_RedWisp_Pet
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Combat_Pets.prestige_RedWisp_Pet power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:prestige-shielddrone-pet
+  target_key: power:Prestige.Combat_Pets.prestige_ShieldDrone_Pet
+  historical_target_key: power:Inherent.Inherent.prestige_ShieldDrone_Pet
+  expected_source_hash: e730a76b3bd2f41cd7eb6a2a41a6284eb00b904c88447050db6b8b4f7228fbd1
+  expected_historical_source_hash: 2616370b721f14251533830056c6d7ad0f2ac28e7c7da65eb632dd724fb2bc84
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 19
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_ShieldDrone_Pet -> power:Prestige.Combat_Pets.prestige_ShieldDrone_Pet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/prestige_shielddrone_pet.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Combat_Pets.prestige_ShieldDrone_Pet
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Combat_Pets.prestige_ShieldDrone_Pet power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:prestige-shieldoscillator-pet
+  target_key: power:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet
+  historical_target_key: power:Inherent.Inherent.prestige_ShieldOscillator_Pet
+  expected_source_hash: 6eac7b2b719f26171c44b246c732c59fecba5dfb4eebe81bf2ca998ab13292be
+  expected_historical_source_hash: 9226d2ed9fce0e7631db76806752723b76ea15d8b3ee2bbb1fc72f9c023bceab
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 20
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.prestige_ShieldOscillator_Pet -> power:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: server_source
+    reference: L:/Test-Omni/Homecoming/current/powers/inherent/inherent/prestige_shieldoscillator_pet.json
+    revision: 20261101_1741
+    locator: effects / Grant_Power / Prestige.Combat_Pets.prestige_ShieldOscillator_Pet
+    note: Current Homecoming source has the historical hidden Inherent identity grant the visible Prestige.Combat_Pets.prestige_ShieldOscillator_Pet power; the old identity is a compatibility alias, not a second selectable power.
+- id: catalog:homecoming:prestige:prestige-steam-jump
+  target_key: power:Prestige.Prestige_Travel.Prestige_Steam_Jump
+  historical_target_key: power:Inherent.Inherent.Prestige_Steam_Jump
+  expected_source_hash: 6c49fea655a45f63d6c0b29fb13873e4047016e8694ead26f8ac7bd08c93660e
+  expected_historical_source_hash: 2d9da07ca857c330c5989aa4a2baf05d0c38c2740a6c448c01ce95ec3ce714e4
+  disposition: selectable
+  surface: prestige
+  audience: all
+  display_group: Prestige Powers
+  order: 21
+  reason: The old Inherent record is a hidden one-time grant token; its exact current Omni grant targets this visible Prestige power, whose effects belong in the planner.
+  evidence:
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderCatalogs/homecoming.yaml
+    revision: 20260811_1506
+    locator: power:Inherent.Inherent.Prestige_Steam_Jump -> power:Prestige.Prestige_Travel.Prestige_Steam_Jump
+    note: Reviewed current Omni Revoke_Power(self) and Grant_Power(target) link; acquisition-route evidence remains pending for catalog completion.
+  - kind: official_provider_documentation
+    reference: https://forums.homecomingservers.com/topic/24367-patch-notes-for-november-24th-2020-issue-27-page-1/
+    revision: November 24 2020 live patch notes
+    locator: P2W Powers / Steam Jump
+    note: Homecoming lists Steam Jump among P2W Powers; current Omni supplies the visible Prestige grant target and effects.
+- id: catalog:homecoming:planner-omission:speed-phase
+  target_key: power:Pool.Speed.SpeedPhase
+  disposition: intentionally_excluded
+  surface: unspecified
+  audience: all
+  order: 0
+  reason: Speed Phase is an auto-issued, Super-Speed-gated phasing action with no useful static character-build calculation, so Mids does not surface it as a planner power.
+  evidence:
+  - kind: omni_client
+    reference: powers/pool/speed/speedphase.json
+    revision: 20260811_1506
+    locator: Pool.Speed.SpeedPhase
+    note: The provider export marks the power auto-issued, requires Pool.Speed.Super_Speed, and gates activation behind SuperSpeedOn.
+  - kind: maintainer_analysis
+    reference: Mids static-planner scope review
+    revision: 2026-08-15
+    locator: power:Pool.Speed.SpeedPhase
+    note: The power changes interactive collision/phase state rather than a static build value and is intentionally omitted from Mids presentation.
+families:
+- id: family:homecoming:incarnate-alpha-silent-payloads
+  powerset_key: powerset:Incarnate.Alpha_Silent
+  disposition: dependency_only
+  retain_hidden_members: false
+  reason: Alpha Silent powers are implementation payloads selected by exact Power effect parameters on cataloged Alpha powers; they are never independent picker choices.
+  evidence:
+  - kind: omni_client
+    reference: powers/incarnate/alpha_silent/index.json
+    revision: 20260703_0118
+    locator: Incarnate.Alpha_Silent
+    note: Cataloged Alpha powers reference these records through Reward_Source_Team and Clear_Fog Power parameters.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: surface=incarnate
+    note: The historical picker exposes the owning Alpha powers, not their Silent payload records.
+- id: family:homecoming:incarnate-hybrid-silent-payloads
+  powerset_key: powerset:Incarnate.Hybrid_Silent
+  disposition: dependency_only
+  retain_hidden_members: false
+  reason: Hybrid Silent powers are implementation payloads selected by exact Power effect parameters on cataloged Hybrid powers; they are never independent picker choices.
+  evidence:
+  - kind: omni_client
+    reference: powers/incarnate/hybrid_silent/index.json
+    revision: 20260703_0118
+    locator: Incarnate.Hybrid_Silent
+    note: Cataloged Hybrid powers reference these records through typed Power payload relations.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: surface=incarnate
+    note: The historical picker exposes the owning Hybrid powers, not their Silent payload records.
+- id: family:homecoming:temporary-silent-powers
+  powerset_key: powerset:Temporary_Powers.SilentPowers
+  disposition: dependency_only
+  retain_hidden_members: true
+  reason: This provider family contains internal effect payloads and state helpers. Its members are retained as hidden database records for mechanics inspection and editing, but never receive player-facing projections.
+  evidence:
+  - kind: omni_client
+    reference: powers/temporary_powers/silentpowers/index.json
+    revision: 20260703_0118
+    locator: Temporary_Powers.SilentPowers
+    note: The family is exported as a distinct mechanics powerset and its children are not acquisition records.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: no Temporary_Powers.SilentPowers picker entries
+    note: No child of this family is independently exposed by the historical Mids picker.
+- id: family:homecoming:temporary-phasing-helpers
+  powerset_key: powerset:Temporary_Powers.Phasing
+  disposition: dependency_only
+  retain_hidden_members: false
+  reason: Phasing records model internal visibility and phase state and are retained only through mechanical dependencies.
+  evidence:
+  - kind: omni_client
+    reference: powers/temporary_powers/phasing/index.json
+    revision: 20260703_0118
+    locator: Temporary_Powers.Phasing
+    note: Power-parameter and phase-state fields identify this as an implementation family rather than a picker surface.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: no Temporary_Powers.Phasing picker entries
+    note: No child of this family is independently exposed by the historical Mids picker.
+- id: family:homecoming:temporary-art-test
+  powerset_key: powerset:Temporary_Powers.Art_Test
+  disposition: intentionally_excluded
+  retain_hidden_members: false
+  reason: Art Test powers are client-content test records with no useful static character-build representation.
+  evidence:
+  - kind: omni_client
+    reference: powers/temporary_powers/art_test/index.json
+    revision: 20260703_0118
+    locator: Temporary_Powers.Art_Test
+    note: The provider export identifies the complete family as Art Test content.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: no Temporary_Powers.Art_Test picker entries
+    note: The historical Mids picker does not expose this test family.
+- id: family:homecoming:prestige-costumes
+  powerset_key: powerset:Prestige.Prestige_Costumes
+  disposition: intentionally_excluded
+  retain_hidden_members: false
+  reason: Costume transformation powers are cosmetic and do not provide useful static build calculations.
+  evidence:
+  - kind: omni_client
+    reference: powers/prestige/prestige_costumes/index.json
+    revision: 20260703_0118
+    locator: Prestige.Prestige_Costumes
+    note: The exported family consists of costume and appearance powers rather than character-build mechanics.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: no Prestige.Prestige_Costumes picker entries
+    note: The historical Mids picker does not expose this cosmetic family.
+- id: family:homecoming:prestige-vanity-pets
+  powerset_key: powerset:Prestige.Vanity_Pets
+  disposition: intentionally_excluded
+  retain_hidden_members: false
+  reason: Vanity pets are cosmetic followers and do not provide a useful static character-build calculation.
+  evidence:
+  - kind: omni_client
+    reference: powers/prestige/vanity_pets/index.json
+    revision: 20260703_0118
+    locator: Prestige.Vanity_Pets
+    note: The exported family identifies vanity-pet summons rather than combat pet build mechanics.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: no Prestige.Vanity_Pets picker entries
+    note: The historical Mids picker does not expose this cosmetic family.
+- id: family:homecoming:prestige-combat-dummies
+  powerset_key: powerset:Prestige.Combat_Dummy
+  disposition: intentionally_excluded
+  retain_hidden_members: false
+  reason: Combat dummies are spawned test targets, not character powers whose effects belong in a static player build.
+  evidence:
+  - kind: omni_client
+    reference: powers/prestige/combat_dummy/index.json
+    revision: 20260703_0118
+    locator: Prestige.Combat_Dummy
+    note: The exported effects create target entities and do not modify the player build.
+  - kind: maintainer_analysis
+    reference: DatabaseBuilderInputs/HistoricalPicker/Homecoming/current-picker-inventory.json
+    revision: 5ea39695e8ccea449964e6df88ab721640db5dd9
+    locator: no Prestige.Combat_Dummy picker entries
+    note: The historical Mids picker does not expose this target-test family.
+incarnate_branches:
+  enabled:
+  - powerset_key: powerset:Incarnate.Alpha
+    reason: Homecoming exposes this Incarnate branch to player builds.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids includes this exact Incarnate powerset in the player planner.
+  - powerset_key: powerset:Incarnate.Destiny
+    reason: Homecoming exposes this Incarnate branch to player builds.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids includes this exact Incarnate powerset in the player planner.
+  - powerset_key: powerset:Incarnate.Hybrid
+    reason: Homecoming exposes this Incarnate branch to player builds.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids includes this exact Incarnate powerset in the player planner.
+  - powerset_key: powerset:Incarnate.Interface
+    reason: Homecoming exposes this Incarnate branch to player builds.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids includes this exact Incarnate powerset in the player planner.
+  - powerset_key: powerset:Incarnate.Judgement
+    reason: Homecoming exposes this Incarnate branch to player builds.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids includes this exact Incarnate powerset in the player planner.
+  - powerset_key: powerset:Incarnate.Lore
+    reason: Homecoming exposes this Incarnate branch to player builds.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids includes this exact Incarnate powerset in the player planner.
+  disabled:
+  - powerset_key: powerset:Incarnate.Genesis
+    reason: Homecoming does not currently expose this branch for player use; retain no selectable projection.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids does not expose this provider branch; current provider verification remains part of final catalog review.
+  - powerset_key: powerset:Incarnate.Omega
+    reason: Homecoming does not currently expose this branch for player use; retain no selectable projection.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids does not expose this provider branch; current provider verification remains part of final catalog review.
+  - powerset_key: powerset:Incarnate.Stance
+    reason: Homecoming does not currently expose this branch for player use; retain no selectable projection.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids does not expose this provider branch; current provider verification remains part of final catalog review.
+  - powerset_key: powerset:Incarnate.Vitae
+    reason: Homecoming does not currently expose this branch for player use; retain no selectable projection.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master Mids does not expose this provider branch; current provider verification remains part of final catalog review.
+  structural:
+  - powerset_key: powerset:Incarnate.Data
+    reason: Structural Incarnate data/placeholder branch; retain only when a typed dependency requires it.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master picker inventory and current Omni mechanics identify this as implementation data rather than a selectable branch.
+  - powerset_key: powerset:Incarnate.Fate
+    reason: Structural Incarnate data/placeholder branch; retain only when a typed dependency requires it.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master picker inventory and current Omni mechanics identify this as implementation data rather than a selectable branch.
+  - powerset_key: powerset:Incarnate.Socket
+    reason: Structural Incarnate data/placeholder branch; retain only when a typed dependency requires it.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master picker inventory and current Omni mechanics identify this as implementation data rather than a selectable branch.
+  - powerset_key: powerset:Incarnate.Verdict
+    reason: Structural Incarnate data/placeholder branch; retain only when a typed dependency requires it.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master picker inventory and current Omni mechanics identify this as implementation data rather than a selectable branch.
+  - powerset_key: powerset:Incarnate.Mind
+    reason: Structural Incarnate data/placeholder branch; retain only when a typed dependency requires it.
+    evidence:
+    - kind: maintainer_analysis
+      reference: DatabaseBuilderCatalogs/homecoming.yaml
+      revision: 20260811_1506
+      locator: enabledIncarnatePowersets
+      note: Master picker inventory and current Omni mechanics identify this as implementation data rather than a selectable branch.
+automatic_roots:
+  pool_powersets:
+  - powerset:Pool.Experimentation
+  - powerset:Pool.Fighting
+  - powerset:Pool.Flight
+  - powerset:Pool.Force_of_Will
+  - powerset:Pool.Invisibility
+  - powerset:Pool.Leadership
+  - powerset:Pool.Leaping
+  - powerset:Pool.Manipulation
+  - powerset:Pool.Medicine
+  - powerset:Pool.Sorcery
+  - powerset:Pool.Speed
+  - powerset:Pool.Teleportation

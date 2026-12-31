@@ -1,0 +1,165 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>12.0</LangVersion>
+    <EnablePreviewFeatures>true</EnablePreviewFeatures>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>MidsReborn.DatabaseBuilder</AssemblyName>
+    <RootNamespace>MidsReborn.DatabaseBuilder</RootNamespace>
+    <WebView2LoaderPreference>Static</WebView2LoaderPreference>
+    <UseWPF>False</UseWPF>
+    <_MidsConfiguration>$(Configuration)</_MidsConfiguration>
+    <!-- MidsReborn is an x64 desktop application and its canonical IDE output is
+         always bin\x64\<Configuration>. The builder may itself be launched from
+         an AnyCPU solution configuration, but that must not redirect local
+         database installation to the non-canonical bin\<Configuration> copy. -->
+    <_MidsPlatform>x64</_MidsPlatform>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\ProviderDatabases\Homecoming\Assets\**\*.png" Link="ProviderAssets\Homecoming\Assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4443.33" />
+    <PackageReference Include="protobuf-net" Version="3.2.56" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\shared\MidsReborn.Data\MidsReborn.Data.csproj" />
+    <ProjectReference Include="..\..\app\MidsReborn\MidsReborn.csproj" AdditionalProperties="Configuration=$(_MidsConfiguration);Platform=$(_MidsPlatform)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\app\MidsReborn\Core\Compatibility\HistoricalMhdIndexLayoutExporter.cs" Link="Core\Historical\HistoricalMhdIndexLayoutExporter.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Core\Inputs\Homecoming\legacy-load-map-v1.json" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Homecoming.legacy-load-map-v1.json" />
+    <EmbeddedResource Include="Core\Inputs\Mids\mids-enhancement-taxonomy-v1.json" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Mids.mids-enhancement-taxonomy-v1.json" />
+    <EmbeddedResource Include="Core\Inputs\CombatModifiers\SCORE\combat_mods.def" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.CombatModifiers.SCORE.combat_mods.def" />
+    <EmbeddedResource Include="Core\Inputs\CombatModifiers\SCORE\combat_mods_villain.def" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.CombatModifiers.SCORE.combat_mods_villain.def" />
+    <EmbeddedResource Include="Core\Inputs\Historical\Homecoming\index-layouts-v1.json.gz" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.Homecoming.index-layouts-v1.json.gz" />
+    <EmbeddedResource Include="Core\Inputs\Historical\Homecoming\index-layout-2603.json.gz" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.Homecoming.index-layout-2603.json.gz" />
+    <EmbeddedResource Include="Core\Inputs\Historical\Homecoming\index-layout-2024-8-865.json.gz" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.Homecoming.index-layout-2024-8-865.json.gz" />
+    <EmbeddedResource Include="Core\Inputs\Historical\Rebirth\index-layouts-v1.json.gz" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.Rebirth.index-layouts-v1.json.gz" />
+    <EmbeddedResource Include="Core\Inputs\Historical\identities.csv.gz" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.identities.csv.gz" />
+    <EmbeddedResource Include="Core\Inputs\Historical\release-sources.csv" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.release-sources.csv" />
+    <EmbeddedResource Include="Core\Inputs\Historical\serialized-build-identities-v1.json" LogicalName="MidsReborn.DatabaseBuilder.Core.Inputs.Historical.serialized-build-identities-v1.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="DatabaseBuilderInputs\Seed\Homecoming\I12.mhd">
+      <Link>DatabaseBuilderInputs\Seed\Homecoming\I12.mhd</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderInputs\Seed\Homecoming\EnhDB.mhd">
+      <Link>DatabaseBuilderInputs\Seed\Homecoming\EnhDB.mhd</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderInputs\Seed\Homecoming\seed.json">
+      <Link>DatabaseBuilderInputs\Seed\Homecoming\seed.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderInputs\Seed\Homecoming\catalog-seed-v1.json.gz">
+      <Link>DatabaseBuilderInputs\Seed\Homecoming\catalog-seed-v1.json.gz</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderInputs\Seed\Homecoming\new-content-indexes-v1.json">
+      <Link>DatabaseBuilderInputs\Seed\Homecoming\new-content-indexes-v1.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Dashboard\dist\**\*">
+      <Link>Dashboard\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderCatalogs\*.yaml">
+      <Link>DatabaseBuilderCatalogs\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderCatalogs\Evidence\**\*">
+      <Link>DatabaseBuilderCatalogs\Evidence\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderCatalogs\Baselines\**\*">
+      <Link>DatabaseBuilderCatalogs\Baselines\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderRules\*.yaml">
+      <Link>DatabaseBuilderRules\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderRules\README.md">
+      <Link>DatabaseBuilderRules\README.md</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderMetadata\*.yaml">
+      <Link>DatabaseBuilderMetadata\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DatabaseBuilderMetadata\README.md">
+      <Link>DatabaseBuilderMetadata\README.md</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <Target Name="BuildDashboard" BeforeTargets="BeforeBuild" Condition="'$(BuildDashboard)' == 'true'">
+    <Exec WorkingDirectory="$(MSBuildProjectDirectory)\Dashboard" Command="npm ci" />
+    <Exec WorkingDirectory="$(MSBuildProjectDirectory)\Dashboard" Command="npm run build" />
+  </Target>
+
+  <Target Name="GenerateBuilderDevelopmentSettings" AfterTargets="Build">
+    <!-- Match the actual per-project mappings in MidsReborn.sln. In particular,
+         Debug|Any CPU launches the x64 Mids output even though the builder's own
+         project configuration is Any CPU. -->
+    <MSBuild Projects="..\..\app\MidsReborn\MidsReborn.csproj" Targets="GetTargetPath" Properties="Configuration=$(_MidsConfiguration);Platform=$(_MidsPlatform)">
+      <Output TaskParameter="TargetOutputs" ItemName="_MidsTargetOutputs" />
+    </MSBuild>
+    <PropertyGroup>
+      <_RepositoryRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..').Replace('\', '/'))</_RepositoryRoot>
+      <_MidsProjectPath>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\app\MidsReborn\MidsReborn.csproj').Replace('\', '/'))</_MidsProjectPath>
+      <_MidsProjectDirectory>$([System.IO.Path]::GetDirectoryName('$(_MidsProjectPath)').Replace('\', '/'))</_MidsProjectDirectory>
+      <_RulesDirectory>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\DatabaseBuilderRules').Replace('\', '/'))</_RulesDirectory>
+      <_CatalogDirectory>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\DatabaseBuilderCatalogs').Replace('\', '/'))</_CatalogDirectory>
+      <_MetadataDirectory>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\DatabaseBuilderMetadata').Replace('\', '/'))</_MetadataDirectory>
+      <_PackageOutputDirectory>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\ProviderDatabases').Replace('\', '/'))</_PackageOutputDirectory>
+      <_MidsTargetAssemblyPath>@(_MidsTargetOutputs->'%(FullPath)')</_MidsTargetAssemblyPath>
+      <_MidsApplicationDirectory>$([System.IO.Path]::GetDirectoryName('$(_MidsTargetAssemblyPath)').Replace('\', '/'))</_MidsApplicationDirectory>
+      <_MidsExecutablePath>$([System.IO.Path]::Combine('$(_MidsApplicationDirectory)', 'MidsReborn.exe').Replace('\', '/'))</_MidsExecutablePath>
+      <_OmniDevelopmentRoot Condition="Exists('L:\Test-Omni')">L:/Test-Omni</_OmniDevelopmentRoot>
+    </PropertyGroup>
+    <ItemGroup>
+      <_BuilderDevelopmentJson Include="{" />
+      <_BuilderDevelopmentJson Include="  &quot;repositoryRoot&quot;: &quot;$(_RepositoryRoot)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;midsProjectPath&quot;: &quot;$(_MidsProjectPath)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;midsProjectDirectory&quot;: &quot;$(_MidsProjectDirectory)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;midsExecutablePath&quot;: &quot;$(_MidsExecutablePath)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;configuration&quot;: &quot;$(Configuration)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;platform&quot;: &quot;$(Platform)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;midsConfiguration&quot;: &quot;$(_MidsConfiguration)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;midsPlatform&quot;: &quot;$(_MidsPlatform)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;targetFramework&quot;: &quot;$(TargetFramework)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;rulesDirectory&quot;: &quot;$(_RulesDirectory)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;catalogDirectory&quot;: &quot;$(_CatalogDirectory)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;metadataDirectory&quot;: &quot;$(_MetadataDirectory)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;outputDirectory&quot;: &quot;$(_PackageOutputDirectory)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;midsApplicationDirectory&quot;: &quot;$(_MidsApplicationDirectory)&quot;," />
+      <_BuilderDevelopmentJson Include="  &quot;defaultOmniRoot&quot;: &quot;$(_OmniDevelopmentRoot)&quot;" />
+      <_BuilderDevelopmentJson Include="}" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(TargetDir)builder.development.json" Lines="@(_BuilderDevelopmentJson)" Overwrite="true" Encoding="UTF-8" />
+  </Target>
+
+  <Target Name="RemoveIdeWorkspaceDescriptorFromPublish" AfterTargets="Publish">
+    <Delete Files="$(PublishDir)builder.development.json" Condition="Exists('$(PublishDir)builder.development.json')" />
+  </Target>
+
+  <!-- The WebView2 package adds both desktop UI assemblies. This host is WinForms-only. -->
+  <Target Name="RemoveUnusedWebView2WpfReference" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+</Project>

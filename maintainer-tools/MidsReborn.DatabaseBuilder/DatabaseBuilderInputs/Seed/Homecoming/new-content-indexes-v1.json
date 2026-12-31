@@ -1,0 +1,8612 @@
+{
+  "schemaVersion": 1,
+  "provider": "homecoming",
+  "powers": [
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Time_Wall",
+      "index": 11579
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Aging_Touch",
+      "index": 11580
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Time_Stop",
+      "index": 11581
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Chronological_Selection",
+      "index": 11582
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.End_of_Time",
+      "index": 11583
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Temporal_Healing",
+      "index": 11584
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Future_Pain",
+      "index": 11585
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Time_Shift",
+      "index": 11586
+    },
+    {
+      "uid": "Blaster_Support.Time_Manipulation.Time_Lord",
+      "index": 11587
+    },
+    {
+      "uid": "Boosts.Attuned_Artillery_A.Attuned_Artillery_A",
+      "index": 11588
+    },
+    {
+      "uid": "Boosts.Attuned_Artillery_B.Attuned_Artillery_B",
+      "index": 11589
+    },
+    {
+      "uid": "Boosts.Attuned_Artillery_C.Attuned_Artillery_C",
+      "index": 11590
+    },
+    {
+      "uid": "Boosts.Attuned_Artillery_D.Attuned_Artillery_D",
+      "index": 11591
+    },
+    {
+      "uid": "Boosts.Attuned_Artillery_E.Attuned_Artillery_E",
+      "index": 11592
+    },
+    {
+      "uid": "Boosts.Attuned_Artillery_F.Attuned_Artillery_F",
+      "index": 11593
+    },
+    {
+      "uid": "Boosts.Attuned_Bombardment_A.Attuned_Bombardment_A",
+      "index": 11594
+    },
+    {
+      "uid": "Boosts.Attuned_Bombardment_B.Attuned_Bombardment_B",
+      "index": 11595
+    },
+    {
+      "uid": "Boosts.Attuned_Bombardment_C.Attuned_Bombardment_C",
+      "index": 11596
+    },
+    {
+      "uid": "Boosts.Attuned_Bombardment_D.Attuned_Bombardment_D",
+      "index": 11597
+    },
+    {
+      "uid": "Boosts.Attuned_Bombardment_E.Attuned_Bombardment_E",
+      "index": 11598
+    },
+    {
+      "uid": "Boosts.Attuned_Bombardment_F.Attuned_Bombardment_F",
+      "index": 11599
+    },
+    {
+      "uid": "Boosts.Attuned_Cupids_Crush_A.Attuned_Cupids_Crush_A",
+      "index": 11600
+    },
+    {
+      "uid": "Boosts.Attuned_Cupids_Crush_B.Attuned_Cupids_Crush_B",
+      "index": 11601
+    },
+    {
+      "uid": "Boosts.Attuned_Cupids_Crush_C.Attuned_Cupids_Crush_C",
+      "index": 11602
+    },
+    {
+      "uid": "Boosts.Attuned_Cupids_Crush_D.Attuned_Cupids_Crush_D",
+      "index": 11603
+    },
+    {
+      "uid": "Boosts.Attuned_Cupids_Crush_E.Attuned_Cupids_Crush_E",
+      "index": 11604
+    },
+    {
+      "uid": "Boosts.Attuned_Experienced_Marksman_A.Attuned_Experienced_Marksman_A",
+      "index": 11605
+    },
+    {
+      "uid": "Boosts.Attuned_Experienced_Marksman_B.Attuned_Experienced_Marksman_B",
+      "index": 11606
+    },
+    {
+      "uid": "Boosts.Attuned_Experienced_Marksman_C.Attuned_Experienced_Marksman_C",
+      "index": 11607
+    },
+    {
+      "uid": "Boosts.Attuned_Experienced_Marksman_D.Attuned_Experienced_Marksman_D",
+      "index": 11608
+    },
+    {
+      "uid": "Boosts.Attuned_Experienced_Marksman_E.Attuned_Experienced_Marksman_E",
+      "index": 11609
+    },
+    {
+      "uid": "Boosts.Attuned_Experienced_Marksman_F.Attuned_Experienced_Marksman_F",
+      "index": 11610
+    },
+    {
+      "uid": "Boosts.Attuned_Hypersonic_A.Attuned_Hypersonic_A",
+      "index": 11611
+    },
+    {
+      "uid": "Boosts.Attuned_Hypersonic_B.Attuned_Hypersonic_B",
+      "index": 11612
+    },
+    {
+      "uid": "Boosts.Attuned_Hypersonic_C.Attuned_Hypersonic_C",
+      "index": 11613
+    },
+    {
+      "uid": "Boosts.Attuned_Hypersonic_D.Attuned_Hypersonic_D",
+      "index": 11614
+    },
+    {
+      "uid": "Boosts.Attuned_Ice_Mistrals_Torment_A.Attuned_Ice_Mistrals_Torment_A",
+      "index": 11615
+    },
+    {
+      "uid": "Boosts.Attuned_Ice_Mistrals_Torment_B.Attuned_Ice_Mistrals_Torment_B",
+      "index": 11616
+    },
+    {
+      "uid": "Boosts.Attuned_Ice_Mistrals_Torment_C.Attuned_Ice_Mistrals_Torment_C",
+      "index": 11617
+    },
+    {
+      "uid": "Boosts.Attuned_Ice_Mistrals_Torment_D.Attuned_Ice_Mistrals_Torment_D",
+      "index": 11618
+    },
+    {
+      "uid": "Boosts.Attuned_Ice_Mistrals_Torment_E.Attuned_Ice_Mistrals_Torment_E",
+      "index": 11619
+    },
+    {
+      "uid": "Boosts.Attuned_Ice_Mistrals_Torment_F.Attuned_Ice_Mistrals_Torment_F",
+      "index": 11620
+    },
+    {
+      "uid": "Boosts.Attuned_Launch_A.Attuned_Launch_A",
+      "index": 11621
+    },
+    {
+      "uid": "Boosts.Attuned_Launch_B.Attuned_Launch_B",
+      "index": 11622
+    },
+    {
+      "uid": "Boosts.Attuned_Launch_C.Attuned_Launch_C",
+      "index": 11623
+    },
+    {
+      "uid": "Boosts.Attuned_Launch_D.Attuned_Launch_D",
+      "index": 11624
+    },
+    {
+      "uid": "Boosts.Attuned_Opportunity_Strikes_A.Attuned_Opportunity_Strikes_A",
+      "index": 11625
+    },
+    {
+      "uid": "Boosts.Attuned_Opportunity_Strikes_B.Attuned_Opportunity_Strikes_B",
+      "index": 11626
+    },
+    {
+      "uid": "Boosts.Attuned_Opportunity_Strikes_C.Attuned_Opportunity_Strikes_C",
+      "index": 11627
+    },
+    {
+      "uid": "Boosts.Attuned_Opportunity_Strikes_D.Attuned_Opportunity_Strikes_D",
+      "index": 11628
+    },
+    {
+      "uid": "Boosts.Attuned_Opportunity_Strikes_E.Attuned_Opportunity_Strikes_E",
+      "index": 11629
+    },
+    {
+      "uid": "Boosts.Attuned_Opportunity_Strikes_F.Attuned_Opportunity_Strikes_F",
+      "index": 11630
+    },
+    {
+      "uid": "Boosts.Attuned_Power_Transfer_A.Attuned_Power_Transfer_A",
+      "index": 11631
+    },
+    {
+      "uid": "Boosts.Attuned_Power_Transfer_B.Attuned_Power_Transfer_B",
+      "index": 11632
+    },
+    {
+      "uid": "Boosts.Attuned_Power_Transfer_C.Attuned_Power_Transfer_C",
+      "index": 11633
+    },
+    {
+      "uid": "Boosts.Attuned_Power_Transfer_D.Attuned_Power_Transfer_D",
+      "index": 11634
+    },
+    {
+      "uid": "Boosts.Attuned_Power_Transfer_E.Attuned_Power_Transfer_E",
+      "index": 11635
+    },
+    {
+      "uid": "Boosts.Attuned_Power_Transfer_F.Attuned_Power_Transfer_F",
+      "index": 11636
+    },
+    {
+      "uid": "Boosts.Attuned_Preemptive_Optimization_A.Attuned_Preemptive_Optimization_A",
+      "index": 11637
+    },
+    {
+      "uid": "Boosts.Attuned_Preemptive_Optimization_B.Attuned_Preemptive_Optimization_B",
+      "index": 11638
+    },
+    {
+      "uid": "Boosts.Attuned_Preemptive_Optimization_C.Attuned_Preemptive_Optimization_C",
+      "index": 11639
+    },
+    {
+      "uid": "Boosts.Attuned_Preemptive_Optimization_D.Attuned_Preemptive_Optimization_D",
+      "index": 11640
+    },
+    {
+      "uid": "Boosts.Attuned_Preemptive_Optimization_E.Attuned_Preemptive_Optimization_E",
+      "index": 11641
+    },
+    {
+      "uid": "Boosts.Attuned_Preemptive_Optimization_F.Attuned_Preemptive_Optimization_F",
+      "index": 11642
+    },
+    {
+      "uid": "Boosts.Attuned_Sudden_Acceleration_A.Attuned_Sudden_Acceleration_A",
+      "index": 11643
+    },
+    {
+      "uid": "Boosts.Attuned_Sudden_Acceleration_B.Attuned_Sudden_Acceleration_B",
+      "index": 11644
+    },
+    {
+      "uid": "Boosts.Attuned_Sudden_Acceleration_C.Attuned_Sudden_Acceleration_C",
+      "index": 11645
+    },
+    {
+      "uid": "Boosts.Attuned_Sudden_Acceleration_D.Attuned_Sudden_Acceleration_D",
+      "index": 11646
+    },
+    {
+      "uid": "Boosts.Attuned_Sudden_Acceleration_E.Attuned_Sudden_Acceleration_E",
+      "index": 11647
+    },
+    {
+      "uid": "Boosts.Attuned_Sudden_Acceleration_F.Attuned_Sudden_Acceleration_F",
+      "index": 11648
+    },
+    {
+      "uid": "Boosts.Attuned_Synapses_Shock_A.Attuned_Synapses_Shock_A",
+      "index": 11649
+    },
+    {
+      "uid": "Boosts.Attuned_Synapses_Shock_B.Attuned_Synapses_Shock_B",
+      "index": 11650
+    },
+    {
+      "uid": "Boosts.Attuned_Synapses_Shock_C.Attuned_Synapses_Shock_C",
+      "index": 11651
+    },
+    {
+      "uid": "Boosts.Attuned_Synapses_Shock_D.Attuned_Synapses_Shock_D",
+      "index": 11652
+    },
+    {
+      "uid": "Boosts.Attuned_Synapses_Shock_E.Attuned_Synapses_Shock_E",
+      "index": 11653
+    },
+    {
+      "uid": "Boosts.Attuned_Synapses_Shock_F.Attuned_Synapses_Shock_F",
+      "index": 11654
+    },
+    {
+      "uid": "Boosts.Attuned_Thrust_A.Attuned_Thrust_A",
+      "index": 11655
+    },
+    {
+      "uid": "Boosts.Attuned_Thrust_B.Attuned_Thrust_B",
+      "index": 11656
+    },
+    {
+      "uid": "Boosts.Attuned_Thrust_C.Attuned_Thrust_C",
+      "index": 11657
+    },
+    {
+      "uid": "Boosts.Attuned_Thrust_D.Attuned_Thrust_D",
+      "index": 11658
+    },
+    {
+      "uid": "Boosts.Attuned_Warp_A.Attuned_Warp_A",
+      "index": 11659
+    },
+    {
+      "uid": "Boosts.Attuned_Warp_B.Attuned_Warp_B",
+      "index": 11660
+    },
+    {
+      "uid": "Boosts.Attuned_Warp_C.Attuned_Warp_C",
+      "index": 11661
+    },
+    {
+      "uid": "Boosts.Attuned_Warp_D.Attuned_Warp_D",
+      "index": 11662
+    },
+    {
+      "uid": "Boosts.Crafted_Artillery_A.Crafted_Artillery_A",
+      "index": 11663
+    },
+    {
+      "uid": "Boosts.Crafted_Artillery_B.Crafted_Artillery_B",
+      "index": 11664
+    },
+    {
+      "uid": "Boosts.Crafted_Artillery_C.Crafted_Artillery_C",
+      "index": 11665
+    },
+    {
+      "uid": "Boosts.Crafted_Artillery_D.Crafted_Artillery_D",
+      "index": 11666
+    },
+    {
+      "uid": "Boosts.Crafted_Artillery_E.Crafted_Artillery_E",
+      "index": 11667
+    },
+    {
+      "uid": "Boosts.Crafted_Artillery_F.Crafted_Artillery_F",
+      "index": 11668
+    },
+    {
+      "uid": "Boosts.Crafted_Bombardment_A.Crafted_Bombardment_A",
+      "index": 11669
+    },
+    {
+      "uid": "Boosts.Crafted_Bombardment_B.Crafted_Bombardment_B",
+      "index": 11670
+    },
+    {
+      "uid": "Boosts.Crafted_Bombardment_C.Crafted_Bombardment_C",
+      "index": 11671
+    },
+    {
+      "uid": "Boosts.Crafted_Bombardment_D.Crafted_Bombardment_D",
+      "index": 11672
+    },
+    {
+      "uid": "Boosts.Crafted_Bombardment_E.Crafted_Bombardment_E",
+      "index": 11673
+    },
+    {
+      "uid": "Boosts.Crafted_Experienced_Marksman_A.Crafted_Experienced_Marksman_A",
+      "index": 11674
+    },
+    {
+      "uid": "Boosts.Crafted_Experienced_Marksman_B.Crafted_Experienced_Marksman_B",
+      "index": 11675
+    },
+    {
+      "uid": "Boosts.Crafted_Experienced_Marksman_C.Crafted_Experienced_Marksman_C",
+      "index": 11676
+    },
+    {
+      "uid": "Boosts.Crafted_Experienced_Marksman_D.Crafted_Experienced_Marksman_D",
+      "index": 11677
+    },
+    {
+      "uid": "Boosts.Crafted_Experienced_Marksman_E.Crafted_Experienced_Marksman_E",
+      "index": 11678
+    },
+    {
+      "uid": "Boosts.Crafted_Experienced_Marksman_F.Crafted_Experienced_Marksman_F",
+      "index": 11679
+    },
+    {
+      "uid": "Boosts.Crafted_Hypersonic_A.Crafted_Hypersonic_A",
+      "index": 11680
+    },
+    {
+      "uid": "Boosts.Crafted_Hypersonic_B.Crafted_Hypersonic_B",
+      "index": 11681
+    },
+    {
+      "uid": "Boosts.Crafted_Hypersonic_C.Crafted_Hypersonic_C",
+      "index": 11682
+    },
+    {
+      "uid": "Boosts.Crafted_Ice_Mistrals_Torment_A.Crafted_Ice_Mistrals_Torment_A",
+      "index": 11683
+    },
+    {
+      "uid": "Boosts.Crafted_Ice_Mistrals_Torment_B.Crafted_Ice_Mistrals_Torment_B",
+      "index": 11684
+    },
+    {
+      "uid": "Boosts.Crafted_Ice_Mistrals_Torment_C.Crafted_Ice_Mistrals_Torment_C",
+      "index": 11685
+    },
+    {
+      "uid": "Boosts.Crafted_Ice_Mistrals_Torment_D.Crafted_Ice_Mistrals_Torment_D",
+      "index": 11686
+    },
+    {
+      "uid": "Boosts.Crafted_Ice_Mistrals_Torment_E.Crafted_Ice_Mistrals_Torment_E",
+      "index": 11687
+    },
+    {
+      "uid": "Boosts.Crafted_Launch_A.Crafted_Launch_A",
+      "index": 11688
+    },
+    {
+      "uid": "Boosts.Crafted_Launch_B.Crafted_Launch_B",
+      "index": 11689
+    },
+    {
+      "uid": "Boosts.Crafted_Launch_C.Crafted_Launch_C",
+      "index": 11690
+    },
+    {
+      "uid": "Boosts.Crafted_Power_Transfer_A.Crafted_Power_Transfer_A",
+      "index": 11691
+    },
+    {
+      "uid": "Boosts.Crafted_Power_Transfer_B.Crafted_Power_Transfer_B",
+      "index": 11692
+    },
+    {
+      "uid": "Boosts.Crafted_Power_Transfer_C.Crafted_Power_Transfer_C",
+      "index": 11693
+    },
+    {
+      "uid": "Boosts.Crafted_Power_Transfer_D.Crafted_Power_Transfer_D",
+      "index": 11694
+    },
+    {
+      "uid": "Boosts.Crafted_Power_Transfer_E.Crafted_Power_Transfer_E",
+      "index": 11695
+    },
+    {
+      "uid": "Boosts.Crafted_Preemptive_Optimization_A.Crafted_Preemptive_Optimization_A",
+      "index": 11696
+    },
+    {
+      "uid": "Boosts.Crafted_Preemptive_Optimization_B.Crafted_Preemptive_Optimization_B",
+      "index": 11697
+    },
+    {
+      "uid": "Boosts.Crafted_Preemptive_Optimization_C.Crafted_Preemptive_Optimization_C",
+      "index": 11698
+    },
+    {
+      "uid": "Boosts.Crafted_Preemptive_Optimization_D.Crafted_Preemptive_Optimization_D",
+      "index": 11699
+    },
+    {
+      "uid": "Boosts.Crafted_Preemptive_Optimization_E.Crafted_Preemptive_Optimization_E",
+      "index": 11700
+    },
+    {
+      "uid": "Boosts.Crafted_Preemptive_Optimization_F.Crafted_Preemptive_Optimization_F",
+      "index": 11701
+    },
+    {
+      "uid": "Boosts.Crafted_Sudden_Acceleration_A.Crafted_Sudden_Acceleration_A",
+      "index": 11702
+    },
+    {
+      "uid": "Boosts.Crafted_Sudden_Acceleration_B.Crafted_Sudden_Acceleration_B",
+      "index": 11703
+    },
+    {
+      "uid": "Boosts.Crafted_Sudden_Acceleration_C.Crafted_Sudden_Acceleration_C",
+      "index": 11704
+    },
+    {
+      "uid": "Boosts.Crafted_Sudden_Acceleration_D.Crafted_Sudden_Acceleration_D",
+      "index": 11705
+    },
+    {
+      "uid": "Boosts.Crafted_Sudden_Acceleration_E.Crafted_Sudden_Acceleration_E",
+      "index": 11706
+    },
+    {
+      "uid": "Boosts.Crafted_Sudden_Acceleration_F.Crafted_Sudden_Acceleration_F",
+      "index": 11707
+    },
+    {
+      "uid": "Boosts.Crafted_Synapses_Shock_A.Crafted_Synapses_Shock_A",
+      "index": 11708
+    },
+    {
+      "uid": "Boosts.Crafted_Synapses_Shock_B.Crafted_Synapses_Shock_B",
+      "index": 11709
+    },
+    {
+      "uid": "Boosts.Crafted_Synapses_Shock_C.Crafted_Synapses_Shock_C",
+      "index": 11710
+    },
+    {
+      "uid": "Boosts.Crafted_Synapses_Shock_D.Crafted_Synapses_Shock_D",
+      "index": 11711
+    },
+    {
+      "uid": "Boosts.Crafted_Synapses_Shock_E.Crafted_Synapses_Shock_E",
+      "index": 11712
+    },
+    {
+      "uid": "Boosts.Crafted_Thrust_A.Crafted_Thrust_A",
+      "index": 11713
+    },
+    {
+      "uid": "Boosts.Crafted_Thrust_B.Crafted_Thrust_B",
+      "index": 11714
+    },
+    {
+      "uid": "Boosts.Crafted_Thrust_C.Crafted_Thrust_C",
+      "index": 11715
+    },
+    {
+      "uid": "Boosts.Crafted_Warp_A.Crafted_Warp_A",
+      "index": 11716
+    },
+    {
+      "uid": "Boosts.Crafted_Warp_B.Crafted_Warp_B",
+      "index": 11717
+    },
+    {
+      "uid": "Boosts.Crafted_Warp_C.Crafted_Warp_C",
+      "index": 11718
+    },
+    {
+      "uid": "Boosts.DSync_Accuracy_Mez.DSync_Accuracy_Mez",
+      "index": 11719
+    },
+    {
+      "uid": "Boosts.DSync_Accuracy_Range.DSync_Accuracy_Range",
+      "index": 11720
+    },
+    {
+      "uid": "Boosts.DSync_Buff_Endurance_Discount.DSync_Buff_Endurance_Discount",
+      "index": 11721
+    },
+    {
+      "uid": "Boosts.DSync_Buff_Recharge.DSync_Buff_Recharge",
+      "index": 11722
+    },
+    {
+      "uid": "Boosts.DSync_Damage_Accuracy.DSync_Damage_Accuracy",
+      "index": 11723
+    },
+    {
+      "uid": "Boosts.DSync_Damage_Endurance_Discount.DSync_Damage_Endurance_Discount",
+      "index": 11724
+    },
+    {
+      "uid": "Boosts.DSync_Damage_Mez.DSync_Damage_Mez",
+      "index": 11725
+    },
+    {
+      "uid": "Boosts.DSync_Damage_Range.DSync_Damage_Range",
+      "index": 11726
+    },
+    {
+      "uid": "Boosts.DSync_Damage_Recharge.DSync_Damage_Recharge",
+      "index": 11727
+    },
+    {
+      "uid": "Boosts.DSync_DeBuff_Accuracy.DSync_DeBuff_Accuracy",
+      "index": 11728
+    },
+    {
+      "uid": "Boosts.DSync_DeBuff_Endurance_Discount.DSync_DeBuff_Endurance_Discount",
+      "index": 11729
+    },
+    {
+      "uid": "Boosts.DSync_Endurance_Modification_Accuracy.DSync_Endurance_Modification_Accuracy",
+      "index": 11730
+    },
+    {
+      "uid": "Boosts.DSync_Endurance_Modification_Recharge.DSync_Endurance_Modification_Recharge",
+      "index": 11731
+    },
+    {
+      "uid": "Boosts.DSync_Heal_Accuracy.DSync_Heal_Accuracy",
+      "index": 11732
+    },
+    {
+      "uid": "Boosts.DSync_Heal_Endurance_Discount.DSync_Heal_Endurance_Discount",
+      "index": 11733
+    },
+    {
+      "uid": "Boosts.DSync_Heal_Recharge.DSync_Heal_Recharge",
+      "index": 11734
+    },
+    {
+      "uid": "Boosts.DSync_Res_Damage_Endurance_Discount.DSync_Res_Damage_Endurance_Discount",
+      "index": 11735
+    },
+    {
+      "uid": "Boosts.DSync_Slow_Recharge_Endurance_Discount.DSync_Slow_Recharge_Endurance_Discount",
+      "index": 11736
+    },
+    {
+      "uid": "Boosts.DSync_Threat_Accuracy_Recharge.DSync_Threat_Accuracy_Recharge",
+      "index": 11737
+    },
+    {
+      "uid": "Boosts.DSync_Travel_Endurance_Discount.DSync_Travel_Endurance_Discount",
+      "index": 11738
+    },
+    {
+      "uid": "Boosts.Hamidon_Accuracy_Range.Hamidon_Accuracy_Range",
+      "index": 11739
+    },
+    {
+      "uid": "Boosts.Hamidon_Damage_Endurance_Discount.Hamidon_Damage_Endurance_Discount",
+      "index": 11740
+    },
+    {
+      "uid": "Boosts.Hamidon_Damage_Recharge.Hamidon_Damage_Recharge",
+      "index": 11741
+    },
+    {
+      "uid": "Boosts.Hamidon_Endurance_Modification_Accuracy.Hamidon_Endurance_Modification_Accuracy",
+      "index": 11742
+    },
+    {
+      "uid": "Boosts.Hamidon_Endurance_Modification_Recharge.Hamidon_Endurance_Modification_Recharge",
+      "index": 11743
+    },
+    {
+      "uid": "Boosts.Hamidon_Heal_Accuracy.Hamidon_Heal_Accuracy",
+      "index": 11744
+    },
+    {
+      "uid": "Boosts.Hamidon_Heal_Recharge.Hamidon_Heal_Recharge",
+      "index": 11745
+    },
+    {
+      "uid": "Boosts.Hamidon_Slow_Recharge_Endurance_Discount.Hamidon_Slow_Recharge_Endurance_Discount",
+      "index": 11746
+    },
+    {
+      "uid": "Boosts.Hamidon_Threat_Accuracy_Recharge.Hamidon_Threat_Accuracy_Recharge",
+      "index": 11747
+    },
+    {
+      "uid": "Boosts.Superior_Attuned_Superior_Opportunity_Strikes_A.Superior_Attuned_Superior_Opportunity_Strikes_A",
+      "index": 11748
+    },
+    {
+      "uid": "Boosts.Superior_Attuned_Superior_Opportunity_Strikes_B.Superior_Attuned_Superior_Opportunity_Strikes_B",
+      "index": 11749
+    },
+    {
+      "uid": "Boosts.Superior_Attuned_Superior_Opportunity_Strikes_C.Superior_Attuned_Superior_Opportunity_Strikes_C",
+      "index": 11750
+    },
+    {
+      "uid": "Boosts.Superior_Attuned_Superior_Opportunity_Strikes_D.Superior_Attuned_Superior_Opportunity_Strikes_D",
+      "index": 11751
+    },
+    {
+      "uid": "Boosts.Superior_Attuned_Superior_Opportunity_Strikes_E.Superior_Attuned_Superior_Opportunity_Strikes_E",
+      "index": 11752
+    },
+    {
+      "uid": "Boosts.Superior_Attuned_Superior_Opportunity_Strikes_F.Superior_Attuned_Superior_Opportunity_Strikes_F",
+      "index": 11753
+    },
+    {
+      "uid": "Boosts.Yins_Omni.Yins_Omni",
+      "index": 11754
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Sonic_Diffusion",
+      "index": 11755
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Attenuation_Blanket",
+      "index": 11756
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Somatic_Therapy",
+      "index": 11757
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Harmonic_Distortion",
+      "index": 11758
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Disruption_Aura",
+      "index": 11759
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Supersonic_Flow",
+      "index": 11760
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Noise_Cancellation",
+      "index": 11761
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Sonic_Boom",
+      "index": 11762
+    },
+    {
+      "uid": "Brute_Defense.Sonic_Aura.Perfect_Harmony",
+      "index": 11763
+    },
+    {
+      "uid": "Brute_Melee.Broad_Sword.Boomerang_Slice",
+      "index": 11764
+    },
+    {
+      "uid": "Brute_Melee_Aux.Savage_Melee.Savage_Leap_AoE",
+      "index": 11765
+    },
+    {
+      "uid": "Brute_Melee_Aux.Savage_Melee.Rending_Flurry_Normal",
+      "index": 11766
+    },
+    {
+      "uid": "Brute_Melee_Aux.Savage_Melee.Rending_Flurry_Large",
+      "index": 11767
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Protective_Beam",
+      "index": 11768
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Blinding_Beam",
+      "index": 11769
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Mirror_Image",
+      "index": 11770
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Clarifying_Beam",
+      "index": 11771
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Lightfield",
+      "index": 11772
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Magnify",
+      "index": 11773
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Searing_Beam",
+      "index": 11774
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Spotlight",
+      "index": 11775
+    },
+    {
+      "uid": "Controller_Buff.Light_Affinity.Sanctuary_of_Light",
+      "index": 11776
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Shock",
+      "index": 11777
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Rejuvenating_Circuit",
+      "index": 11778
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Discharge",
+      "index": 11779
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Energizing_Circuit",
+      "index": 11780
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Faraday_Cage",
+      "index": 11781
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Empowering_Circuit",
+      "index": 11782
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Defibrillate",
+      "index": 11783
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Insulating_Circuit",
+      "index": 11784
+    },
+    {
+      "uid": "Controller_Buff.Shock_Therapy.Amp_Up",
+      "index": 11785
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Protective_Beam",
+      "index": 11786
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Blinding_Beam",
+      "index": 11787
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Mirror_Image",
+      "index": 11788
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Clarifying_Beam",
+      "index": 11789
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Lightfield",
+      "index": 11790
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Magnify",
+      "index": 11791
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Searing_Beam",
+      "index": 11792
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Spotlight",
+      "index": 11793
+    },
+    {
+      "uid": "Corruptor_Buff.Light_Affinity.Sanctuary_of_Light",
+      "index": 11794
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Shock",
+      "index": 11795
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Rejuvenating_Circuit",
+      "index": 11796
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Discharge",
+      "index": 11797
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Energizing_Circuit",
+      "index": 11798
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Faraday_Cage",
+      "index": 11799
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Empowering_Circuit",
+      "index": 11800
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Defibrillate",
+      "index": 11801
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Insulating_Circuit",
+      "index": 11802
+    },
+    {
+      "uid": "Corruptor_Buff.Shock_Therapy.Amp_Up",
+      "index": 11803
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Protective_Beam",
+      "index": 11804
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Blinding_Beam",
+      "index": 11805
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Mirror_Image",
+      "index": 11806
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Clarifying_Beam",
+      "index": 11807
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Lightfield",
+      "index": 11808
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Magnify",
+      "index": 11809
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Searing_Beam",
+      "index": 11810
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Spotlight",
+      "index": 11811
+    },
+    {
+      "uid": "Defender_Buff.Light_Affinity.Sanctuary_of_Light",
+      "index": 11812
+    },
+    {
+      "uid": "Dominator_Assault_Aux.Savage_Assault.Feral_Charge_Hit",
+      "index": 11813
+    },
+    {
+      "uid": "Dominator_Assault_Aux.Savage_Assault.Rending_Flurry_Normal",
+      "index": 11814
+    },
+    {
+      "uid": "Dominator_Assault_Aux.Savage_Assault.Rending_Flurry_Large",
+      "index": 11815
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_Boss.Venom_Burst",
+      "index": 11816
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_Boss.Toxic_Claws",
+      "index": 11817
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_Boss.Claw_Pierce",
+      "index": 11818
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_LT.Bash",
+      "index": 11819
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_LT.Pulverize",
+      "index": 11820
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_LT.Mace_Beam",
+      "index": 11821
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_Support.Mind_Link",
+      "index": 11822
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_Support.Soothe",
+      "index": 11823
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Arachnos_Support_Attack.Mental_Blast",
+      "index": 11824
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Boss.Frigid_Smash",
+      "index": 11825
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Boss.Frigid_Beam",
+      "index": 11826
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Boss.Frigid_Blast",
+      "index": 11827
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Boss.Frigid_Enervation",
+      "index": 11828
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_LT.Frigid_Slash",
+      "index": 11829
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_LT.Frigid_Slice",
+      "index": 11830
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_LT.Frigid_Burst",
+      "index": 11831
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Storm.Frigid_Storm",
+      "index": 11832
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Support.Frigid_Storm",
+      "index": 11833
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Support.Frigid_Burst",
+      "index": 11834
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Banished_Support_Attack.Frigid_Blast",
+      "index": 11835
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Boss.Telekinetic_Blast",
+      "index": 11836
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Boss.Mental_Blast",
+      "index": 11837
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Boss.Psionic_Tornado",
+      "index": 11838
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Boss.Tenebrous_Tentacles",
+      "index": 11839
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_LT.Hurl",
+      "index": 11840
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_LT.Punch",
+      "index": 11841
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_LT.Haymaker",
+      "index": 11842
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Support.Cauterize",
+      "index": 11843
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Support.Forge",
+      "index": 11844
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Carnival_Support_Attack.Spit_Fire",
+      "index": 11845
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Boss.Push_Back",
+      "index": 11846
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Boss.Slash",
+      "index": 11847
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Boss.Slice",
+      "index": 11848
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Boss.Hack",
+      "index": 11849
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Boss.Pilum",
+      "index": 11850
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_LT.Slash",
+      "index": 11851
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_LT.Slice",
+      "index": 11852
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_LT.Hack",
+      "index": 11853
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_LT.Pilum",
+      "index": 11854
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Support.Healing_Aura",
+      "index": 11855
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Cimeroran_Support.Heal_Other",
+      "index": 11856
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_Boss.Particle_Blast",
+      "index": 11857
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_Boss.Anti-Matter_Ray",
+      "index": 11858
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_Boss.Anti-Matter_Beam",
+      "index": 11859
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_LT.Particle_Blast",
+      "index": 11860
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_LT.Particle_Blast_Barrage",
+      "index": 11861
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_LT.Particle_Stunner",
+      "index": 11862
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_Support.Nano_Repair",
+      "index": 11863
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Clockwork_Support.Field_Projector",
+      "index": 11864
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Boss.Come_Hither",
+      "index": 11865
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Boss.Blackclaw",
+      "index": 11866
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Boss.Hellish_Bolts",
+      "index": 11867
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Boss.Fire_Ball",
+      "index": 11868
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_LT.Fire_Smash",
+      "index": 11869
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_LT.Fire_Sword",
+      "index": 11870
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_LT.Fire_Blast",
+      "index": 11871
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Support.Chill_of_the_Night",
+      "index": 11872
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Support.Twilight_Grasp",
+      "index": 11873
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Demons_Support_Attack.Gloom",
+      "index": 11874
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Drones_Boss.Plasma_Cannon_Blast",
+      "index": 11875
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Drones_Boss.Plasma_Cannon_Spray",
+      "index": 11876
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Drones_Boss.Plasma_Cannon_Burst",
+      "index": 11877
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Drones_LT.Plasma_Cannon_Blast",
+      "index": 11878
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Drones_LT.Plasma_Cannon_Spray",
+      "index": 11879
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_Boss.Lightning_Bolt",
+      "index": 11880
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_Boss.Charged_Bolts",
+      "index": 11881
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_Boss.Ball_Lightning",
+      "index": 11882
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_Boss.Short_Circuit",
+      "index": 11883
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_LT.Lightning_Bolt",
+      "index": 11884
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_LT.Charged_Bolts",
+      "index": 11885
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_LT.Ball_Lightning",
+      "index": 11886
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_Support.O2_Boost",
+      "index": 11887
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Elementals_Support.Hurricane",
+      "index": 11888
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Generic.Lore_Evasion",
+      "index": 11889
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Generic.Lore_Protection",
+      "index": 11890
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Generic.Lore_Power",
+      "index": 11891
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Generic.Fly",
+      "index": 11892
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Generic.Super_Leap",
+      "index": 11893
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Generic.Essence_Small",
+      "index": 11894
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_Boss.Plasma_Punch",
+      "index": 11895
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_Boss.Plasma_Vortex",
+      "index": 11896
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_Boss.Plasma_Blast",
+      "index": 11897
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_LT.Plasma_Blast",
+      "index": 11898
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_LT.Plasma_Burst",
+      "index": 11899
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_Support.Shield_Generator",
+      "index": 11900
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_IDF_Support.Deploy_Stimulant",
+      "index": 11901
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Boss.Focused_Shot",
+      "index": 11902
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Boss.Dual_Shot",
+      "index": 11903
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Boss.Weakening_Shot",
+      "index": 11904
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Boss.Paralytic_Shot",
+      "index": 11905
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_LT.Shockwave_Slice",
+      "index": 11906
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_LT.Wearying_Strike",
+      "index": 11907
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_LT.Wrathful_Blade",
+      "index": 11908
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Support.Adrenalin_Boost",
+      "index": 11909
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Support.Rallying_Cry",
+      "index": 11910
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Knives_Support_Attack.Concussive_Blow",
+      "index": 11911
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_Boss.Northern_Lights_Bolt",
+      "index": 11912
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_Boss.Northern_Lights_Blast",
+      "index": 11913
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_Boss.Northern_Lights_Scatter",
+      "index": 11914
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_Boss.Northern_Lights_Detonation",
+      "index": 11915
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_LT.Northern_Lights_Bolt",
+      "index": 11916
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_LT.Northern_Lights_Scatter",
+      "index": 11917
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_Support.Glowing_Touch",
+      "index": 11918
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Lights_Support.Assault",
+      "index": 11919
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_Boss.Grenade",
+      "index": 11920
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_Boss.Plasma_Blast",
+      "index": 11921
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_Boss.Energy_Barrage",
+      "index": 11922
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_LT.Burst",
+      "index": 11923
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_LT.Slug",
+      "index": 11924
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_LT.M30_Grenade",
+      "index": 11925
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_Support.Heal_Other",
+      "index": 11926
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Longbow_Support.Healing_Aura",
+      "index": 11927
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Boss.Pummel",
+      "index": 11928
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Boss.Storm_Cannon",
+      "index": 11929
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Boss.Flamethrower",
+      "index": 11930
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Boss.Explode",
+      "index": 11931
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_LT.Lance_Rifle",
+      "index": 11932
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_LT.Lance",
+      "index": 11933
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Support.Triage",
+      "index": 11934
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Support.Healing_Aura",
+      "index": 11935
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Nemesis_Support_Attack.Nemesis_Rifle",
+      "index": 11936
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_Boss.Greater_Ice_Sword",
+      "index": 11937
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_Boss.Fire_Blast",
+      "index": 11938
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_Boss.Fire_Sword_Circle",
+      "index": 11939
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_LT.Fire_Blast",
+      "index": 11940
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_LT.Fire_Sword",
+      "index": 11941
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_Support.Heal_Other",
+      "index": 11942
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Phantoms_Support.Adrenalin_Boost",
+      "index": 11943
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_Boss.Greater_Rikti_Sword",
+      "index": 11944
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_Boss.Mental_Blast",
+      "index": 11945
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_Boss.Mesmerize",
+      "index": 11946
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_Boss.Total_Domination",
+      "index": 11947
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_LT.Rikti_Sword",
+      "index": 11948
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_LT.Greater_Rikti_Sword",
+      "index": 11949
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_LT.Rikti_Pistol",
+      "index": 11950
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_Support.Radiation_Emission",
+      "index": 11951
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rikti_Support.Accelerate_Metabolism",
+      "index": 11952
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Boss.Quill_Blast",
+      "index": 11953
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Boss.Chomp",
+      "index": 11954
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Boss.Paralytic_Gaze",
+      "index": 11955
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Boss.Optic_Blast",
+      "index": 11956
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_LT.Pummel",
+      "index": 11957
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_LT.Scatter_Shards",
+      "index": 11958
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_LT.Sinew",
+      "index": 11959
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Support.Crystal_of_Vigor",
+      "index": 11960
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Support.Heal_Other",
+      "index": 11961
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Rularuu_Support_Attack.Energy_Blast",
+      "index": 11962
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_Boss.Levitate",
+      "index": 11963
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_Boss.Mental_Blast",
+      "index": 11964
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_Boss.Dominate",
+      "index": 11965
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_LT.Mental_Blast",
+      "index": 11966
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_LT.Dominate_Mind",
+      "index": 11967
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_Support.Soothe_Mind",
+      "index": 11968
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Seers_Support.Fortitude",
+      "index": 11969
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Boss.Seasons_End",
+      "index": 11970
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Boss.Harvest_Blades",
+      "index": 11971
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Boss.Seasonal_Shift",
+      "index": 11972
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Boss.Autumnal_Equinox",
+      "index": 11973
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_LT.Snap_Shot",
+      "index": 11974
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_LT.Ice_Arrow",
+      "index": 11975
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_LT.Screech",
+      "index": 11976
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Support.Seductive_Song",
+      "index": 11977
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Support.Debilitating_Song",
+      "index": 11978
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Talons_Support_Attack.Exhausting_Song",
+      "index": 11979
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Boss.Mercurial_Blow",
+      "index": 11980
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Boss.Precise_Strike",
+      "index": 11981
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Boss.Serpents_Reach",
+      "index": 11982
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Boss.Eye_of_the_Storm",
+      "index": 11983
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_LT.Hand_Clap",
+      "index": 11984
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_LT.Punch",
+      "index": 11985
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_LT.Shuriken",
+      "index": 11986
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Support.O2_Boost",
+      "index": 11987
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Support.Hurricane",
+      "index": 11988
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Support.Teleport",
+      "index": 11989
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Tsoo_Support_Attack.Petrifying_Gaze",
+      "index": 11990
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_Boss.Life_Drain",
+      "index": 11991
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_Boss.Freezing_Sphere",
+      "index": 11992
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_Boss.Ice_Blast",
+      "index": 11993
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_Boss.Ball_Lightning",
+      "index": 11994
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_LT.Bayonet",
+      "index": 11995
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_LT.Burst",
+      "index": 11996
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_LT.Willie_Pete_Round",
+      "index": 11997
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_Support.Assault",
+      "index": 11998
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Vanguard_Support.Twilight_Grasp",
+      "index": 11999
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Warworks_Boss.Swipe",
+      "index": 12000
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Warworks_Boss.Cross_Cut",
+      "index": 12001
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Warworks_Boss.Plasma_Eye_Beams",
+      "index": 12002
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Warworks_LT.Plasma_Full_Auto",
+      "index": 12003
+    },
+    {
+      "uid": "Incarnate.Lore_Pet_Warworks_LT.Plasma_Rifle_Burst",
+      "index": 12004
+    },
+    {
+      "uid": "Inherent.Inherent.Blood_Frenzy",
+      "index": 12005
+    },
+    {
+      "uid": "Inherent.Inherent.Pack_Mentality",
+      "index": 12006
+    },
+    {
+      "uid": "Inherent.Inherent.Perfection_Level_1",
+      "index": 12007
+    },
+    {
+      "uid": "Inherent.Inherent.Perfection_Level_2",
+      "index": 12008
+    },
+    {
+      "uid": "Inherent.Inherent.Perfection_Level_3",
+      "index": 12009
+    },
+    {
+      "uid": "Inherent.Inherent.Stalker_Hidden",
+      "index": 12010
+    },
+    {
+      "uid": "Inherent.Inherent.Vulnerability",
+      "index": 12011
+    },
+    {
+      "uid": "Inherent.Inherent.Engagement",
+      "index": 12012
+    },
+    {
+      "uid": "Kheldian_Pets.Luminous_Blast.Gleaming_Bolt",
+      "index": 12013
+    },
+    {
+      "uid": "Kheldian_Pets.Luminous_Blast.Dwarf_Gleaming_Bolt",
+      "index": 12014
+    },
+    {
+      "uid": "Kheldian_Pets.Luminous_Blast.Glinting_Eye",
+      "index": 12015
+    },
+    {
+      "uid": "Kheldian_Pets.Luminous_Blast.Nova_Glinting_Eye",
+      "index": 12016
+    },
+    {
+      "uid": "Kheldian_Pets.Umbral_Blast.Shadow_Bolt",
+      "index": 12017
+    },
+    {
+      "uid": "Kheldian_Pets.Umbral_Blast.Dwarf_Shadow_Bolt",
+      "index": 12018
+    },
+    {
+      "uid": "Kheldian_Pets.Umbral_Blast.Ebon_Eye",
+      "index": 12019
+    },
+    {
+      "uid": "Kheldian_Pets.Umbral_Blast.Nova_Ebon_Eye",
+      "index": 12020
+    },
+    {
+      "uid": "Kheldian_Pets.Umbral_Blast.Shadow_Recall",
+      "index": 12021
+    },
+    {
+      "uid": "Kheldian_Pets.Umbral_Blast.Starless_Step",
+      "index": 12022
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Protective_Beam",
+      "index": 12023
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Blinding_Beam",
+      "index": 12024
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Mirror_Image",
+      "index": 12025
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Clarifying_Beam",
+      "index": 12026
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Lightfield",
+      "index": 12027
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Magnify",
+      "index": 12028
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Searing_Beam",
+      "index": 12029
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Spotlight",
+      "index": 12030
+    },
+    {
+      "uid": "Mastermind_Buff.Light_Affinity.Sanctuary_of_Light",
+      "index": 12031
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Shock",
+      "index": 12032
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Rejuvenating_Circuit",
+      "index": 12033
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Discharge",
+      "index": 12034
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Energizing_Circuit",
+      "index": 12035
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Faraday_Cage",
+      "index": 12036
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Empowering_Circuit",
+      "index": 12037
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Defibrillate",
+      "index": 12038
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Insulating_Circuit",
+      "index": 12039
+    },
+    {
+      "uid": "Mastermind_Buff.Shock_Therapy.Amp_Up",
+      "index": 12040
+    },
+    {
+      "uid": "Mastermind_Pets.Alpha_Wolf_2.Howl",
+      "index": 12041
+    },
+    {
+      "uid": "Mastermind_Pets.Alpha_Wolf_2.Train_Beasts",
+      "index": 12042
+    },
+    {
+      "uid": "Mastermind_Pets.Alpha_Wolf_3.Tame_Beasts",
+      "index": 12043
+    },
+    {
+      "uid": "Mastermind_Pets.Assault.Conserve_Power",
+      "index": 12044
+    },
+    {
+      "uid": "Mastermind_Pets.Assault_2.Heavy_Plasma_Blast",
+      "index": 12045
+    },
+    {
+      "uid": "Mastermind_Pets.Assault_2.Equip",
+      "index": 12046
+    },
+    {
+      "uid": "Mastermind_Pets.Assault_2.Resistance",
+      "index": 12047
+    },
+    {
+      "uid": "Mastermind_Pets.Assault_3.Overcharged_Blast",
+      "index": 12048
+    },
+    {
+      "uid": "Mastermind_Pets.Assault_3.Upgrade",
+      "index": 12049
+    },
+    {
+      "uid": "Mastermind_Pets.Cold_Demonling_2.Enchant_Demon",
+      "index": 12050
+    },
+    {
+      "uid": "Mastermind_Pets.Cold_Demonling_3.Abyssal_Empowerment",
+      "index": 12051
+    },
+    {
+      "uid": "Mastermind_Pets.Commando_2.Heavy_Burst",
+      "index": 12052
+    },
+    {
+      "uid": "Mastermind_Pets.Commando_2.Equip",
+      "index": 12053
+    },
+    {
+      "uid": "Mastermind_Pets.Commando_3.Bulllet_Barrage",
+      "index": 12054
+    },
+    {
+      "uid": "Mastermind_Pets.Demon_Prince_2.Enchant_Demon",
+      "index": 12055
+    },
+    {
+      "uid": "Mastermind_Pets.Demon_Prince_3.Abyssal_Empowerment",
+      "index": 12056
+    },
+    {
+      "uid": "Mastermind_Pets.Dire_Wolf_2.Train_Beasts",
+      "index": 12057
+    },
+    {
+      "uid": "Mastermind_Pets.Dire_Wolf_3.Tame_Beasts",
+      "index": 12058
+    },
+    {
+      "uid": "Mastermind_Pets.Droid_2.Resistance",
+      "index": 12059
+    },
+    {
+      "uid": "Mastermind_Pets.Droid_2.Equip",
+      "index": 12060
+    },
+    {
+      "uid": "Mastermind_Pets.Droid_3.Overcharged_Burst",
+      "index": 12061
+    },
+    {
+      "uid": "Mastermind_Pets.Droid_3.Upgrade",
+      "index": 12062
+    },
+    {
+      "uid": "Mastermind_Pets.Ember_Demon_2.Enchant_Demon",
+      "index": 12063
+    },
+    {
+      "uid": "Mastermind_Pets.Ember_Demon_2.Shield_of_Hellfire",
+      "index": 12064
+    },
+    {
+      "uid": "Mastermind_Pets.Ember_Demon_2.Ember_Shield_Owner",
+      "index": 12065
+    },
+    {
+      "uid": "Mastermind_Pets.Ember_Demon_3.Abyssal_Mending",
+      "index": 12066
+    },
+    {
+      "uid": "Mastermind_Pets.Ember_Demon_3.Abyssal_Empowerment",
+      "index": 12067
+    },
+    {
+      "uid": "Mastermind_Pets.Fiery_Demonling_2.Enchant_Demon",
+      "index": 12068
+    },
+    {
+      "uid": "Mastermind_Pets.Fiery_Demonling_3.Abyssal_Empowerment",
+      "index": 12069
+    },
+    {
+      "uid": "Mastermind_Pets.Genin_2.Train",
+      "index": 12070
+    },
+    {
+      "uid": "Mastermind_Pets.Genin_2.Danger_Sense",
+      "index": 12071
+    },
+    {
+      "uid": "Mastermind_Pets.Genin_3.Enlighten",
+      "index": 12072
+    },
+    {
+      "uid": "Mastermind_Pets.Genin_3.Kuji-In_Sha",
+      "index": 12073
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts.Enchant",
+      "index": 12074
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts.Empower",
+      "index": 12075
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Resistance",
+      "index": 12076
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Phase_Shift",
+      "index": 12077
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Self_Destruct",
+      "index": 12078
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Ghastly_Blast",
+      "index": 12079
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Fly",
+      "index": 12080
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Life_Drain",
+      "index": 12081
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Enchant",
+      "index": 12082
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Necroplasmic_Grasp",
+      "index": 12083
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_1.Empower",
+      "index": 12084
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Resistance",
+      "index": 12085
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Phase_Shift",
+      "index": 12086
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Self_Destruct",
+      "index": 12087
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Ghastly_Blast",
+      "index": 12088
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Fly",
+      "index": 12089
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Life_Drain",
+      "index": 12090
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Enchant",
+      "index": 12091
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Necroplasmic_Grasp",
+      "index": 12092
+    },
+    {
+      "uid": "Mastermind_Pets.Ghosts_2.Empower",
+      "index": 12093
+    },
+    {
+      "uid": "Mastermind_Pets.Hellfire_Demonling_2.Enchant_Demon",
+      "index": 12094
+    },
+    {
+      "uid": "Mastermind_Pets.Hellfire_Demonling_3.Abyssal_Empowerment",
+      "index": 12095
+    },
+    {
+      "uid": "Mastermind_Pets.Hellfire_Gargoyle_2.Enchant_Demon",
+      "index": 12096
+    },
+    {
+      "uid": "Mastermind_Pets.Hellfire_Gargoyle_3.Abyssal_Empowerment",
+      "index": 12097
+    },
+    {
+      "uid": "Mastermind_Pets.Howler_Wolf_2.Howl",
+      "index": 12098
+    },
+    {
+      "uid": "Mastermind_Pets.Howler_Wolf_2.Train_Beasts",
+      "index": 12099
+    },
+    {
+      "uid": "Mastermind_Pets.Howler_Wolf_3.Lick_Wounds",
+      "index": 12100
+    },
+    {
+      "uid": "Mastermind_Pets.Howler_Wolf_3.Tame_Beasts",
+      "index": 12101
+    },
+    {
+      "uid": "Mastermind_Pets.Jonin_2.Train",
+      "index": 12102
+    },
+    {
+      "uid": "Mastermind_Pets.Jonin_2.Hide",
+      "index": 12103
+    },
+    {
+      "uid": "Mastermind_Pets.Jonin_3.Enlighten",
+      "index": 12104
+    },
+    {
+      "uid": "Mastermind_Pets.Lich_2.Enchant",
+      "index": 12105
+    },
+    {
+      "uid": "Mastermind_Pets.Lich_2.Resistance",
+      "index": 12106
+    },
+    {
+      "uid": "Mastermind_Pets.Lich_2.Petrifying_Gaze",
+      "index": 12107
+    },
+    {
+      "uid": "Mastermind_Pets.Lich_3.Mode2",
+      "index": 12108
+    },
+    {
+      "uid": "Mastermind_Pets.Lich_3.Empower",
+      "index": 12109
+    },
+    {
+      "uid": "Mastermind_Pets.Lich_3.Life_Drain",
+      "index": 12110
+    },
+    {
+      "uid": "Mastermind_Pets.Lioness_2.Ferocious_Growl",
+      "index": 12111
+    },
+    {
+      "uid": "Mastermind_Pets.Lioness_2.Train_Beasts",
+      "index": 12112
+    },
+    {
+      "uid": "Mastermind_Pets.Lioness_3.Lick_Wounds",
+      "index": 12113
+    },
+    {
+      "uid": "Mastermind_Pets.Lioness_3.Tame_Beasts",
+      "index": 12114
+    },
+    {
+      "uid": "Mastermind_Pets.Materialization.Materialization",
+      "index": 12115
+    },
+    {
+      "uid": "Mastermind_Pets.Medic_2.Equip",
+      "index": 12116
+    },
+    {
+      "uid": "Mastermind_Pets.Ninja_Pets.Jounins_Caltrops",
+      "index": 12117
+    },
+    {
+      "uid": "Mastermind_Pets.Ninja_Pets.RainofFire",
+      "index": 12118
+    },
+    {
+      "uid": "Mastermind_Pets.Ninja_Pets.Avoid",
+      "index": 12119
+    },
+    {
+      "uid": "Mastermind_Pets.Oni_2.Train",
+      "index": 12120
+    },
+    {
+      "uid": "Mastermind_Pets.Oni_2.Danger_Sense",
+      "index": 12121
+    },
+    {
+      "uid": "Mastermind_Pets.Oni_3.Enlighten",
+      "index": 12122
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_2.Plasma_Cross",
+      "index": 12123
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_2.Equip",
+      "index": 12124
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_2.Resistance",
+      "index": 12125
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_3.Overcharged_Burst",
+      "index": 12126
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_3.Seeker_Drones",
+      "index": 12127
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_3.Repair",
+      "index": 12128
+    },
+    {
+      "uid": "Mastermind_Pets.Protector_3.Upgrade",
+      "index": 12129
+    },
+    {
+      "uid": "Mastermind_Pets.Repair_Drone.Resistance",
+      "index": 12130
+    },
+    {
+      "uid": "Mastermind_Pets.Repair_Drone.Repair",
+      "index": 12131
+    },
+    {
+      "uid": "Mastermind_Pets.Repair_Drone.Super_Leap",
+      "index": 12132
+    },
+    {
+      "uid": "Mastermind_Pets.Repair_Drone.Explode",
+      "index": 12133
+    },
+    {
+      "uid": "Mastermind_Pets.Robot_Pets.Burn",
+      "index": 12134
+    },
+    {
+      "uid": "Mastermind_Pets.Skeleton_2.Enchant",
+      "index": 12135
+    },
+    {
+      "uid": "Mastermind_Pets.Skeleton_2.Resistance",
+      "index": 12136
+    },
+    {
+      "uid": "Mastermind_Pets.Skeleton_3.Mode2",
+      "index": 12137
+    },
+    {
+      "uid": "Mastermind_Pets.Skeleton_3.Empower",
+      "index": 12138
+    },
+    {
+      "uid": "Mastermind_Pets.Skeleton_3.Death_Shroud",
+      "index": 12139
+    },
+    {
+      "uid": "Mastermind_Pets.Soldier_2.Assault_Rifle_Quick_Burst",
+      "index": 12140
+    },
+    {
+      "uid": "Mastermind_Pets.Soldier_2.Equip",
+      "index": 12141
+    },
+    {
+      "uid": "Mastermind_Pets.Spec_Ops_2.SCAR_Full_Burst",
+      "index": 12142
+    },
+    {
+      "uid": "Mastermind_Pets.Spec_Ops_2.Equip",
+      "index": 12143
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Arsonist_2.Equipped",
+      "index": 12144
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Arsonist_3.Upgraded",
+      "index": 12145
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Boss_2.Equipped",
+      "index": 12146
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Boss_3.Upgraded",
+      "index": 12147
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Lt_2.Equipped",
+      "index": 12148
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Lt_3.Upgraded",
+      "index": 12149
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Minion_2.Equipped",
+      "index": 12150
+    },
+    {
+      "uid": "Mastermind_Pets.Thug_Minion_3.Upgraded",
+      "index": 12151
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_2.Enchant",
+      "index": 12152
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_2.Resistance",
+      "index": 12153
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_3.Empower",
+      "index": 12154
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_Minion.Resistance",
+      "index": 12155
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_Minion.Zombie_Brawl",
+      "index": 12156
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_Minion.Super_Leap",
+      "index": 12157
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_Minion.Fade",
+      "index": 12158
+    },
+    {
+      "uid": "Mastermind_Pets.Zombie_Minion.SummonArmor",
+      "index": 12159
+    },
+    {
+      "uid": "Objects.Highly_Vulnerable.Resistance",
+      "index": 12160
+    },
+    {
+      "uid": "Objects.Inherent.Resistance",
+      "index": 12161
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.Energy_Flight",
+      "index": 12162
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.Combat_Flight",
+      "index": 12163
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Strike",
+      "index": 12164
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Smite",
+      "index": 12165
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Flare",
+      "index": 12166
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Sublimation",
+      "index": 12167
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Step",
+      "index": 12168
+    },
+    {
+      "uid": "Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Antagonize",
+      "index": 12169
+    },
+    {
+      "uid": "Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Bolt",
+      "index": 12170
+    },
+    {
+      "uid": "Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Blast",
+      "index": 12171
+    },
+    {
+      "uid": "Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Scatter",
+      "index": 12172
+    },
+    {
+      "uid": "Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Detonation",
+      "index": 12173
+    },
+    {
+      "uid": "Pets.Blaster_Archery_Snipe.Ranged_Shot_Normal",
+      "index": 12174
+    },
+    {
+      "uid": "Pets.Blaster_Archery_Snipe.Ranged_Shot_Quick",
+      "index": 12175
+    },
+    {
+      "uid": "Pets.Blaster_AR_Snipe.Sniper_Rifle_Normal",
+      "index": 12176
+    },
+    {
+      "uid": "Pets.Blaster_AR_Snipe.Sniper_Rifle_Quick",
+      "index": 12177
+    },
+    {
+      "uid": "Pets.Blaster_BR_Snipe.Penetrating_Ray_Normal",
+      "index": 12178
+    },
+    {
+      "uid": "Pets.Blaster_BR_Snipe.Penetrating_Ray_Quick",
+      "index": 12179
+    },
+    {
+      "uid": "Pets.Blaster_Dark_Snipe.Moonbeam_Normal",
+      "index": 12180
+    },
+    {
+      "uid": "Pets.Blaster_Dark_Snipe.Moonbeam_Quick",
+      "index": 12181
+    },
+    {
+      "uid": "Pets.Blaster_Electric_Snipe.Zapp_Normal",
+      "index": 12182
+    },
+    {
+      "uid": "Pets.Blaster_Electric_Snipe.Zapp_Quick",
+      "index": 12183
+    },
+    {
+      "uid": "Pets.Blaster_Energy_Snipe.Sniper_Blast_Normal",
+      "index": 12184
+    },
+    {
+      "uid": "Pets.Blaster_Energy_Snipe.Sniper_Blast_Quick",
+      "index": 12185
+    },
+    {
+      "uid": "Pets.Blaster_Fire_Snipe.Blazing_Bolt_Normal",
+      "index": 12186
+    },
+    {
+      "uid": "Pets.Blaster_Fire_Snipe.Blazing_Bolt_Quick",
+      "index": 12187
+    },
+    {
+      "uid": "Pets.Blaster_Psychic_Snipe.Psionic_Lance_Normal",
+      "index": 12188
+    },
+    {
+      "uid": "Pets.Blaster_Psychic_Snipe.Psionic_Lance_Quick",
+      "index": 12189
+    },
+    {
+      "uid": "Pets.Blaster_Radiation_Snipe.Proton_Volley_Normal",
+      "index": 12190
+    },
+    {
+      "uid": "Pets.Blaster_Radiation_Snipe.Proton_Volley_Quick",
+      "index": 12191
+    },
+    {
+      "uid": "Pets.Bomb_Corruptor.Time_Bomb",
+      "index": 12192
+    },
+    {
+      "uid": "Pets.Bomb_Corruptor.Resistance",
+      "index": 12193
+    },
+    {
+      "uid": "Pets.Bomb_Temporal.Resistance",
+      "index": 12194
+    },
+    {
+      "uid": "Pets.Bomb_Temporal.Temporal_Bubble",
+      "index": 12195
+    },
+    {
+      "uid": "Pets.Bomb_Temporal.Temporal_Bubble_Debuff",
+      "index": 12196
+    },
+    {
+      "uid": "Pets.Bomb_Temporal_Defender.Resistance",
+      "index": 12197
+    },
+    {
+      "uid": "Pets.Bomb_Temporal_Defender.Temporal_Bubble",
+      "index": 12198
+    },
+    {
+      "uid": "Pets.Bomb_Temporal_Defender.Temporal_Bubble_Debuff",
+      "index": 12199
+    },
+    {
+      "uid": "Pets.Bonfire_Epic.Bonfire",
+      "index": 12200
+    },
+    {
+      "uid": "Pets.Caltrops.Avoid",
+      "index": 12201
+    },
+    {
+      "uid": "Pets.DecoyPhantasm_Dominator.Power_Bolt",
+      "index": 12202
+    },
+    {
+      "uid": "Pets.DecoyPhantasm_Dominator.Energy_Torrent",
+      "index": 12203
+    },
+    {
+      "uid": "Pets.DecoyPhantasm_Dominator.Translucency",
+      "index": 12204
+    },
+    {
+      "uid": "Pets.DecoyPhantasm_Dominator.Fly",
+      "index": 12205
+    },
+    {
+      "uid": "Pets.Defender_Archery_Snipe.Ranged_Shot_Normal",
+      "index": 12206
+    },
+    {
+      "uid": "Pets.Defender_Archery_Snipe.Ranged_Shot_Quick",
+      "index": 12207
+    },
+    {
+      "uid": "Pets.Defender_AR_Snipe.Sniper_Rifle_Normal",
+      "index": 12208
+    },
+    {
+      "uid": "Pets.Defender_AR_Snipe.Sniper_Rifle_Quick",
+      "index": 12209
+    },
+    {
+      "uid": "Pets.Defender_BR_Snipe.Penetrating_Ray_Normal",
+      "index": 12210
+    },
+    {
+      "uid": "Pets.Defender_BR_Snipe.Penetrating_Ray_Quick",
+      "index": 12211
+    },
+    {
+      "uid": "Pets.Defender_Dark_Snipe.Moonbeam_Normal",
+      "index": 12212
+    },
+    {
+      "uid": "Pets.Defender_Dark_Snipe.Moonbeam_Quick",
+      "index": 12213
+    },
+    {
+      "uid": "Pets.Defender_Electric_Snipe.Zapp_Normal",
+      "index": 12214
+    },
+    {
+      "uid": "Pets.Defender_Electric_Snipe.Zapp_Quick",
+      "index": 12215
+    },
+    {
+      "uid": "Pets.Defender_Energy_Snipe.Sniper_Blast_Normal",
+      "index": 12216
+    },
+    {
+      "uid": "Pets.Defender_Energy_Snipe.Sniper_Blast_Quick",
+      "index": 12217
+    },
+    {
+      "uid": "Pets.Defender_Fire_Snipe.Blazing_Bolt_Normal",
+      "index": 12218
+    },
+    {
+      "uid": "Pets.Defender_Fire_Snipe.Blazing_Bolt_Quick",
+      "index": 12219
+    },
+    {
+      "uid": "Pets.Defender_Psychic_Snipe.Psionic_Lance_Quick",
+      "index": 12220
+    },
+    {
+      "uid": "Pets.Defender_Psychic_Snipe.Psionic_Lance_Normal",
+      "index": 12221
+    },
+    {
+      "uid": "Pets.Defender_Radiation_Snipe.Proton_Volley_Normal",
+      "index": 12222
+    },
+    {
+      "uid": "Pets.Defender_Radiation_Snipe.Proton_Volley_Quick",
+      "index": 12223
+    },
+    {
+      "uid": "Pets.Dominator_AR_Snipe.Sniper_Rifle_Normal",
+      "index": 12224
+    },
+    {
+      "uid": "Pets.Dominator_AR_Snipe.Sniper_Rifle_Quick",
+      "index": 12225
+    },
+    {
+      "uid": "Pets.Enflame.Fly",
+      "index": 12226
+    },
+    {
+      "uid": "Pets.Epic_LRMRocket.LRM_Rocket_Quick",
+      "index": 12227
+    },
+    {
+      "uid": "Pets.Epic_LRMRocket.LRM_Rocket_Normal",
+      "index": 12228
+    },
+    {
+      "uid": "Pets.Epic_Psychic_Snipe.Psionic_Lance_Quick",
+      "index": 12229
+    },
+    {
+      "uid": "Pets.Epic_Psychic_Snipe.Psionic_Lance_Normal",
+      "index": 12230
+    },
+    {
+      "uid": "Pets.Freezing_Rain.FreezingRain",
+      "index": 12231
+    },
+    {
+      "uid": "Pets.Freezing_Rain.Avoid",
+      "index": 12232
+    },
+    {
+      "uid": "Pets.Gremlin.Charged_Brawl",
+      "index": 12233
+    },
+    {
+      "uid": "Pets.GunDrone.Gattling_Gun",
+      "index": 12234
+    },
+    {
+      "uid": "Pets.GunDrone.Auto_Turret",
+      "index": 12235
+    },
+    {
+      "uid": "Pets.GunDrone.Explode",
+      "index": 12236
+    },
+    {
+      "uid": "Pets.GunDrone.Taunt",
+      "index": 12237
+    },
+    {
+      "uid": "Pets.HeatLoss.Heat_Loss_Buff_Self",
+      "index": 12238
+    },
+    {
+      "uid": "Pets.HeatLoss.Heat_Loss_Debuff",
+      "index": 12239
+    },
+    {
+      "uid": "Pets.HeatLoss.Heat_Loss_Buff_Target",
+      "index": 12240
+    },
+    {
+      "uid": "Pets.Lifegiving_Spores.Lifegiving_Spores",
+      "index": 12241
+    },
+    {
+      "uid": "Pets.Lightning_Rod_Universal.Lightning_Rod",
+      "index": 12242
+    },
+    {
+      "uid": "Pets.Lightning_Rod_Universal.Lightning_Rod_Center",
+      "index": 12243
+    },
+    {
+      "uid": "Pets.Liquefy.LiquefyShock",
+      "index": 12244
+    },
+    {
+      "uid": "Pets.LiquidNitrogen.Liquid_Nitrogen",
+      "index": 12245
+    },
+    {
+      "uid": "Pets.LiquidNitrogen.Liquid_Nitrogen_Info",
+      "index": 12246
+    },
+    {
+      "uid": "Pets.OilSlickBurn_Blaster.Fire",
+      "index": 12247
+    },
+    {
+      "uid": "Pets.OilSlickBurn_Blaster.Avoid",
+      "index": 12248
+    },
+    {
+      "uid": "Pets.OilSlickBurn_Blaster.Self_Destruct",
+      "index": 12249
+    },
+    {
+      "uid": "Pets.OilSlickBurn_Blaster.Resistance",
+      "index": 12250
+    },
+    {
+      "uid": "Pets.OilSlickOil_Blaster.Oil_Slick",
+      "index": 12251
+    },
+    {
+      "uid": "Pets.OilSlickOil_Blaster.Generate_Target",
+      "index": 12252
+    },
+    {
+      "uid": "Pets.OilSlickOil_Blaster.Res_Target",
+      "index": 12253
+    },
+    {
+      "uid": "Pets.OilSlickTarget_Blaster.Ignited_Oil",
+      "index": 12254
+    },
+    {
+      "uid": "Pets.OilSlickTarget_Blaster.Lower_Threat",
+      "index": 12255
+    },
+    {
+      "uid": "Pets.OilSlickTarget_Blaster.Resistance",
+      "index": 12256
+    },
+    {
+      "uid": "Pets.OilSlickTarget_Blaster.Stealth",
+      "index": 12257
+    },
+    {
+      "uid": "Pets.PsionicNexus.Psionic_Link_Self",
+      "index": 12258
+    },
+    {
+      "uid": "Pets.PsionicNexus.Self_Destruct",
+      "index": 12259
+    },
+    {
+      "uid": "Pets.PsionicNexus.Telekinetic_Blast",
+      "index": 12260
+    },
+    {
+      "uid": "Pets.PsionicNexus.Subdue",
+      "index": 12261
+    },
+    {
+      "uid": "Pets.PsionicNexus.Will_Domination",
+      "index": 12262
+    },
+    {
+      "uid": "Pets.PsionicNexus.Scramble_Thoughts",
+      "index": 12263
+    },
+    {
+      "uid": "Pets.Singularity.Gravitational_Pull",
+      "index": 12264
+    },
+    {
+      "uid": "Pets.Sleet.Sleet",
+      "index": 12265
+    },
+    {
+      "uid": "Pets.Sleet.Avoid",
+      "index": 12266
+    },
+    {
+      "uid": "Pets.Sleet_Epic.Sleet",
+      "index": 12267
+    },
+    {
+      "uid": "Pets.Sleet_Epic.Avoid",
+      "index": 12268
+    },
+    {
+      "uid": "Pets.Sonic_Aura.Sonic_Boom",
+      "index": 12269
+    },
+    {
+      "uid": "Pets.Sonic_Aura.Sonic_Boom_Teleport",
+      "index": 12270
+    },
+    {
+      "uid": "Pets.Titan_Weapons.Set_Momentum",
+      "index": 12271
+    },
+    {
+      "uid": "Pets.Traps_Seeker_Defender.FlashPulse",
+      "index": 12272
+    },
+    {
+      "uid": "Pets.Traps_Seeker_Defender.Self_Destruct",
+      "index": 12273
+    },
+    {
+      "uid": "Pets.Traps_Seeker_Defender.Fly",
+      "index": 12274
+    },
+    {
+      "uid": "Pets.Trip_Mine_Dominator.TripMine",
+      "index": 12275
+    },
+    {
+      "uid": "Pets.Trip_Mine_Dominator.TripMine_SelfDestruct",
+      "index": 12276
+    },
+    {
+      "uid": "Pets.Trip_Mine_Dominator.TripMine_Resistance",
+      "index": 12277
+    },
+    {
+      "uid": "Pets.Turret.Taunt",
+      "index": 12278
+    },
+    {
+      "uid": "Pets.VoltaicSentinel_PseudoPet.Electrical_Bolt",
+      "index": 12279
+    },
+    {
+      "uid": "Pets.VoltaicSentinel_PseudoPet.Electrical_Field",
+      "index": 12280
+    },
+    {
+      "uid": "Pool.Flight.Fly_Boost",
+      "index": 12281
+    },
+    {
+      "uid": "Prestige.Combat_Pets.prestige_BlueWisp_Pet",
+      "index": 12282
+    },
+    {
+      "uid": "Prestige.Combat_Pets.prestige_PowerDrone_Pet",
+      "index": 12283
+    },
+    {
+      "uid": "Prestige.Combat_Pets.prestige_PowerOscillator_Pet",
+      "index": 12284
+    },
+    {
+      "uid": "Prestige.Combat_Pets.prestige_RedWisp_Pet",
+      "index": 12285
+    },
+    {
+      "uid": "Prestige.Combat_Pets.prestige_ShieldDrone_Pet",
+      "index": 12286
+    },
+    {
+      "uid": "Prestige.Combat_Pets.prestige_ShieldOscillator_Pet",
+      "index": 12287
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Prestige_Athletic_Run",
+      "index": 12288
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Prestige_Ninja_Run",
+      "index": 12289
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Prestige_Beast_Run",
+      "index": 12290
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.prestige_Jump_Pack_Temp",
+      "index": 12291
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Prestige_Steam_Jump",
+      "index": 12292
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Alt_Hover_Board",
+      "index": 12293
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Alt_Magic_Carpet",
+      "index": 12294
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Alt_Void_Skiff",
+      "index": 12295
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Alt_Coyote_Travel_Power",
+      "index": 12296
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power",
+      "index": 12297
+    },
+    {
+      "uid": "Prestige.Prestige_Travel.Alt_Panther_Travel_Power",
+      "index": 12298
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Crab_WAWG",
+      "index": 12299
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Wolf_WAWG",
+      "index": 12300
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Bane_WAWG",
+      "index": 12301
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Crab_Frag_Grenade",
+      "index": 12302
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Bane_Frag_Grenade",
+      "index": 12303
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Wolf_Frag_Grenade",
+      "index": 12304
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Crab_Venom_Grenade",
+      "index": 12305
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Wolf_Venom_Grenade",
+      "index": 12306
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Bane_Venom_Grenade",
+      "index": 12307
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Crab_Heavy_Burst",
+      "index": 12308
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Wolf_Heavy_Burst",
+      "index": 12309
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Crab_Burst",
+      "index": 12310
+    },
+    {
+      "uid": "Redirects.Arachnos_Soldier.Wolf_Burst",
+      "index": 12311
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Ignite",
+      "index": 12312
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Avoid",
+      "index": 12313
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.TripMine",
+      "index": 12314
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.TripMine_SelfDestruct",
+      "index": 12315
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.TripMine_Resistance",
+      "index": 12316
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Smoke_Grenade",
+      "index": 12317
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Smoke_Confusion",
+      "index": 12318
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Sleep_Grenade",
+      "index": 12319
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Sleep_Grenade_Damage",
+      "index": 12320
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.TripMine_Info",
+      "index": 12321
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Tear_Gas_OneShot",
+      "index": 12322
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Tear_Gas",
+      "index": 12323
+    },
+    {
+      "uid": "Redirects.Assault_Rifle.Tear_Gas_Debuff",
+      "index": 12324
+    },
+    {
+      "uid": "Redirects.Battle_Axe.Battle_Axe",
+      "index": 12325
+    },
+    {
+      "uid": "Redirects.Blaster_Energy_Manipulation.Stun_Melee",
+      "index": 12326
+    },
+    {
+      "uid": "Redirects.Blaster_Energy_Manipulation.Stun_Melee_AoE",
+      "index": 12327
+    },
+    {
+      "uid": "Redirects.Blaster_Energy_Manipulation.Stun_Ranged",
+      "index": 12328
+    },
+    {
+      "uid": "Redirects.Blaster_Energy_Manipulation.Stun_Ranged_AoE",
+      "index": 12329
+    },
+    {
+      "uid": "Redirects.Broad_Sword.Head_Splitter_Glance",
+      "index": 12330
+    },
+    {
+      "uid": "Redirects.Broad_Sword.Head_Splitter",
+      "index": 12331
+    },
+    {
+      "uid": "Redirects.Brute_Melee.Savage_Leap",
+      "index": 12332
+    },
+    {
+      "uid": "Redirects.Comeback.Comeback",
+      "index": 12333
+    },
+    {
+      "uid": "Redirects.Comeback.Debt_Protection",
+      "index": 12334
+    },
+    {
+      "uid": "Redirects.Comeback.Delegate",
+      "index": 12335
+    },
+    {
+      "uid": "Redirects.Darkness_Manipulation.Touch_of_Fear",
+      "index": 12336
+    },
+    {
+      "uid": "Redirects.Darkness_Manipulation.Touch_of_the_Beyond_Foe",
+      "index": 12337
+    },
+    {
+      "uid": "Redirects.Darkness_Manipulation.Touch_of_the_Beyond_Self",
+      "index": 12338
+    },
+    {
+      "uid": "Redirects.Darkness_Manipulation.Touch_of_the_Beyond",
+      "index": 12339
+    },
+    {
+      "uid": "Redirects.Dark_Armor.Soul_Transfer",
+      "index": 12340
+    },
+    {
+      "uid": "Redirects.Dark_Armor.Soul_Transfer_Dead",
+      "index": 12341
+    },
+    {
+      "uid": "Redirects.Dark_Melee.Touch_of_Fear_ST",
+      "index": 12342
+    },
+    {
+      "uid": "Redirects.Dark_Melee.Touch_of_Fear_AoE",
+      "index": 12343
+    },
+    {
+      "uid": "Redirects.Dark_Melee.Touch_of_Fear_AoE_Scrapper",
+      "index": 12344
+    },
+    {
+      "uid": "Redirects.Dark_Melee.Touch_of_Fear_AoE_Stalker",
+      "index": 12345
+    },
+    {
+      "uid": "Redirects.Dark_Melee.Touch_of_Fear_AoE_Tanker",
+      "index": 12346
+    },
+    {
+      "uid": "Redirects.Dark_Miasma.Twilight",
+      "index": 12347
+    },
+    {
+      "uid": "Redirects.Dark_Miasma.Tar",
+      "index": 12348
+    },
+    {
+      "uid": "Redirects.Dark_Miasma.Tar_Epic",
+      "index": 12349
+    },
+    {
+      "uid": "Redirects.Electrical_Melee.Lightning_Clap",
+      "index": 12350
+    },
+    {
+      "uid": "Redirects.Electric_Armor.Power_Surge",
+      "index": 12351
+    },
+    {
+      "uid": "Redirects.Electric_Armor.EM_Pulse",
+      "index": 12352
+    },
+    {
+      "uid": "Redirects.Electric_Control.Tesla_Coil_OneShot",
+      "index": 12353
+    },
+    {
+      "uid": "Redirects.Electric_Control.Tesla_Coil_Pulse",
+      "index": 12354
+    },
+    {
+      "uid": "Redirects.Electric_Control.Tesla_Coil_Chain",
+      "index": 12355
+    },
+    {
+      "uid": "Redirects.Electric_Control.Tesla_Coil_Debuff",
+      "index": 12356
+    },
+    {
+      "uid": "Redirects.Electric_Control.Self_Destruct",
+      "index": 12357
+    },
+    {
+      "uid": "Redirects.Electric_Control.Stunning_Aura",
+      "index": 12358
+    },
+    {
+      "uid": "Redirects.Electric_Control.Synaptic_Overload",
+      "index": 12359
+    },
+    {
+      "uid": "Redirects.Empathy.Recovery_Aura_Pulse",
+      "index": 12360
+    },
+    {
+      "uid": "Redirects.Empathy.Regeneration_Aura_Pulse",
+      "index": 12361
+    },
+    {
+      "uid": "Redirects.Empathy.Adrenaline_Boost_Heal",
+      "index": 12362
+    },
+    {
+      "uid": "Redirects.Empathy.Adrenaline_Boost_Rez",
+      "index": 12363
+    },
+    {
+      "uid": "Redirects.Empathy.Adrenaline_Boost_Death_Protection",
+      "index": 12364
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Store",
+      "index": 12365
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Store_Assault",
+      "index": 12366
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Critter_Fast",
+      "index": 12367
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Critter_Slow",
+      "index": 12368
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Fast_Scrapper",
+      "index": 12369
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Slow_Scrapper",
+      "index": 12370
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Fast_Stalker",
+      "index": 12371
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Slow_Stalker",
+      "index": 12372
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Fast",
+      "index": 12373
+    },
+    {
+      "uid": "Redirects.Energy_Melee.Energy_Transfer_Slow",
+      "index": 12374
+    },
+    {
+      "uid": "Redirects.Epic_IceMastery.Frozen_Spear_Quick",
+      "index": 12375
+    },
+    {
+      "uid": "Redirects.Epic_IceMastery.Frozen_Spear_Normal",
+      "index": 12376
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Phoenix",
+      "index": 12377
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Critter_Phoenix",
+      "index": 12378
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Burn",
+      "index": 12379
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Burn_FrontDamage",
+      "index": 12380
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.FieryBurn",
+      "index": 12381
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.FieryBurn_FrontDamage",
+      "index": 12382
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Phoenix_Rising_Concious",
+      "index": 12383
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Phoenix_Rising_Defeated",
+      "index": 12384
+    },
+    {
+      "uid": "Redirects.Fiery_Aura.Gift_of_the_Phoenix",
+      "index": 12385
+    },
+    {
+      "uid": "Redirects.Force_Field.Dampening_Bubble",
+      "index": 12386
+    },
+    {
+      "uid": "Redirects.Force_Field.Dampening_Bubble_Debuff",
+      "index": 12387
+    },
+    {
+      "uid": "Redirects.Force_Field.Dampening_BubbleFX",
+      "index": 12388
+    },
+    {
+      "uid": "Redirects.Freaklok.Immolation",
+      "index": 12389
+    },
+    {
+      "uid": "Redirects.Gadgets.Remote_Bomb_Self",
+      "index": 12390
+    },
+    {
+      "uid": "Redirects.Gadgets.Remote_Bomb_Target",
+      "index": 12391
+    },
+    {
+      "uid": "Redirects.Gadgets.Time_Bomb",
+      "index": 12392
+    },
+    {
+      "uid": "Redirects.Gadgets.Temporal_BubbleFX",
+      "index": 12393
+    },
+    {
+      "uid": "Redirects.Gadgets.Temp_Bomb",
+      "index": 12394
+    },
+    {
+      "uid": "Redirects.Gadgets.Remote_Bomb_Info",
+      "index": 12395
+    },
+    {
+      "uid": "Redirects.Gadgets.Remote_Bomb_Blaster_Info",
+      "index": 12396
+    },
+    {
+      "uid": "Redirects.Gravity_Control.Self_Destruct",
+      "index": 12397
+    },
+    {
+      "uid": "Redirects.Gravity_Control.Gravity_Distortion_Field_Oneshot",
+      "index": 12398
+    },
+    {
+      "uid": "Redirects.Gravity_Control.Gravity_Distortion_Field_Pulse",
+      "index": 12399
+    },
+    {
+      "uid": "Redirects.Gravity_Control.Gravity_Distortion_Field_Slow",
+      "index": 12400
+    },
+    {
+      "uid": "Redirects.Ice_Armor.Icy_Bastion",
+      "index": 12401
+    },
+    {
+      "uid": "Redirects.Ice_Armor.Icy_Bastion_NoCast",
+      "index": 12402
+    },
+    {
+      "uid": "Redirects.Ice_Control.Cold_Snap_Controller",
+      "index": 12403
+    },
+    {
+      "uid": "Redirects.Ice_Control.Cold_Snap_Dominator",
+      "index": 12404
+    },
+    {
+      "uid": "Redirects.Illusion_Control.Blind",
+      "index": 12405
+    },
+    {
+      "uid": "Redirects.Inherents.Gauntlet_Proc",
+      "index": 12406
+    },
+    {
+      "uid": "Redirects.Inherents.Gauntlet_Proc_Aura",
+      "index": 12407
+    },
+    {
+      "uid": "Redirects.Inherents.Gauntlet_AoE",
+      "index": 12408
+    },
+    {
+      "uid": "Redirects.Inherents.Fury_Proc",
+      "index": 12409
+    },
+    {
+      "uid": "Redirects.Inherents.Fury_Proc_Aura",
+      "index": 12410
+    },
+    {
+      "uid": "Redirects.Kinetics.Transfusion",
+      "index": 12411
+    },
+    {
+      "uid": "Redirects.Kinetics.Transference",
+      "index": 12412
+    },
+    {
+      "uid": "Redirects.Kinetics.KineticTransfer",
+      "index": 12413
+    },
+    {
+      "uid": "Redirects.Kinetics.KineticTransferBuffSelf",
+      "index": 12414
+    },
+    {
+      "uid": "Redirects.Kinetics.KineticTransferBuff",
+      "index": 12415
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Refracted_BlindingBeam",
+      "index": 12416
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Refracted_ClarifyingBeam",
+      "index": 12417
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Refracted_ClarifyingBeam_FX",
+      "index": 12418
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Refracted_ProtectiveBeam",
+      "index": 12419
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Refracted_ProtectiveBeam_FX",
+      "index": 12420
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Refracted_SearingBeam",
+      "index": 12421
+    },
+    {
+      "uid": "Redirects.Light_Affinity.SanctuaryPatch_SanctuaryAura",
+      "index": 12422
+    },
+    {
+      "uid": "Redirects.Light_Affinity.SanctuaryPatch_SanctuaryAura_Debuff",
+      "index": 12423
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Radiance_Buff",
+      "index": 12424
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Radiance_Heal",
+      "index": 12425
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Radiance_Heal_Med",
+      "index": 12426
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Radiance_Heal_Big",
+      "index": 12427
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Radiance_Debuff",
+      "index": 12428
+    },
+    {
+      "uid": "Redirects.Light_Affinity.Prism",
+      "index": 12429
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Soothing_Wave",
+      "index": 12430
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.TidePool_WateryDomain",
+      "index": 12431
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.TidePool_Aura",
+      "index": 12432
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.TidePool_Aura_Debuff",
+      "index": 12433
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Tidepool_Frenzy",
+      "index": 12434
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Tidepool_Frenzy_Debuff",
+      "index": 12435
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Whitecap_Arrive",
+      "index": 12436
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Wellspring_Skin",
+      "index": 12437
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Wellspring_Barrier_Def",
+      "index": 12438
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Wellspring_Barrier",
+      "index": 12439
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Shifting_Tides",
+      "index": 12440
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Shifting_Tides_FX",
+      "index": 12441
+    },
+    {
+      "uid": "Redirects.Marine_Affinity.Rising_Tide",
+      "index": 12442
+    },
+    {
+      "uid": "Redirects.Martial_Manipulation.Burst_of_Speed_NPC",
+      "index": 12443
+    },
+    {
+      "uid": "Redirects.Mind_Control.Resistance",
+      "index": 12444
+    },
+    {
+      "uid": "Redirects.Mind_Control.Levitate_Anomaly",
+      "index": 12445
+    },
+    {
+      "uid": "Redirects.Mind_Control.Mesmerize_Anomaly",
+      "index": 12446
+    },
+    {
+      "uid": "Redirects.Mind_Control.Anomaly",
+      "index": 12447
+    },
+    {
+      "uid": "Redirects.Mind_Control.Total_Domination",
+      "index": 12448
+    },
+    {
+      "uid": "Redirects.Mind_Control.Mass_Confusion",
+      "index": 12449
+    },
+    {
+      "uid": "Redirects.Nemesis_Warhulk_Marine.Steamquake",
+      "index": 12450
+    },
+    {
+      "uid": "Redirects.Nemesis_Warhulk_Marine.Barrier_Reef",
+      "index": 12451
+    },
+    {
+      "uid": "Redirects.Ninjitsu.Kuji-In_Retsu",
+      "index": 12452
+    },
+    {
+      "uid": "Redirects.Ninjitsu.Kuji-In_Retsu_PvP",
+      "index": 12453
+    },
+    {
+      "uid": "Redirects.Pool_Experimentation.Corrosive_Vial_Splat",
+      "index": 12454
+    },
+    {
+      "uid": "Redirects.Pool_Leaping.Spring_Attack",
+      "index": 12455
+    },
+    {
+      "uid": "Redirects.Pool_Speed.Super_Speed_Momentum",
+      "index": 12456
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Teleport_Foe",
+      "index": 12457
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Recall_Friend",
+      "index": 12458
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Long_Range_Teleport",
+      "index": 12459
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Long_Range_Teleport_PVP",
+      "index": 12460
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Rapid_Response_Member_Teleport",
+      "index": 12461
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Rapid_Response_Member_Teleport_PVP",
+      "index": 12462
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Teleport_Hover",
+      "index": 12463
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Shadow_Step",
+      "index": 12464
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Shadow_Step_LowEnd",
+      "index": 12465
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Teleport",
+      "index": 12466
+    },
+    {
+      "uid": "Redirects.Pool_Teleportation.Teleport_LowEnd",
+      "index": 12467
+    },
+    {
+      "uid": "Redirects.Psionic_Armor.Consume_Psyche",
+      "index": 12468
+    },
+    {
+      "uid": "Redirects.Psionic_Armor.Monitor_Psyche",
+      "index": 12469
+    },
+    {
+      "uid": "Redirects.Psionic_Armor.Devour_Psyche",
+      "index": 12470
+    },
+    {
+      "uid": "Redirects.Psionic_Armor.Monitor",
+      "index": 12471
+    },
+    {
+      "uid": "Redirects.Psionic_Armor.Memento_Mori_Dead",
+      "index": 12472
+    },
+    {
+      "uid": "Redirects.Psionic_Armor.Memento_Mori",
+      "index": 12473
+    },
+    {
+      "uid": "Redirects.Psychic_Blast.Psionic_Dart",
+      "index": 12474
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.GlitteringColumn_Skin",
+      "index": 12475
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.GlitteringColumn_Aura",
+      "index": 12476
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.GlitteringColumn_ToHitAura",
+      "index": 12477
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.GlitteringColumn_GlitterExplosion",
+      "index": 12478
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.GlitteringColumn_SelfDestruct",
+      "index": 12479
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_Skin",
+      "index": 12480
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_TwinklingBlast",
+      "index": 12481
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_VibrantBolt",
+      "index": 12482
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_RocketTwirl",
+      "index": 12483
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_GlitterFlare",
+      "index": 12484
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_InterceptAura",
+      "index": 12485
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.CatherineWheel_InterceptProc",
+      "index": 12486
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.HypnotizingLights_Narrow",
+      "index": 12487
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.Hypnotizing_Lights_NPC",
+      "index": 12488
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.Hypnotizing_Lights_Narrow_NPC",
+      "index": 12489
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.Glitz_Burst",
+      "index": 12490
+    },
+    {
+      "uid": "Redirects.Pyrotechnic_Control.Hypnotizing_Lights",
+      "index": 12491
+    },
+    {
+      "uid": "Redirects.Rad_Armor.Radiation_Therapy",
+      "index": 12492
+    },
+    {
+      "uid": "Redirects.Rad_Armor.Ground_Zero_Foe",
+      "index": 12493
+    },
+    {
+      "uid": "Redirects.Rad_Armor.Ground_Zero_Ally",
+      "index": 12494
+    },
+    {
+      "uid": "Redirects.Rad_Melee.Contaminated_Strike_AoE",
+      "index": 12495
+    },
+    {
+      "uid": "Redirects.Rad_Melee.Radioactive_Smash_AoE",
+      "index": 12496
+    },
+    {
+      "uid": "Redirects.Rad_Melee.Radiation_Siphon_AoE",
+      "index": 12497
+    },
+    {
+      "uid": "Redirects.Rad_Melee.Devastating_Blow_AoE",
+      "index": 12498
+    },
+    {
+      "uid": "Redirects.Regeneration.Instant_Regeneration",
+      "index": 12499
+    },
+    {
+      "uid": "Redirects.Regeneration.Instant_Healing",
+      "index": 12500
+    },
+    {
+      "uid": "Redirects.Regeneration.Second_Wind_Defeated",
+      "index": 12501
+    },
+    {
+      "uid": "Redirects.Regeneration.Second_Wind_Awake",
+      "index": 12502
+    },
+    {
+      "uid": "Redirects.Regeneration.Second_Wind",
+      "index": 12503
+    },
+    {
+      "uid": "Redirects.Scrapper_Melee.Savage_Leap",
+      "index": 12504
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Meteor",
+      "index": 12505
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Meteor",
+      "index": 12506
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Sentinel_Meteor",
+      "index": 12507
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Meteor",
+      "index": 12508
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.MeteorHit",
+      "index": 12509
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_MeteorHit",
+      "index": 12510
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Sentinel_MeteorHit",
+      "index": 12511
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_MeteorHit",
+      "index": 12512
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Shockwaves_Buff",
+      "index": 12513
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Shockwaves",
+      "index": 12514
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Seismic_Stress",
+      "index": 12515
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Seismic_Stress_Release",
+      "index": 12516
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Tombstone_Normal",
+      "index": 12517
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Tombstone_Quick",
+      "index": 12518
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.AE_Tombstone_Normal",
+      "index": 12519
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.AE_Tombstone_Quick",
+      "index": 12520
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Blaster_Rock_Shards",
+      "index": 12521
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Blaster_Rock_Shards_Large",
+      "index": 12522
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Rock_Shards",
+      "index": 12523
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Rock_Shards_Large",
+      "index": 12524
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Sentinel_Rock_Shards",
+      "index": 12525
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Sentinel_Rock_Shards_Large",
+      "index": 12526
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Defender_Rock_Shards",
+      "index": 12527
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Defender_Rock_Shards_Large",
+      "index": 12528
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Rock_Shards",
+      "index": 12529
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Rock_Shards_Large",
+      "index": 12530
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.AE_Rock_Shards",
+      "index": 12531
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.AE_Rock_Shards_Large",
+      "index": 12532
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Seismic_Force_Aim_Empowered",
+      "index": 12533
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Seismic_Force_Aim",
+      "index": 12534
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Blaster_Tombstone_Normal",
+      "index": 12535
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Blaster_Tombstone_Quick",
+      "index": 12536
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Tombstone_Normal",
+      "index": 12537
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Tombstone_Quick",
+      "index": 12538
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Blaster_Stalagmite",
+      "index": 12539
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Blaster_Stalagmite_Enhanced",
+      "index": 12540
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Stalagmite",
+      "index": 12541
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Corruptor_Stalagmite_Enhanced",
+      "index": 12542
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Sentinel_Stalagmite",
+      "index": 12543
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Sentinel_Stalagmite_Enhanced",
+      "index": 12544
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Defender_Tombstone_Normal",
+      "index": 12545
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Defender_Tombstone_Quick",
+      "index": 12546
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Defender_Stalagmite",
+      "index": 12547
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Defender_Stalagmite_Enhanced",
+      "index": 12548
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Stalagmite",
+      "index": 12549
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.Critter_Stalagmite_Enhanced",
+      "index": 12550
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.AE_Stalagmite",
+      "index": 12551
+    },
+    {
+      "uid": "Redirects.Seismic_Blast.AE_Stalagmite_Enhanced",
+      "index": 12552
+    },
+    {
+      "uid": "Redirects.Shield_Defense.Shield_Charge_AoE",
+      "index": 12553
+    },
+    {
+      "uid": "Redirects.Shield_Defense.Shield_Slam",
+      "index": 12554
+    },
+    {
+      "uid": "Redirects.Shield_Defense.Shield_Slam_AoE",
+      "index": 12555
+    },
+    {
+      "uid": "Redirects.Shield_Defense.One_with_the_Shield",
+      "index": 12556
+    },
+    {
+      "uid": "Redirects.Shield_Defense.One_with_the_Shield_PvP",
+      "index": 12557
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Consume_Static",
+      "index": 12558
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Shock_Therapy_Static",
+      "index": 12559
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Shock_Therapy_Amp_Up",
+      "index": 12560
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Shock_Therapy_Amp_Up_Enemy_Chain_Doom",
+      "index": 12561
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.FaradayCage",
+      "index": 12562
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.FaradayStatic",
+      "index": 12563
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.FaradayCageFx",
+      "index": 12564
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Galvanic_Sentinel_Discharge",
+      "index": 12565
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Galvanic_Sentinel_Fly",
+      "index": 12566
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Galvanic_Sentinel_Resist",
+      "index": 12567
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Defibrillate_Revive",
+      "index": 12568
+    },
+    {
+      "uid": "Redirects.Shock_Therapy.Defibrillate_Debuff",
+      "index": 12569
+    },
+    {
+      "uid": "Redirects.Sonic_Aura.Disruption_Strike",
+      "index": 12570
+    },
+    {
+      "uid": "Redirects.Sonic_Melee.Attune",
+      "index": 12571
+    },
+    {
+      "uid": "Redirects.Sonic_Melee.Sonic_Thrust",
+      "index": 12572
+    },
+    {
+      "uid": "Redirects.Sonic_Melee.Strident_Echo",
+      "index": 12573
+    },
+    {
+      "uid": "Redirects.Sonic_Melee.Sonic_Clap",
+      "index": 12574
+    },
+    {
+      "uid": "Redirects.Sonic_Melee.Deafening_Wave",
+      "index": 12575
+    },
+    {
+      "uid": "Redirects.Staff_Melee.Perfection_Level",
+      "index": 12576
+    },
+    {
+      "uid": "Redirects.Staff_Melee.Perfection_Level_Stalker",
+      "index": 12577
+    },
+    {
+      "uid": "Redirects.Stalker_Melee.Savage_Leap",
+      "index": 12578
+    },
+    {
+      "uid": "Redirects.Stalker_Melee.Shinobi_Proc",
+      "index": 12579
+    },
+    {
+      "uid": "Redirects.Stalker_Melee.Ablating_Strike_Sweep",
+      "index": 12580
+    },
+    {
+      "uid": "Redirects.Stone_Armor.Brimstone_Proc_Sentinel",
+      "index": 12581
+    },
+    {
+      "uid": "Redirects.Stone_Armor.Geode",
+      "index": 12582
+    },
+    {
+      "uid": "Redirects.Stone_Armor.Geode_Scaling",
+      "index": 12583
+    },
+    {
+      "uid": "Redirects.Stone_Armor.Thermal",
+      "index": 12584
+    },
+    {
+      "uid": "Redirects.Stone_Armor.Geode_Pull",
+      "index": 12585
+    },
+    {
+      "uid": "Redirects.Stone_Armor.Geode_Buff",
+      "index": 12586
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Cone_Tanker",
+      "index": 12587
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Cone_Brute",
+      "index": 12588
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Cone_Scrapper",
+      "index": 12589
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Cone_Stalker",
+      "index": 12590
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Assassins_Rockslide_Stealth",
+      "index": 12591
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Assassins_Rockslide_Quick",
+      "index": 12592
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Brute",
+      "index": 12593
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Scrapper",
+      "index": 12594
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Stalker",
+      "index": 12595
+    },
+    {
+      "uid": "Redirects.Stone_Melee.Fault_Tanker",
+      "index": 12596
+    },
+    {
+      "uid": "Redirects.Storm_Blast.Nukenado_Skin",
+      "index": 12597
+    },
+    {
+      "uid": "Redirects.Storm_Blast.Nukenado_SelfDestruct",
+      "index": 12598
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_Tempest",
+      "index": 12599
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_LightningAura",
+      "index": 12600
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_LightningAura2",
+      "index": 12601
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_LightningAura4",
+      "index": 12602
+    },
+    {
+      "uid": "Redirects.Storm_Blast.Lightning_Proc",
+      "index": 12603
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_WindSpeed",
+      "index": 12604
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_SelfDestruct",
+      "index": 12605
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_Tempest_Sentinel",
+      "index": 12606
+    },
+    {
+      "uid": "Redirects.Storm_Blast.StormCell_WindSpeed_Sentinel",
+      "index": 12607
+    },
+    {
+      "uid": "Redirects.Super_Strength.Unleash",
+      "index": 12608
+    },
+    {
+      "uid": "Redirects.Super_Strength.Smash",
+      "index": 12609
+    },
+    {
+      "uid": "Redirects.Super_Strength.Hurl_Smash",
+      "index": 12610
+    },
+    {
+      "uid": "Redirects.Super_Strength.KO_Smash",
+      "index": 12611
+    },
+    {
+      "uid": "Redirects.Super_Strength.Hand_Clap_Cone_Tanker",
+      "index": 12612
+    },
+    {
+      "uid": "Redirects.Super_Strength.Hand_Clap_Cone",
+      "index": 12613
+    },
+    {
+      "uid": "Redirects.Super_Strength.Hand_Clap_Tanker",
+      "index": 12614
+    },
+    {
+      "uid": "Redirects.Super_Strength.Hand_Clap",
+      "index": 12615
+    },
+    {
+      "uid": "Redirects.Symphony_Control.Aria_of_Stasis_FX",
+      "index": 12616
+    },
+    {
+      "uid": "Redirects.Symphony_Control.Impassioned_Serenade_Controller",
+      "index": 12617
+    },
+    {
+      "uid": "Redirects.Symphony_Control.Impassioned_Serenade_Dominator",
+      "index": 12618
+    },
+    {
+      "uid": "Redirects.Tanker_Melee.Savage_Leap",
+      "index": 12619
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.Disruption_Arrow",
+      "index": 12620
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.Disruption_Arrow_NPC",
+      "index": 12621
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.PoisonGasArrow",
+      "index": 12622
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.GlueArrow",
+      "index": 12623
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.GlueArrow_Self_Destruct",
+      "index": 12624
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.EMP_Arrow",
+      "index": 12625
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.EMP_Arrow_Fx",
+      "index": 12626
+    },
+    {
+      "uid": "Redirects.Trick_Arrow.EMP_Arrow_Burst",
+      "index": 12627
+    },
+    {
+      "uid": "Redirects.Willpower.Resurgence_Concious",
+      "index": 12628
+    },
+    {
+      "uid": "Redirects.Willpower.Resurgence",
+      "index": 12629
+    },
+    {
+      "uid": "Redirects.Willpower.Strength_of_Will",
+      "index": 12630
+    },
+    {
+      "uid": "Redirects.Willpower.Strength_of_Will_PvP",
+      "index": 12631
+    },
+    {
+      "uid": "Rularuu.Reflections.Resistance",
+      "index": 12632
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Sonic_Diffusion",
+      "index": 12633
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Attenuation_Blanket",
+      "index": 12634
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Somatic_Therapy",
+      "index": 12635
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Harmonic_Distortion",
+      "index": 12636
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Disruption_Aura",
+      "index": 12637
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Supersonic_Flow",
+      "index": 12638
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Noise_Cancellation",
+      "index": 12639
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Sonic_Boom",
+      "index": 12640
+    },
+    {
+      "uid": "Scrapper_Defense.Sonic_Aura.Perfect_Harmony",
+      "index": 12641
+    },
+    {
+      "uid": "Scrapper_Melee.Broad_Sword.Boomerang_Slice",
+      "index": 12642
+    },
+    {
+      "uid": "Scrapper_Melee_Aux.Savage_Melee.Savage_Leap_AoE",
+      "index": 12643
+    },
+    {
+      "uid": "Scrapper_Melee_Aux.Savage_Melee.Rending_Flurry_Normal",
+      "index": 12644
+    },
+    {
+      "uid": "Scrapper_Melee_Aux.Savage_Melee.Rending_Flurry_Large",
+      "index": 12645
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Sonic_Diffusion",
+      "index": 12646
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Attenuation_Blanket",
+      "index": 12647
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Somatic_Therapy",
+      "index": 12648
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Harmonic_Distortion",
+      "index": 12649
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Disruption_Strike",
+      "index": 12650
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Supersonic_Flow",
+      "index": 12651
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Noise_Cancellation",
+      "index": 12652
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Sonic_Boom",
+      "index": 12653
+    },
+    {
+      "uid": "Sentinel_Defense.Sonic_Aura.Perfect_Harmony",
+      "index": 12654
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Boost_Up",
+      "index": 12655
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Impervium_Armor",
+      "index": 12656
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Commanding_Presence",
+      "index": 12657
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Edict_of_the_Master",
+      "index": 12658
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Sovereign_Right",
+      "index": 12659
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Aegis",
+      "index": 12660
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Karma",
+      "index": 12661
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Gift_of_the_Ancients",
+      "index": 12662
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Synapses_Shock",
+      "index": 12663
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Luck_of_the_Gambler",
+      "index": 12664
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Steadfast_Protection_Def",
+      "index": 12665
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Steadfast_Protection_KB",
+      "index": 12666
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Impervious_Skin",
+      "index": 12667
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Force_Feedback",
+      "index": 12668
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Contagious_Confusion",
+      "index": 12669
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Contagious_Confusion_Spread",
+      "index": 12670
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Rectified_Reticle",
+      "index": 12671
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Analyze_Weakness",
+      "index": 12672
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Siphon_Insight",
+      "index": 12673
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Call_to_Arms",
+      "index": 12674
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Expedient_Reinforcement",
+      "index": 12675
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Blessing_of_the_Zephyr",
+      "index": 12676
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Winters_Gift",
+      "index": 12677
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Gladiators_Armor_Teleport",
+      "index": 12678
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Gladiators_Armor_Def",
+      "index": 12679
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Shield_Wall_Teleport",
+      "index": 12680
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Shield_Wall_Res",
+      "index": 12681
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Small_Critical_Hit_Bonus",
+      "index": 12682
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Large_Critical_Hit_Bonus",
+      "index": 12683
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Might_of_the_Tanker_Proc",
+      "index": 12684
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Might_of_the_Tanker_Proc",
+      "index": 12685
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Kheldians_Grace",
+      "index": 12686
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Kheldians_Grace",
+      "index": 12687
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Brutes_Fury",
+      "index": 12688
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Brutes_Fury",
+      "index": 12689
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Ascendency_of_the_Dominator",
+      "index": 12690
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Ascendency_of_the_Dominator",
+      "index": 12691
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Command_of_the_Mastermind",
+      "index": 12692
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Command_of_the_Mastermind",
+      "index": 12693
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Stalkers_Guile",
+      "index": 12694
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Defiant_Barrage_Proc",
+      "index": 12695
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Critical_Strikes_Proc",
+      "index": 12696
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Gauntleted_Fist_Proc",
+      "index": 12697
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Gauntleted_Fist_Proc",
+      "index": 12698
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Essence_Transfer",
+      "index": 12699
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Essence_Transfer",
+      "index": 12700
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Unrelenting_Fury",
+      "index": 12701
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Unrelenting_Fury",
+      "index": 12702
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Mark_of_Supremacy",
+      "index": 12703
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Mark_of_Supremacy",
+      "index": 12704
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Assassins_Mark",
+      "index": 12705
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Assassins_Mark",
+      "index": 12706
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Assassins_Mark_Proc",
+      "index": 12707
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Spiders_Bite",
+      "index": 12708
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Spiders_Bite",
+      "index": 12709
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Unbreakable_Guard",
+      "index": 12710
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Reactive_Defenses",
+      "index": 12711
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Preventive_Medicine",
+      "index": 12712
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Preventive_Medicine_Proc",
+      "index": 12713
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Entomb_Proc",
+      "index": 12714
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Superior_Entomb_Proc",
+      "index": 12715
+    },
+    {
+      "uid": "Set_Bonus.Global_Bonus.Experienced_Marksman",
+      "index": 12716
+    },
+    {
+      "uid": "Set_Bonus.PVP_Set_Bonus.Increased_Range_7",
+      "index": 12717
+    },
+    {
+      "uid": "Set_Bonus.PVP_Set_Bonus.Increased_Range_5",
+      "index": 12718
+    },
+    {
+      "uid": "Set_Bonus.Set_Bonus.Increased_Range_5",
+      "index": 12719
+    },
+    {
+      "uid": "Set_Bonus.Set_Bonus.Increased_Range_7",
+      "index": 12720
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Hide",
+      "index": 12721
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Sonic_Diffusion",
+      "index": 12722
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Attenuation_Blanket",
+      "index": 12723
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Somatic_Therapy",
+      "index": 12724
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Harmonic_Distortion",
+      "index": 12725
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Disruption_Aura",
+      "index": 12726
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Noise_Cancellation",
+      "index": 12727
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Sonic_Boom",
+      "index": 12728
+    },
+    {
+      "uid": "Stalker_Defense.Sonic_Aura.Perfect_Harmony",
+      "index": 12729
+    },
+    {
+      "uid": "Stalker_Melee.Broad_Sword.Boomerang_Slice",
+      "index": 12730
+    },
+    {
+      "uid": "Stalker_Melee_Aux.Savage_Melee.Savage_Leap_AoE",
+      "index": 12731
+    },
+    {
+      "uid": "Stalker_Melee_Aux.Savage_Melee.Rending_Flurry_Normal",
+      "index": 12732
+    },
+    {
+      "uid": "Stalker_Melee_Aux.Savage_Melee.Rending_Flurry_Large",
+      "index": 12733
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Sonic_Diffusion",
+      "index": 12734
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Attenuation_Blanket",
+      "index": 12735
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Somatic_Therapy",
+      "index": 12736
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Harmonic_Distortion",
+      "index": 12737
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Disruption_Aura",
+      "index": 12738
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Supersonic_Flow",
+      "index": 12739
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Noise_Cancellation",
+      "index": 12740
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Sonic_Boom",
+      "index": 12741
+    },
+    {
+      "uid": "Tanker_Defense.Sonic_Aura.Perfect_Harmony",
+      "index": 12742
+    },
+    {
+      "uid": "Tanker_Melee.Broad_Sword.Boomerang_Slice",
+      "index": 12743
+    },
+    {
+      "uid": "Tanker_Melee_Aux.Savage_Melee.Savage_Leap_AoE",
+      "index": 12744
+    },
+    {
+      "uid": "Tanker_Melee_Aux.Savage_Melee.Rending_Flurry_Normal",
+      "index": 12745
+    },
+    {
+      "uid": "Tanker_Melee_Aux.Savage_Melee.Rending_Flurry_Large",
+      "index": 12746
+    },
+    {
+      "uid": "Temporary_Powers.SilentPowers.Long_Range_Teleport",
+      "index": 12747
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Memento_Mori",
+      "index": 12748
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Memento_Mori_Execute",
+      "index": 12749
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Soul_Transfer",
+      "index": 12750
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Soul_Transfer_Execute",
+      "index": 12751
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Revive",
+      "index": 12752
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Second_Wind",
+      "index": 12753
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Resurgence",
+      "index": 12754
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Resurgence_Execute",
+      "index": 12755
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Hide_Kheldian_Server_Tray",
+      "index": 12756
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Long_Range_Teleport",
+      "index": 12757
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Friendly_Fireworks",
+      "index": 12758
+    },
+    {
+      "uid": "temporary_powers.temporary_powers.StormBlast_InStormCell",
+      "index": 12759
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Ignite",
+      "index": 12760
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Time_Bomb",
+      "index": 12761
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Leviathan_Hunger",
+      "index": 12762
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Rising_Tide",
+      "index": 12763
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Mental_Superiority",
+      "index": 12764
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Radiation_Control_GammaBurstDebuff",
+      "index": 12765
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.StormBlast_StormBrewing",
+      "index": 12766
+    },
+    {
+      "uid": "Temporary_Powers.Temporary_Powers.Street_Cred_Monitor",
+      "index": 12767
+    },
+    {
+      "uid": "Vanguard.Willie.Willie_Pete",
+      "index": 12768
+    },
+    {
+      "uid": "Villain_Pets.Blood_Widow.Combat_Training",
+      "index": 12769
+    },
+    {
+      "uid": "Villain_Pets.Blood_Widow.Foresight",
+      "index": 12770
+    },
+    {
+      "uid": "Villain_Pets.Blood_Widow.Follow_Up",
+      "index": 12771
+    },
+    {
+      "uid": "Villain_Pets.Blood_Widow.Dart_Burst",
+      "index": 12772
+    },
+    {
+      "uid": "Villain_Pets.Broad_Sword_Assassins_Strike.Assassins_Slash_Placate",
+      "index": 12773
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_Archery_Snipe.Ranged_Shot_Quick",
+      "index": 12774
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_Archery_Snipe.Ranged_Shot_Normal",
+      "index": 12775
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_AssaultRifle_Snipe.Sniper_Rifle_Quick",
+      "index": 12776
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_AssaultRifle_Snipe.Sniper_Rifle_Normal",
+      "index": 12777
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_BeamRifle_Snipe.Penetrating_Ray_Quick",
+      "index": 12778
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_BeamRifle_Snipe.Penetrating_Ray_Normal",
+      "index": 12779
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_DarkBlast_Snipe.Moonbeam_Quick",
+      "index": 12780
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_DarkBlast_Snipe.Moonbeam_Normal",
+      "index": 12781
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_ElectricalBlast_Snipe.Zapp_Quick",
+      "index": 12782
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_ElectricalBlast_Snipe.Zapp_Normal",
+      "index": 12783
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_EnergyBlast_Snipe.Sniper_Blast_Quick",
+      "index": 12784
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_EnergyBlast_Snipe.Sniper_Blast_Normal",
+      "index": 12785
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_FireBlast_Snipe.Blazing_Bolt_Quick",
+      "index": 12786
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_FireBlast_Snipe.Blazing_Bolt_Normal",
+      "index": 12787
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_PsychicBlast_Snipe.Psionic_Lance_Quick",
+      "index": 12788
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_PsychicBlast_Snipe.Psionic_Lance_Normal",
+      "index": 12789
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_RadiationBlast_Snipe.Proton_Volley_Quick",
+      "index": 12790
+    },
+    {
+      "uid": "Villain_Pets.Corruptor_RadiationBlast_Snipe.Proton_Volley_Normal",
+      "index": 12791
+    },
+    {
+      "uid": "Villain_Pets.Creeper_FX.CreeperFX",
+      "index": 12792
+    },
+    {
+      "uid": "Villain_Pets.Creeper_Patch.FX",
+      "index": 12793
+    },
+    {
+      "uid": "Villain_Pets.Dominator_DarkAssault_Snipe.Death_Shroud_Quick",
+      "index": 12794
+    },
+    {
+      "uid": "Villain_Pets.Dominator_DarkAssault_Snipe.Death_Shroud_Normal",
+      "index": 12795
+    },
+    {
+      "uid": "Villain_Pets.Dominator_ElectricityAssault_Snipe.Lightning_Clap_Quick",
+      "index": 12796
+    },
+    {
+      "uid": "Villain_Pets.Dominator_ElectricityAssault_Snipe.Lightning_Clap_Normal",
+      "index": 12797
+    },
+    {
+      "uid": "Villain_Pets.Dominator_ElectricityAssault_Snipe.Thunder_Strike_AoE",
+      "index": 12798
+    },
+    {
+      "uid": "Villain_Pets.Dominator_EnergyAssault_Snipe.Sniper_Blast_Quick",
+      "index": 12799
+    },
+    {
+      "uid": "Villain_Pets.Dominator_EnergyAssault_Snipe.Sniper_Blast_Normal",
+      "index": 12800
+    },
+    {
+      "uid": "Villain_Pets.Dominator_FieryAssault_Snipe.Blazing_Bolt_Quick",
+      "index": 12801
+    },
+    {
+      "uid": "Villain_Pets.Dominator_FieryAssault_Snipe.Blazing_Bolt_Normal",
+      "index": 12802
+    },
+    {
+      "uid": "Villain_Pets.Dominator_MartialAssault_Snipe.Masterful_Throw_Quick",
+      "index": 12803
+    },
+    {
+      "uid": "Villain_Pets.Dominator_MartialAssault_Snipe.Masterful_Throw_Normal",
+      "index": 12804
+    },
+    {
+      "uid": "Villain_Pets.Dominator_MartialAssault_Snipe.Explosive_Shuriken",
+      "index": 12805
+    },
+    {
+      "uid": "Villain_Pets.Dominator_PsionicAssault_Snipe.Psionic_Lance_Quick",
+      "index": 12806
+    },
+    {
+      "uid": "Villain_Pets.Dominator_PsionicAssault_Snipe.Psionic_Lance_Normal",
+      "index": 12807
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Neutrino_Bolt_Contamination",
+      "index": 12808
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Contaminated_Strike_Contamination",
+      "index": 12809
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.X-Ray_Beam_Contamination",
+      "index": 12810
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Radiation_Siphon_Contamination",
+      "index": 12811
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Proton_Volley_Quick",
+      "index": 12812
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Proton_Volley_Normal",
+      "index": 12813
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Proton_Volley_Quick_Contamination",
+      "index": 12814
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Proton_Volley_Normal_Contamination",
+      "index": 12815
+    },
+    {
+      "uid": "Villain_Pets.Dominator_RadioactiveAssault_Snipe.Devastating_Blow_Contamination",
+      "index": 12816
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Mistress.Combat_Training",
+      "index": 12817
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Mistress.Foresight",
+      "index": 12818
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Mistress.Dominate",
+      "index": 12819
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Seer.Combat_Training",
+      "index": 12820
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Seer.Foresight",
+      "index": 12821
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Seer.Tactical_Training_Leadership",
+      "index": 12822
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Seer.Psychic_Scream",
+      "index": 12823
+    },
+    {
+      "uid": "Villain_Pets.Fortunata_Seer.Telekinetic_Blast",
+      "index": 12824
+    },
+    {
+      "uid": "Villain_Pets.Night_Widow.Mask_Presence",
+      "index": 12825
+    },
+    {
+      "uid": "Villain_Pets.Night_Widow.Combat_Training",
+      "index": 12826
+    },
+    {
+      "uid": "Villain_Pets.Night_Widow.Foresight",
+      "index": 12827
+    },
+    {
+      "uid": "Villain_Pets.Shrapnel_Grenade.Shrapnel_Grenade",
+      "index": 12828
+    },
+    {
+      "uid": "Villain_Pets.Sonic_Melee_Assassins_Strike.Assassins_Whisper_Stealth",
+      "index": 12829
+    },
+    {
+      "uid": "Villain_Pets.Sonic_Melee_Assassins_Strike.Assassins_Whisper_Quick",
+      "index": 12830
+    },
+    {
+      "uid": "Villain_Pets.Spirit_Tree.Spirit_Tree_Taunt",
+      "index": 12831
+    },
+    {
+      "uid": "Villain_Pets.Spirit_Tree.Resistance",
+      "index": 12832
+    },
+    {
+      "uid": "Villain_Pets.Spirit_Tree_Aura.Spirit_Tree",
+      "index": 12833
+    },
+    {
+      "uid": "Villain_Pets.Stalker_EpicMaceMastery_Snipe.Mace_Beam_Quick",
+      "index": 12834
+    },
+    {
+      "uid": "Villain_Pets.Stalker_EpicMaceMastery_Snipe.Mace_Beam_Normal",
+      "index": 12835
+    },
+    {
+      "uid": "Villain_Pets.Stalker_EpicMuMastery_Snipe.Zapp_Quick",
+      "index": 12836
+    },
+    {
+      "uid": "Villain_Pets.Stalker_EpicMuMastery_Snipe.Zapp_Normal",
+      "index": 12837
+    },
+    {
+      "uid": "Villain_Pets.Stalker_EpicSoulMastery_Snipe.Moonbeam_Quick",
+      "index": 12838
+    },
+    {
+      "uid": "Villain_Pets.Stalker_EpicSoulMastery_Snipe.Moonbeam_Normal",
+      "index": 12839
+    },
+    {
+      "uid": "Villain_Pets.Traps_Set_TimeBomb.Time_Bomb_Equipped",
+      "index": 12840
+    },
+    {
+      "uid": "Villain_Pets.Vines.Vines_OneShot",
+      "index": 12841
+    },
+    {
+      "uid": "Villain_Pets.Vines.Vines_Pulse",
+      "index": 12842
+    },
+    {
+      "uid": "Villain_Pets.Vines.Vines_Debuff",
+      "index": 12843
+    },
+    {
+      "uid": "Villain_Pets.Vines.Self_Destruct",
+      "index": 12844
+    },
+    {
+      "uid": "Villain_Pets.Water_Spout.Water_Wet",
+      "index": 12845
+    },
+    {
+      "uid": "Villain_Pets.Water_Spout_Stalker.Water_Wet",
+      "index": 12846
+    },
+    {
+      "uid": "Villain_Pets.Web_Grenade.Web_Grenade",
+      "index": 12847
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Shadow_Step",
+      "index": 12848
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Shadow_Recall",
+      "index": 12849
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Black_Dwarf_Strike",
+      "index": 12850
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Black_Dwarf_Smite",
+      "index": 12851
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Black_Dwarf_Drain",
+      "index": 12852
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Black_Dwarf_Mire",
+      "index": 12853
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Black_Dwarf_Step",
+      "index": 12854
+    },
+    {
+      "uid": "Warshade_Defensive.Umbral_Aura.Black_Dwarf_Antagonize",
+      "index": 12855
+    },
+    {
+      "uid": "Warshade_Offensive.Umbral_Blast.Dark_Nova_Bolt",
+      "index": 12856
+    },
+    {
+      "uid": "Warshade_Offensive.Umbral_Blast.Dark_Nova_Blast",
+      "index": 12857
+    },
+    {
+      "uid": "Warshade_Offensive.Umbral_Blast.Dark_Nova_Emanation",
+      "index": 12858
+    },
+    {
+      "uid": "Warshade_Offensive.Umbral_Blast.Dark_Nova_Detonation",
+      "index": 12859
+    },
+    {
+      "uid": "Stalker_Defense.Ninjitsu.Smoke_Flash",
+      "index": 12860
+    }
+  ],
+  "enhancements": [
+    {
+      "uid": "Attuned_Achilles_Heel_A",
+      "index": 1346
+    },
+    {
+      "uid": "Attuned_Achilles_Heel_B",
+      "index": 1347
+    },
+    {
+      "uid": "Attuned_Achilles_Heel_C",
+      "index": 1348
+    },
+    {
+      "uid": "Attuned_Adjusted_Targeting_A",
+      "index": 1349
+    },
+    {
+      "uid": "Attuned_Adjusted_Targeting_B",
+      "index": 1350
+    },
+    {
+      "uid": "Attuned_Adjusted_Targeting_C",
+      "index": 1351
+    },
+    {
+      "uid": "Attuned_Adjusted_Targeting_D",
+      "index": 1352
+    },
+    {
+      "uid": "Attuned_Adjusted_Targeting_E",
+      "index": 1353
+    },
+    {
+      "uid": "Attuned_Adjusted_Targeting_F",
+      "index": 1354
+    },
+    {
+      "uid": "Attuned_Adrenal_Adjustment_A",
+      "index": 1355
+    },
+    {
+      "uid": "Attuned_Adrenal_Adjustment_B",
+      "index": 1356
+    },
+    {
+      "uid": "Attuned_Adrenal_Adjustment_C",
+      "index": 1357
+    },
+    {
+      "uid": "Attuned_Aegis_A",
+      "index": 1358
+    },
+    {
+      "uid": "Attuned_Aegis_B",
+      "index": 1359
+    },
+    {
+      "uid": "Attuned_Aegis_C",
+      "index": 1360
+    },
+    {
+      "uid": "Attuned_Aegis_D",
+      "index": 1361
+    },
+    {
+      "uid": "Attuned_Aegis_E",
+      "index": 1362
+    },
+    {
+      "uid": "Attuned_Aegis_F",
+      "index": 1363
+    },
+    {
+      "uid": "Attuned_Air_Burst_A",
+      "index": 1364
+    },
+    {
+      "uid": "Attuned_Air_Burst_B",
+      "index": 1365
+    },
+    {
+      "uid": "Attuned_Air_Burst_C",
+      "index": 1366
+    },
+    {
+      "uid": "Attuned_Air_Burst_D",
+      "index": 1367
+    },
+    {
+      "uid": "Attuned_Analyze_Weakness_A",
+      "index": 1368
+    },
+    {
+      "uid": "Attuned_Analyze_Weakness_B",
+      "index": 1369
+    },
+    {
+      "uid": "Attuned_Analyze_Weakness_C",
+      "index": 1370
+    },
+    {
+      "uid": "Attuned_Analyze_Weakness_D",
+      "index": 1371
+    },
+    {
+      "uid": "Attuned_Analyze_Weakness_E",
+      "index": 1372
+    },
+    {
+      "uid": "Attuned_Analyze_Weakness_F",
+      "index": 1373
+    },
+    {
+      "uid": "Attuned_Annihilation_A",
+      "index": 1374
+    },
+    {
+      "uid": "Attuned_Annihilation_B",
+      "index": 1375
+    },
+    {
+      "uid": "Attuned_Annihilation_C",
+      "index": 1376
+    },
+    {
+      "uid": "Attuned_Annihilation_D",
+      "index": 1377
+    },
+    {
+      "uid": "Attuned_Annihilation_E",
+      "index": 1378
+    },
+    {
+      "uid": "Attuned_Annihilation_F",
+      "index": 1379
+    },
+    {
+      "uid": "Attuned_Annoyance_A",
+      "index": 1380
+    },
+    {
+      "uid": "Attuned_Annoyance_B",
+      "index": 1381
+    },
+    {
+      "uid": "Attuned_Annoyance_C",
+      "index": 1382
+    },
+    {
+      "uid": "Attuned_Artillery_A",
+      "index": 1383
+    },
+    {
+      "uid": "Attuned_Artillery_B",
+      "index": 1384
+    },
+    {
+      "uid": "Attuned_Artillery_C",
+      "index": 1385
+    },
+    {
+      "uid": "Attuned_Artillery_D",
+      "index": 1386
+    },
+    {
+      "uid": "Attuned_Artillery_E",
+      "index": 1387
+    },
+    {
+      "uid": "Attuned_Artillery_F",
+      "index": 1388
+    },
+    {
+      "uid": "Attuned_Basilisks_Gaze_A",
+      "index": 1389
+    },
+    {
+      "uid": "Attuned_Basilisks_Gaze_B",
+      "index": 1390
+    },
+    {
+      "uid": "Attuned_Basilisks_Gaze_C",
+      "index": 1391
+    },
+    {
+      "uid": "Attuned_Basilisks_Gaze_D",
+      "index": 1392
+    },
+    {
+      "uid": "Attuned_Basilisks_Gaze_E",
+      "index": 1393
+    },
+    {
+      "uid": "Attuned_Basilisks_Gaze_F",
+      "index": 1394
+    },
+    {
+      "uid": "Attuned_Befuddling_Aura_A",
+      "index": 1395
+    },
+    {
+      "uid": "Attuned_Befuddling_Aura_B",
+      "index": 1396
+    },
+    {
+      "uid": "Attuned_Befuddling_Aura_C",
+      "index": 1397
+    },
+    {
+      "uid": "Attuned_Befuddling_Aura_D",
+      "index": 1398
+    },
+    {
+      "uid": "Attuned_Befuddling_Aura_E",
+      "index": 1399
+    },
+    {
+      "uid": "Attuned_Blessing_of_the_Zephyr_A",
+      "index": 1400
+    },
+    {
+      "uid": "Attuned_Blessing_of_the_Zephyr_B",
+      "index": 1401
+    },
+    {
+      "uid": "Attuned_Blessing_of_the_Zephyr_C",
+      "index": 1402
+    },
+    {
+      "uid": "Attuned_Blood_Mandate_A",
+      "index": 1403
+    },
+    {
+      "uid": "Attuned_Blood_Mandate_B",
+      "index": 1404
+    },
+    {
+      "uid": "Attuned_Blood_Mandate_C",
+      "index": 1405
+    },
+    {
+      "uid": "Attuned_Blood_Mandate_D",
+      "index": 1406
+    },
+    {
+      "uid": "Attuned_Blood_Mandate_E",
+      "index": 1407
+    },
+    {
+      "uid": "Attuned_Blood_Mandate_F",
+      "index": 1408
+    },
+    {
+      "uid": "Attuned_Bombardment_A",
+      "index": 1409
+    },
+    {
+      "uid": "Attuned_Bombardment_B",
+      "index": 1410
+    },
+    {
+      "uid": "Attuned_Bombardment_C",
+      "index": 1411
+    },
+    {
+      "uid": "Attuned_Bombardment_D",
+      "index": 1412
+    },
+    {
+      "uid": "Attuned_Bombardment_E",
+      "index": 1413
+    },
+    {
+      "uid": "Attuned_Bombardment_F",
+      "index": 1414
+    },
+    {
+      "uid": "Attuned_Bonesnap_A",
+      "index": 1415
+    },
+    {
+      "uid": "Attuned_Bonesnap_B",
+      "index": 1416
+    },
+    {
+      "uid": "Attuned_Bonesnap_C",
+      "index": 1417
+    },
+    {
+      "uid": "Attuned_Brilliant_Leadership_A",
+      "index": 1418
+    },
+    {
+      "uid": "Attuned_Brilliant_Leadership_B",
+      "index": 1419
+    },
+    {
+      "uid": "Attuned_Brilliant_Leadership_C",
+      "index": 1420
+    },
+    {
+      "uid": "Attuned_Brilliant_Leadership_D",
+      "index": 1421
+    },
+    {
+      "uid": "Attuned_Brilliant_Leadership_E",
+      "index": 1422
+    },
+    {
+      "uid": "Attuned_Brilliant_Leadership_F",
+      "index": 1423
+    },
+    {
+      "uid": "Attuned_Bruising_Blow_A",
+      "index": 1424
+    },
+    {
+      "uid": "Attuned_Bruising_Blow_B",
+      "index": 1425
+    },
+    {
+      "uid": "Attuned_Bruising_Blow_C",
+      "index": 1426
+    },
+    {
+      "uid": "Attuned_Cacophany_A",
+      "index": 1427
+    },
+    {
+      "uid": "Attuned_Cacophany_B",
+      "index": 1428
+    },
+    {
+      "uid": "Attuned_Cacophany_C",
+      "index": 1429
+    },
+    {
+      "uid": "Attuned_Cacophany_D",
+      "index": 1430
+    },
+    {
+      "uid": "Attuned_Cacophany_E",
+      "index": 1431
+    },
+    {
+      "uid": "Attuned_Cacophany_F",
+      "index": 1432
+    },
+    {
+      "uid": "Attuned_Calibrated_Accuracy_A",
+      "index": 1433
+    },
+    {
+      "uid": "Attuned_Calibrated_Accuracy_B",
+      "index": 1434
+    },
+    {
+      "uid": "Attuned_Calibrated_Accuracy_C",
+      "index": 1435
+    },
+    {
+      "uid": "Attuned_Calibrated_Accuracy_D",
+      "index": 1436
+    },
+    {
+      "uid": "Attuned_Calibrated_Accuracy_E",
+      "index": 1437
+    },
+    {
+      "uid": "Attuned_Calibrated_Accuracy_F",
+      "index": 1438
+    },
+    {
+      "uid": "Attuned_Call_of_the_Sandman_A",
+      "index": 1439
+    },
+    {
+      "uid": "Attuned_Call_of_the_Sandman_B",
+      "index": 1440
+    },
+    {
+      "uid": "Attuned_Call_of_the_Sandman_C",
+      "index": 1441
+    },
+    {
+      "uid": "Attuned_Call_of_the_Sandman_D",
+      "index": 1442
+    },
+    {
+      "uid": "Attuned_Call_of_the_Sandman_E",
+      "index": 1443
+    },
+    {
+      "uid": "Attuned_Call_of_the_Sandman_F",
+      "index": 1444
+    },
+    {
+      "uid": "Attuned_Call_to_Arms_A",
+      "index": 1445
+    },
+    {
+      "uid": "Attuned_Call_to_Arms_B",
+      "index": 1446
+    },
+    {
+      "uid": "Attuned_Call_to_Arms_C",
+      "index": 1447
+    },
+    {
+      "uid": "Attuned_Call_to_Arms_D",
+      "index": 1448
+    },
+    {
+      "uid": "Attuned_Call_to_Arms_E",
+      "index": 1449
+    },
+    {
+      "uid": "Attuned_Call_to_Arms_F",
+      "index": 1450
+    },
+    {
+      "uid": "Attuned_Celerity_A",
+      "index": 1451
+    },
+    {
+      "uid": "Attuned_Celerity_B",
+      "index": 1452
+    },
+    {
+      "uid": "Attuned_Celerity_C",
+      "index": 1453
+    },
+    {
+      "uid": "Attuned_Cleaving_Blow_A",
+      "index": 1454
+    },
+    {
+      "uid": "Attuned_Cleaving_Blow_B",
+      "index": 1455
+    },
+    {
+      "uid": "Attuned_Cleaving_Blow_C",
+      "index": 1456
+    },
+    {
+      "uid": "Attuned_Cleaving_Blow_D",
+      "index": 1457
+    },
+    {
+      "uid": "Attuned_Cloud_Senses_A",
+      "index": 1458
+    },
+    {
+      "uid": "Attuned_Cloud_Senses_B",
+      "index": 1459
+    },
+    {
+      "uid": "Attuned_Cloud_Senses_C",
+      "index": 1460
+    },
+    {
+      "uid": "Attuned_Cloud_Senses_D",
+      "index": 1461
+    },
+    {
+      "uid": "Attuned_Cloud_Senses_E",
+      "index": 1462
+    },
+    {
+      "uid": "Attuned_Cloud_Senses_F",
+      "index": 1463
+    },
+    {
+      "uid": "Attuned_Commanding_Presence_A",
+      "index": 1464
+    },
+    {
+      "uid": "Attuned_Commanding_Presence_B",
+      "index": 1465
+    },
+    {
+      "uid": "Attuned_Commanding_Presence_C",
+      "index": 1466
+    },
+    {
+      "uid": "Attuned_Commanding_Presence_D",
+      "index": 1467
+    },
+    {
+      "uid": "Attuned_Commanding_Presence_E",
+      "index": 1468
+    },
+    {
+      "uid": "Attuned_Crushing_Impact_A",
+      "index": 1469
+    },
+    {
+      "uid": "Attuned_Crushing_Impact_B",
+      "index": 1470
+    },
+    {
+      "uid": "Attuned_Crushing_Impact_C",
+      "index": 1471
+    },
+    {
+      "uid": "Attuned_Crushing_Impact_D",
+      "index": 1472
+    },
+    {
+      "uid": "Attuned_Crushing_Impact_E",
+      "index": 1473
+    },
+    {
+      "uid": "Attuned_Crushing_Impact_F",
+      "index": 1474
+    },
+    {
+      "uid": "Attuned_Curtail_Speed_A",
+      "index": 1475
+    },
+    {
+      "uid": "Attuned_Curtail_Speed_B",
+      "index": 1476
+    },
+    {
+      "uid": "Attuned_Curtail_Speed_C",
+      "index": 1477
+    },
+    {
+      "uid": "Attuned_Curtail_Speed_D",
+      "index": 1478
+    },
+    {
+      "uid": "Attuned_Curtail_Speed_E",
+      "index": 1479
+    },
+    {
+      "uid": "Attuned_Dampened_Spirits_A",
+      "index": 1480
+    },
+    {
+      "uid": "Attuned_Dampened_Spirits_B",
+      "index": 1481
+    },
+    {
+      "uid": "Attuned_Dampened_Spirits_C",
+      "index": 1482
+    },
+    {
+      "uid": "Attuned_Dampened_Spirits_D",
+      "index": 1483
+    },
+    {
+      "uid": "Attuned_Dampened_Spirits_E",
+      "index": 1484
+    },
+    {
+      "uid": "Attuned_Dampened_Spirits_F",
+      "index": 1485
+    },
+    {
+      "uid": "Attuned_Dark_Watchers_Despair_A",
+      "index": 1486
+    },
+    {
+      "uid": "Attuned_Dark_Watchers_Despair_B",
+      "index": 1487
+    },
+    {
+      "uid": "Attuned_Dark_Watchers_Despair_C",
+      "index": 1488
+    },
+    {
+      "uid": "Attuned_Dark_Watchers_Despair_D",
+      "index": 1489
+    },
+    {
+      "uid": "Attuned_Dark_Watchers_Despair_E",
+      "index": 1490
+    },
+    {
+      "uid": "Attuned_Dark_Watchers_Despair_F",
+      "index": 1491
+    },
+    {
+      "uid": "Attuned_Debiliative_Action_A",
+      "index": 1492
+    },
+    {
+      "uid": "Attuned_Debiliative_Action_B",
+      "index": 1493
+    },
+    {
+      "uid": "Attuned_Debiliative_Action_C",
+      "index": 1494
+    },
+    {
+      "uid": "Attuned_Debiliative_Action_D",
+      "index": 1495
+    },
+    {
+      "uid": "Attuned_Debiliative_Action_E",
+      "index": 1496
+    },
+    {
+      "uid": "Attuned_Debiliative_Action_F",
+      "index": 1497
+    },
+    {
+      "uid": "Attuned_Decimation_A",
+      "index": 1498
+    },
+    {
+      "uid": "Attuned_Decimation_B",
+      "index": 1499
+    },
+    {
+      "uid": "Attuned_Decimation_C",
+      "index": 1500
+    },
+    {
+      "uid": "Attuned_Decimation_D",
+      "index": 1501
+    },
+    {
+      "uid": "Attuned_Decimation_E",
+      "index": 1502
+    },
+    {
+      "uid": "Attuned_Decimation_F",
+      "index": 1503
+    },
+    {
+      "uid": "Attuned_Deflated_Ego_A",
+      "index": 1504
+    },
+    {
+      "uid": "Attuned_Deflated_Ego_B",
+      "index": 1505
+    },
+    {
+      "uid": "Attuned_Deflated_Ego_C",
+      "index": 1506
+    },
+    {
+      "uid": "Attuned_Detonation_A",
+      "index": 1507
+    },
+    {
+      "uid": "Attuned_Detonation_B",
+      "index": 1508
+    },
+    {
+      "uid": "Attuned_Detonation_C",
+      "index": 1509
+    },
+    {
+      "uid": "Attuned_Detonation_D",
+      "index": 1510
+    },
+    {
+      "uid": "Attuned_Detonation_E",
+      "index": 1511
+    },
+    {
+      "uid": "Attuned_Detonation_F",
+      "index": 1512
+    },
+    {
+      "uid": "Attuned_Devastation_A",
+      "index": 1513
+    },
+    {
+      "uid": "Attuned_Devastation_B",
+      "index": 1514
+    },
+    {
+      "uid": "Attuned_Devastation_C",
+      "index": 1515
+    },
+    {
+      "uid": "Attuned_Devastation_D",
+      "index": 1516
+    },
+    {
+      "uid": "Attuned_Devastation_E",
+      "index": 1517
+    },
+    {
+      "uid": "Attuned_Devastation_F",
+      "index": 1518
+    },
+    {
+      "uid": "Attuned_Discouraging_Words_A",
+      "index": 1519
+    },
+    {
+      "uid": "Attuned_Discouraging_Words_B",
+      "index": 1520
+    },
+    {
+      "uid": "Attuned_Discouraging_Words_C",
+      "index": 1521
+    },
+    {
+      "uid": "Attuned_Doctored_Wounds_A",
+      "index": 1522
+    },
+    {
+      "uid": "Attuned_Doctored_Wounds_B",
+      "index": 1523
+    },
+    {
+      "uid": "Attuned_Doctored_Wounds_C",
+      "index": 1524
+    },
+    {
+      "uid": "Attuned_Doctored_Wounds_D",
+      "index": 1525
+    },
+    {
+      "uid": "Attuned_Doctored_Wounds_E",
+      "index": 1526
+    },
+    {
+      "uid": "Attuned_Doctored_Wounds_F",
+      "index": 1527
+    },
+    {
+      "uid": "Attuned_Edict_of_the_Master_A",
+      "index": 1528
+    },
+    {
+      "uid": "Attuned_Edict_of_the_Master_B",
+      "index": 1529
+    },
+    {
+      "uid": "Attuned_Edict_of_the_Master_C",
+      "index": 1530
+    },
+    {
+      "uid": "Attuned_Edict_of_the_Master_D",
+      "index": 1531
+    },
+    {
+      "uid": "Attuned_Edict_of_the_Master_E",
+      "index": 1532
+    },
+    {
+      "uid": "Attuned_Edict_of_the_Master_F",
+      "index": 1533
+    },
+    {
+      "uid": "Attuned_Efficacy_Adaptor_A",
+      "index": 1534
+    },
+    {
+      "uid": "Attuned_Efficacy_Adaptor_B",
+      "index": 1535
+    },
+    {
+      "uid": "Attuned_Efficacy_Adaptor_C",
+      "index": 1536
+    },
+    {
+      "uid": "Attuned_Efficacy_Adaptor_D",
+      "index": 1537
+    },
+    {
+      "uid": "Attuned_Efficacy_Adaptor_E",
+      "index": 1538
+    },
+    {
+      "uid": "Attuned_Efficacy_Adaptor_F",
+      "index": 1539
+    },
+    {
+      "uid": "Attuned_Encouraged_Accuracy_A",
+      "index": 1540
+    },
+    {
+      "uid": "Attuned_Encouraged_Accuracy_B",
+      "index": 1541
+    },
+    {
+      "uid": "Attuned_Encouraged_Accuracy_C",
+      "index": 1542
+    },
+    {
+      "uid": "Attuned_Energy_Manipulator_A",
+      "index": 1543
+    },
+    {
+      "uid": "Attuned_Energy_Manipulator_B",
+      "index": 1544
+    },
+    {
+      "uid": "Attuned_Energy_Manipulator_C",
+      "index": 1545
+    },
+    {
+      "uid": "Attuned_Enfeebled_Operation_A",
+      "index": 1546
+    },
+    {
+      "uid": "Attuned_Enfeebled_Operation_B",
+      "index": 1547
+    },
+    {
+      "uid": "Attuned_Enfeebled_Operation_C",
+      "index": 1548
+    },
+    {
+      "uid": "Attuned_Enfeebled_Operation_D",
+      "index": 1549
+    },
+    {
+      "uid": "Attuned_Enfeebled_Operation_E",
+      "index": 1550
+    },
+    {
+      "uid": "Attuned_Enfeebled_Operation_F",
+      "index": 1551
+    },
+    {
+      "uid": "Attuned_Entropic_Chaos_A",
+      "index": 1552
+    },
+    {
+      "uid": "Attuned_Entropic_Chaos_B",
+      "index": 1553
+    },
+    {
+      "uid": "Attuned_Entropic_Chaos_C",
+      "index": 1554
+    },
+    {
+      "uid": "Attuned_Entropic_Chaos_D",
+      "index": 1555
+    },
+    {
+      "uid": "Attuned_Entropic_Chaos_E",
+      "index": 1556
+    },
+    {
+      "uid": "Attuned_Eradication_A",
+      "index": 1557
+    },
+    {
+      "uid": "Attuned_Eradication_B",
+      "index": 1558
+    },
+    {
+      "uid": "Attuned_Eradication_C",
+      "index": 1559
+    },
+    {
+      "uid": "Attuned_Eradication_D",
+      "index": 1560
+    },
+    {
+      "uid": "Attuned_Eradication_E",
+      "index": 1561
+    },
+    {
+      "uid": "Attuned_Eradication_F",
+      "index": 1562
+    },
+    {
+      "uid": "Attuned_Essence_of_Curare_A",
+      "index": 1563
+    },
+    {
+      "uid": "Attuned_Essence_of_Curare_B",
+      "index": 1564
+    },
+    {
+      "uid": "Attuned_Essence_of_Curare_C",
+      "index": 1565
+    },
+    {
+      "uid": "Attuned_Essence_of_Curare_D",
+      "index": 1566
+    },
+    {
+      "uid": "Attuned_Essence_of_Curare_E",
+      "index": 1567
+    },
+    {
+      "uid": "Attuned_Essence_of_Curare_F",
+      "index": 1568
+    },
+    {
+      "uid": "Attuned_Executioners_Contract_A",
+      "index": 1569
+    },
+    {
+      "uid": "Attuned_Executioners_Contract_B",
+      "index": 1570
+    },
+    {
+      "uid": "Attuned_Executioners_Contract_C",
+      "index": 1571
+    },
+    {
+      "uid": "Attuned_Executioners_Contract_D",
+      "index": 1572
+    },
+    {
+      "uid": "Attuned_Executioners_Contract_E",
+      "index": 1573
+    },
+    {
+      "uid": "Attuned_Executioners_Contract_F",
+      "index": 1574
+    },
+    {
+      "uid": "Attuned_Expedient_Reinforcement_A",
+      "index": 1575
+    },
+    {
+      "uid": "Attuned_Expedient_Reinforcement_B",
+      "index": 1576
+    },
+    {
+      "uid": "Attuned_Expedient_Reinforcement_C",
+      "index": 1577
+    },
+    {
+      "uid": "Attuned_Expedient_Reinforcement_D",
+      "index": 1578
+    },
+    {
+      "uid": "Attuned_Expedient_Reinforcement_E",
+      "index": 1579
+    },
+    {
+      "uid": "Attuned_Expedient_Reinforcement_F",
+      "index": 1580
+    },
+    {
+      "uid": "Attuned_Experienced_Marksman_A",
+      "index": 1581
+    },
+    {
+      "uid": "Attuned_Experienced_Marksman_B",
+      "index": 1582
+    },
+    {
+      "uid": "Attuned_Experienced_Marksman_C",
+      "index": 1583
+    },
+    {
+      "uid": "Attuned_Experienced_Marksman_D",
+      "index": 1584
+    },
+    {
+      "uid": "Attuned_Experienced_Marksman_E",
+      "index": 1585
+    },
+    {
+      "uid": "Attuned_Experienced_Marksman_F",
+      "index": 1586
+    },
+    {
+      "uid": "Attuned_Exploited_Vulnerability_A",
+      "index": 1587
+    },
+    {
+      "uid": "Attuned_Exploited_Vulnerability_B",
+      "index": 1588
+    },
+    {
+      "uid": "Attuned_Exploited_Vulnerability_C",
+      "index": 1589
+    },
+    {
+      "uid": "Attuned_Exploit_Weakness_A",
+      "index": 1590
+    },
+    {
+      "uid": "Attuned_Exploit_Weakness_B",
+      "index": 1591
+    },
+    {
+      "uid": "Attuned_Exploit_Weakness_c",
+      "index": 1592
+    },
+    {
+      "uid": "Attuned_Exploit_Weakness_D",
+      "index": 1593
+    },
+    {
+      "uid": "Attuned_Explosive_Strike_A",
+      "index": 1594
+    },
+    {
+      "uid": "Attuned_Explosive_Strike_B",
+      "index": 1595
+    },
+    {
+      "uid": "Attuned_Explosive_Strike_C",
+      "index": 1596
+    },
+    {
+      "uid": "Attuned_Extreme_Measures_A",
+      "index": 1597
+    },
+    {
+      "uid": "Attuned_Extreme_Measures_B",
+      "index": 1598
+    },
+    {
+      "uid": "Attuned_Extreme_Measures_C",
+      "index": 1599
+    },
+    {
+      "uid": "Attuned_Extreme_Measures_D",
+      "index": 1600
+    },
+    {
+      "uid": "Attuned_Extreme_Measures_E",
+      "index": 1601
+    },
+    {
+      "uid": "Attuned_Extreme_Measures_F",
+      "index": 1602
+    },
+    {
+      "uid": "Attuned_Far_Strike_A",
+      "index": 1603
+    },
+    {
+      "uid": "Attuned_Far_Strike_B",
+      "index": 1604
+    },
+    {
+      "uid": "Attuned_Far_Strike_C",
+      "index": 1605
+    },
+    {
+      "uid": "Attuned_Focused_Smite_A",
+      "index": 1606
+    },
+    {
+      "uid": "Attuned_Focused_Smite_B",
+      "index": 1607
+    },
+    {
+      "uid": "Attuned_Focused_Smite_C",
+      "index": 1608
+    },
+    {
+      "uid": "Attuned_Focused_Smite_D",
+      "index": 1609
+    },
+    {
+      "uid": "Attuned_Focused_Smite_E",
+      "index": 1610
+    },
+    {
+      "uid": "Attuned_Force_Feedback_A",
+      "index": 1611
+    },
+    {
+      "uid": "Attuned_Force_Feedback_B",
+      "index": 1612
+    },
+    {
+      "uid": "Attuned_Force_Feedback_C",
+      "index": 1613
+    },
+    {
+      "uid": "Attuned_Force_Feedback_D",
+      "index": 1614
+    },
+    {
+      "uid": "Attuned_Force_Feedback_E",
+      "index": 1615
+    },
+    {
+      "uid": "Attuned_Force_Feedback_F",
+      "index": 1616
+    },
+    {
+      "uid": "Attuned_Freebird_A",
+      "index": 1617
+    },
+    {
+      "uid": "Attuned_Freebird_B",
+      "index": 1618
+    },
+    {
+      "uid": "Attuned_Freebird_C",
+      "index": 1619
+    },
+    {
+      "uid": "Attuned_Fury_of_the_Gladiator_A",
+      "index": 1620
+    },
+    {
+      "uid": "Attuned_Fury_of_the_Gladiator_B",
+      "index": 1621
+    },
+    {
+      "uid": "Attuned_Fury_of_the_Gladiator_C",
+      "index": 1622
+    },
+    {
+      "uid": "Attuned_Fury_of_the_Gladiator_D",
+      "index": 1623
+    },
+    {
+      "uid": "Attuned_Fury_of_the_Gladiator_E",
+      "index": 1624
+    },
+    {
+      "uid": "Attuned_Fury_of_the_Gladiator_F",
+      "index": 1625
+    },
+    {
+      "uid": "Attuned_Gaussians_Synchronized_FireControl_A",
+      "index": 1626
+    },
+    {
+      "uid": "Attuned_Gaussians_Synchronized_FireControl_B",
+      "index": 1627
+    },
+    {
+      "uid": "Attuned_Gaussians_Synchronized_FireControl_C",
+      "index": 1628
+    },
+    {
+      "uid": "Attuned_Gaussians_Synchronized_FireControl_D",
+      "index": 1629
+    },
+    {
+      "uid": "Attuned_Gaussians_Synchronized_FireControl_E",
+      "index": 1630
+    },
+    {
+      "uid": "Attuned_Gaussians_Synchronized_FireControl_F",
+      "index": 1631
+    },
+    {
+      "uid": "Attuned_Ghost_Widows_Embrace_A",
+      "index": 1632
+    },
+    {
+      "uid": "Attuned_Ghost_Widows_Embrace_B",
+      "index": 1633
+    },
+    {
+      "uid": "Attuned_Ghost_Widows_Embrace_C",
+      "index": 1634
+    },
+    {
+      "uid": "Attuned_Ghost_Widows_Embrace_D",
+      "index": 1635
+    },
+    {
+      "uid": "Attuned_Ghost_Widows_Embrace_E",
+      "index": 1636
+    },
+    {
+      "uid": "Attuned_Ghost_Widows_Embrace_F",
+      "index": 1637
+    },
+    {
+      "uid": "Attuned_Gift_of_the_Ancients_A",
+      "index": 1638
+    },
+    {
+      "uid": "Attuned_Gift_of_the_Ancients_B",
+      "index": 1639
+    },
+    {
+      "uid": "Attuned_Gift_of_the_Ancients_C",
+      "index": 1640
+    },
+    {
+      "uid": "Attuned_Gift_of_the_Ancients_D",
+      "index": 1641
+    },
+    {
+      "uid": "Attuned_Gift_of_the_Ancients_E",
+      "index": 1642
+    },
+    {
+      "uid": "Attuned_Gift_of_the_Ancients_F",
+      "index": 1643
+    },
+    {
+      "uid": "Attuned_Gladiators_Armor_A",
+      "index": 1644
+    },
+    {
+      "uid": "Attuned_Gladiators_Armor_B",
+      "index": 1645
+    },
+    {
+      "uid": "Attuned_Gladiators_Armor_C",
+      "index": 1646
+    },
+    {
+      "uid": "Attuned_Gladiators_Armor_D",
+      "index": 1647
+    },
+    {
+      "uid": "Attuned_Gladiators_Armor_E",
+      "index": 1648
+    },
+    {
+      "uid": "Attuned_Gladiators_Armor_F",
+      "index": 1649
+    },
+    {
+      "uid": "Attuned_Gladiators_Javelin_A",
+      "index": 1650
+    },
+    {
+      "uid": "Attuned_Gladiators_Javelin_B",
+      "index": 1651
+    },
+    {
+      "uid": "Attuned_Gladiators_Javelin_C",
+      "index": 1652
+    },
+    {
+      "uid": "Attuned_Gladiators_Javelin_D",
+      "index": 1653
+    },
+    {
+      "uid": "Attuned_Gladiators_Javelin_E",
+      "index": 1654
+    },
+    {
+      "uid": "Attuned_Gladiators_Javelin_F",
+      "index": 1655
+    },
+    {
+      "uid": "Attuned_Gladiators_Net_A",
+      "index": 1656
+    },
+    {
+      "uid": "Attuned_Gladiators_Net_B",
+      "index": 1657
+    },
+    {
+      "uid": "Attuned_Gladiators_Net_C",
+      "index": 1658
+    },
+    {
+      "uid": "Attuned_Gladiators_Net_D",
+      "index": 1659
+    },
+    {
+      "uid": "Attuned_Gladiators_Net_E",
+      "index": 1660
+    },
+    {
+      "uid": "Attuned_Gladiators_Net_F",
+      "index": 1661
+    },
+    {
+      "uid": "Attuned_Gladiators_Strike_A",
+      "index": 1662
+    },
+    {
+      "uid": "Attuned_Gladiators_Strike_B",
+      "index": 1663
+    },
+    {
+      "uid": "Attuned_Gladiators_Strike_C",
+      "index": 1664
+    },
+    {
+      "uid": "Attuned_Gladiators_Strike_D",
+      "index": 1665
+    },
+    {
+      "uid": "Attuned_Gladiators_Strike_E",
+      "index": 1666
+    },
+    {
+      "uid": "Attuned_Gladiators_Strike_F",
+      "index": 1667
+    },
+    {
+      "uid": "Attuned_Glimpse_of_the_Abyss_A",
+      "index": 1668
+    },
+    {
+      "uid": "Attuned_Glimpse_of_the_Abyss_B",
+      "index": 1669
+    },
+    {
+      "uid": "Attuned_Glimpse_of_the_Abyss_C",
+      "index": 1670
+    },
+    {
+      "uid": "Attuned_Glimpse_of_the_Abyss_D",
+      "index": 1671
+    },
+    {
+      "uid": "Attuned_Glimpse_of_the_Abyss_E",
+      "index": 1672
+    },
+    {
+      "uid": "Attuned_Glimpse_of_the_Abyss_F",
+      "index": 1673
+    },
+    {
+      "uid": "Attuned_Harmonized_Healing_A",
+      "index": 1674
+    },
+    {
+      "uid": "Attuned_Harmonized_Healing_B",
+      "index": 1675
+    },
+    {
+      "uid": "Attuned_Harmonized_Healing_C",
+      "index": 1676
+    },
+    {
+      "uid": "Attuned_Harmonized_Healing_D",
+      "index": 1677
+    },
+    {
+      "uid": "Attuned_Harmonized_Healing_E",
+      "index": 1678
+    },
+    {
+      "uid": "Attuned_Harmonized_Healing_F",
+      "index": 1679
+    },
+    {
+      "uid": "Attuned_Hibernation_A",
+      "index": 1680
+    },
+    {
+      "uid": "Attuned_Hibernation_B",
+      "index": 1681
+    },
+    {
+      "uid": "Attuned_Hibernation_C",
+      "index": 1682
+    },
+    {
+      "uid": "Attuned_Hibernation_D",
+      "index": 1683
+    },
+    {
+      "uid": "Attuned_Hibernation_E",
+      "index": 1684
+    },
+    {
+      "uid": "Attuned_Horror_A",
+      "index": 1685
+    },
+    {
+      "uid": "Attuned_Horror_B",
+      "index": 1686
+    },
+    {
+      "uid": "Attuned_Horror_C",
+      "index": 1687
+    },
+    {
+      "uid": "Attuned_Horror_D",
+      "index": 1688
+    },
+    {
+      "uid": "Attuned_Horror_E",
+      "index": 1689
+    },
+    {
+      "uid": "Attuned_Hypersonic_A",
+      "index": 1690
+    },
+    {
+      "uid": "Attuned_Hypersonic_B",
+      "index": 1691
+    },
+    {
+      "uid": "Attuned_Hypersonic_C",
+      "index": 1692
+    },
+    {
+      "uid": "Attuned_Hypersonic_D",
+      "index": 1693
+    },
+    {
+      "uid": "Attuned_Ice_Mistrals_Torment_A",
+      "index": 1694
+    },
+    {
+      "uid": "Attuned_Ice_Mistrals_Torment_B",
+      "index": 1695
+    },
+    {
+      "uid": "Attuned_Ice_Mistrals_Torment_C",
+      "index": 1696
+    },
+    {
+      "uid": "Attuned_Ice_Mistrals_Torment_D",
+      "index": 1697
+    },
+    {
+      "uid": "Attuned_Ice_Mistrals_Torment_E",
+      "index": 1698
+    },
+    {
+      "uid": "Attuned_Ice_Mistrals_Torment_F",
+      "index": 1699
+    },
+    {
+      "uid": "Attuned_Impeded_Swiftness_A",
+      "index": 1700
+    },
+    {
+      "uid": "Attuned_Impeded_Swiftness_B",
+      "index": 1701
+    },
+    {
+      "uid": "Attuned_Impeded_Swiftness_C",
+      "index": 1702
+    },
+    {
+      "uid": "Attuned_Impeded_Swiftness_D",
+      "index": 1703
+    },
+    {
+      "uid": "Attuned_Impeded_Swiftness_E",
+      "index": 1704
+    },
+    {
+      "uid": "Attuned_Impeded_Swiftness_F",
+      "index": 1705
+    },
+    {
+      "uid": "Attuned_Impervious_Skin_A",
+      "index": 1706
+    },
+    {
+      "uid": "Attuned_Impervious_Skin_B",
+      "index": 1707
+    },
+    {
+      "uid": "Attuned_Impervious_Skin_C",
+      "index": 1708
+    },
+    {
+      "uid": "Attuned_Impervious_Skin_D",
+      "index": 1709
+    },
+    {
+      "uid": "Attuned_Impervious_Skin_E",
+      "index": 1710
+    },
+    {
+      "uid": "Attuned_Impervium_Armor_A",
+      "index": 1711
+    },
+    {
+      "uid": "Attuned_Impervium_Armor_B",
+      "index": 1712
+    },
+    {
+      "uid": "Attuned_Impervium_Armor_C",
+      "index": 1713
+    },
+    {
+      "uid": "Attuned_Impervium_Armor_D",
+      "index": 1714
+    },
+    {
+      "uid": "Attuned_Impervium_Armor_E",
+      "index": 1715
+    },
+    {
+      "uid": "Attuned_Impervium_Armor_F",
+      "index": 1716
+    },
+    {
+      "uid": "Attuned_Induced_Coma_A",
+      "index": 1717
+    },
+    {
+      "uid": "Attuned_Induced_Coma_B",
+      "index": 1718
+    },
+    {
+      "uid": "Attuned_Induced_Coma_C",
+      "index": 1719
+    },
+    {
+      "uid": "Attuned_Induced_Coma_D",
+      "index": 1720
+    },
+    {
+      "uid": "Attuned_Induced_Coma_E",
+      "index": 1721
+    },
+    {
+      "uid": "Attuned_Induced_Coma_F",
+      "index": 1722
+    },
+    {
+      "uid": "Attuned_Jaunt_A",
+      "index": 1723
+    },
+    {
+      "uid": "Attuned_Jaunt_B",
+      "index": 1724
+    },
+    {
+      "uid": "Attuned_Jaunt_C",
+      "index": 1725
+    },
+    {
+      "uid": "Attuned_Javelin_Volley_A",
+      "index": 1726
+    },
+    {
+      "uid": "Attuned_Javelin_Volley_B",
+      "index": 1727
+    },
+    {
+      "uid": "Attuned_Javelin_Volley_C",
+      "index": 1728
+    },
+    {
+      "uid": "Attuned_Javelin_Volley_D",
+      "index": 1729
+    },
+    {
+      "uid": "Attuned_Javelin_Volley_E",
+      "index": 1730
+    },
+    {
+      "uid": "Attuned_Javelin_Volley_F",
+      "index": 1731
+    },
+    {
+      "uid": "Attuned_Karma_A",
+      "index": 1732
+    },
+    {
+      "uid": "Attuned_Karma_B",
+      "index": 1733
+    },
+    {
+      "uid": "Attuned_Karma_C",
+      "index": 1734
+    },
+    {
+      "uid": "Attuned_Kinetic_Combat_A",
+      "index": 1735
+    },
+    {
+      "uid": "Attuned_Kinetic_Combat_B",
+      "index": 1736
+    },
+    {
+      "uid": "Attuned_Kinetic_Combat_C",
+      "index": 1737
+    },
+    {
+      "uid": "Attuned_Kinetic_Combat_D",
+      "index": 1738
+    },
+    {
+      "uid": "Attuned_Kinetic_Combat_E",
+      "index": 1739
+    },
+    {
+      "uid": "Attuned_Kinetic_Crash_A",
+      "index": 1740
+    },
+    {
+      "uid": "Attuned_Kinetic_Crash_B",
+      "index": 1741
+    },
+    {
+      "uid": "Attuned_Kinetic_Crash_C",
+      "index": 1742
+    },
+    {
+      "uid": "Attuned_Kinetic_Crash_D",
+      "index": 1743
+    },
+    {
+      "uid": "Attuned_Kinetic_Crash_E",
+      "index": 1744
+    },
+    {
+      "uid": "Attuned_Kinetic_Crash_F",
+      "index": 1745
+    },
+    {
+      "uid": "Attuned_Kismet_A",
+      "index": 1746
+    },
+    {
+      "uid": "Attuned_Kismet_B",
+      "index": 1747
+    },
+    {
+      "uid": "Attuned_Kismet_C",
+      "index": 1748
+    },
+    {
+      "uid": "Attuned_Kismet_D",
+      "index": 1749
+    },
+    {
+      "uid": "Attuned_Kismet_E",
+      "index": 1750
+    },
+    {
+      "uid": "Attuned_Launch_A",
+      "index": 1751
+    },
+    {
+      "uid": "Attuned_Launch_B",
+      "index": 1752
+    },
+    {
+      "uid": "Attuned_Launch_C",
+      "index": 1753
+    },
+    {
+      "uid": "Attuned_Launch_D",
+      "index": 1754
+    },
+    {
+      "uid": "Attuned_Lethargic_Repose_A",
+      "index": 1755
+    },
+    {
+      "uid": "Attuned_Lethargic_Repose_B",
+      "index": 1756
+    },
+    {
+      "uid": "Attuned_Lethargic_Repose_C",
+      "index": 1757
+    },
+    {
+      "uid": "Attuned_Lethargic_Repose_D",
+      "index": 1758
+    },
+    {
+      "uid": "Attuned_Lethargic_Repose_E",
+      "index": 1759
+    },
+    {
+      "uid": "Attuned_Lethargic_Repose_F",
+      "index": 1760
+    },
+    {
+      "uid": "Attuned_Lockdown_A",
+      "index": 1761
+    },
+    {
+      "uid": "Attuned_Lockdown_B",
+      "index": 1762
+    },
+    {
+      "uid": "Attuned_Lockdown_C",
+      "index": 1763
+    },
+    {
+      "uid": "Attuned_Lockdown_D",
+      "index": 1764
+    },
+    {
+      "uid": "Attuned_Lockdown_E",
+      "index": 1765
+    },
+    {
+      "uid": "Attuned_Lockdown_F",
+      "index": 1766
+    },
+    {
+      "uid": "Attuned_Luck_of_the_Gambler_A",
+      "index": 1767
+    },
+    {
+      "uid": "Attuned_Luck_of_the_Gambler_B",
+      "index": 1768
+    },
+    {
+      "uid": "Attuned_Luck_of_the_Gambler_C",
+      "index": 1769
+    },
+    {
+      "uid": "Attuned_Luck_of_the_Gambler_D",
+      "index": 1770
+    },
+    {
+      "uid": "Attuned_Luck_of_the_Gambler_E",
+      "index": 1771
+    },
+    {
+      "uid": "Attuned_Luck_of_the_Gambler_F",
+      "index": 1772
+    },
+    {
+      "uid": "Attuned_Maelstroms_Fury_A",
+      "index": 1773
+    },
+    {
+      "uid": "Attuned_Maelstroms_Fury_B",
+      "index": 1774
+    },
+    {
+      "uid": "Attuned_Maelstroms_Fury_C",
+      "index": 1775
+    },
+    {
+      "uid": "Attuned_Maelstroms_Fury_D",
+      "index": 1776
+    },
+    {
+      "uid": "Attuned_Makos_Bite_A",
+      "index": 1777
+    },
+    {
+      "uid": "Attuned_Makos_Bite_B",
+      "index": 1778
+    },
+    {
+      "uid": "Attuned_Makos_Bite_C",
+      "index": 1779
+    },
+    {
+      "uid": "Attuned_Makos_Bite_D",
+      "index": 1780
+    },
+    {
+      "uid": "Attuned_Makos_Bite_E",
+      "index": 1781
+    },
+    {
+      "uid": "Attuned_Makos_Bite_F",
+      "index": 1782
+    },
+    {
+      "uid": "Attuned_Malaises_Illusions_A",
+      "index": 1783
+    },
+    {
+      "uid": "Attuned_Malaises_Illusions_B",
+      "index": 1784
+    },
+    {
+      "uid": "Attuned_Malaises_Illusions_C",
+      "index": 1785
+    },
+    {
+      "uid": "Attuned_Malaises_Illusions_D",
+      "index": 1786
+    },
+    {
+      "uid": "Attuned_Malaises_Illusions_E",
+      "index": 1787
+    },
+    {
+      "uid": "Attuned_Malaises_Illusions_F",
+      "index": 1788
+    },
+    {
+      "uid": "Attuned_Miracle_A",
+      "index": 1789
+    },
+    {
+      "uid": "Attuned_Miracle_B",
+      "index": 1790
+    },
+    {
+      "uid": "Attuned_Miracle_C",
+      "index": 1791
+    },
+    {
+      "uid": "Attuned_Miracle_D",
+      "index": 1792
+    },
+    {
+      "uid": "Attuned_Miracle_E",
+      "index": 1793
+    },
+    {
+      "uid": "Attuned_Miracle_F",
+      "index": 1794
+    },
+    {
+      "uid": "Attuned_Mocking_Beratement_A",
+      "index": 1795
+    },
+    {
+      "uid": "Attuned_Mocking_Beratement_B",
+      "index": 1796
+    },
+    {
+      "uid": "Attuned_Mocking_Beratement_C",
+      "index": 1797
+    },
+    {
+      "uid": "Attuned_Mocking_Beratement_D",
+      "index": 1798
+    },
+    {
+      "uid": "Attuned_Mocking_Beratement_E",
+      "index": 1799
+    },
+    {
+      "uid": "Attuned_Mocking_Beratement_F",
+      "index": 1800
+    },
+    {
+      "uid": "Attuned_Multi_Strike_A",
+      "index": 1801
+    },
+    {
+      "uid": "Attuned_Multi_Strike_B",
+      "index": 1802
+    },
+    {
+      "uid": "Attuned_Multi_Strike_C",
+      "index": 1803
+    },
+    {
+      "uid": "Attuned_Multi_Strike_D",
+      "index": 1804
+    },
+    {
+      "uid": "Attuned_Multi_Strike_E",
+      "index": 1805
+    },
+    {
+      "uid": "Attuned_Multi_Strike_F",
+      "index": 1806
+    },
+    {
+      "uid": "Attuned_Neuronic_Shutdown_A",
+      "index": 1807
+    },
+    {
+      "uid": "Attuned_Neuronic_Shutdown_B",
+      "index": 1808
+    },
+    {
+      "uid": "Attuned_Neuronic_Shutdown_C",
+      "index": 1809
+    },
+    {
+      "uid": "Attuned_Neuronic_Shutdown_D",
+      "index": 1810
+    },
+    {
+      "uid": "Attuned_Neuronic_Shutdown_E",
+      "index": 1811
+    },
+    {
+      "uid": "Attuned_Neuronic_Shutdown_F",
+      "index": 1812
+    },
+    {
+      "uid": "Attuned_Nightmare_A",
+      "index": 1813
+    },
+    {
+      "uid": "Attuned_Nightmare_B",
+      "index": 1814
+    },
+    {
+      "uid": "Attuned_Nightmare_C",
+      "index": 1815
+    },
+    {
+      "uid": "Attuned_Nightmare_D",
+      "index": 1816
+    },
+    {
+      "uid": "Attuned_Nightmare_E",
+      "index": 1817
+    },
+    {
+      "uid": "Attuned_Nightmare_F",
+      "index": 1818
+    },
+    {
+      "uid": "Attuned_Numinas_Convalesence_A",
+      "index": 1819
+    },
+    {
+      "uid": "Attuned_Numinas_Convalesence_B",
+      "index": 1820
+    },
+    {
+      "uid": "Attuned_Numinas_Convalesence_C",
+      "index": 1821
+    },
+    {
+      "uid": "Attuned_Numinas_Convalesence_D",
+      "index": 1822
+    },
+    {
+      "uid": "Attuned_Numinas_Convalesence_E",
+      "index": 1823
+    },
+    {
+      "uid": "Attuned_Numinas_Convalesence_F",
+      "index": 1824
+    },
+    {
+      "uid": "Attuned_Obliteration_A",
+      "index": 1825
+    },
+    {
+      "uid": "Attuned_Obliteration_B",
+      "index": 1826
+    },
+    {
+      "uid": "Attuned_Obliteration_C",
+      "index": 1827
+    },
+    {
+      "uid": "Attuned_Obliteration_D",
+      "index": 1828
+    },
+    {
+      "uid": "Attuned_Obliteration_E",
+      "index": 1829
+    },
+    {
+      "uid": "Attuned_Obliteration_F",
+      "index": 1830
+    },
+    {
+      "uid": "Attuned_Pacing_of_the_Turtle_A",
+      "index": 1831
+    },
+    {
+      "uid": "Attuned_Pacing_of_the_Turtle_B",
+      "index": 1832
+    },
+    {
+      "uid": "Attuned_Pacing_of_the_Turtle_C",
+      "index": 1833
+    },
+    {
+      "uid": "Attuned_Pacing_of_the_Turtle_D",
+      "index": 1834
+    },
+    {
+      "uid": "Attuned_Pacing_of_the_Turtle_E",
+      "index": 1835
+    },
+    {
+      "uid": "Attuned_Pacing_of_the_Turtle_F",
+      "index": 1836
+    },
+    {
+      "uid": "Attuned_Panacea_A",
+      "index": 1837
+    },
+    {
+      "uid": "Attuned_Panacea_B",
+      "index": 1838
+    },
+    {
+      "uid": "Attuned_Panacea_C",
+      "index": 1839
+    },
+    {
+      "uid": "Attuned_Panacea_D",
+      "index": 1840
+    },
+    {
+      "uid": "Attuned_Panacea_E",
+      "index": 1841
+    },
+    {
+      "uid": "Attuned_Panacea_F",
+      "index": 1842
+    },
+    {
+      "uid": "Attuned_Paralytic_A",
+      "index": 1843
+    },
+    {
+      "uid": "Attuned_Paralytic_B",
+      "index": 1844
+    },
+    {
+      "uid": "Attuned_Paralytic_C",
+      "index": 1845
+    },
+    {
+      "uid": "Attuned_Paralytic_D",
+      "index": 1846
+    },
+    {
+      "uid": "Attuned_Paralytic_E",
+      "index": 1847
+    },
+    {
+      "uid": "Attuned_Perfect_Zinger_A",
+      "index": 1848
+    },
+    {
+      "uid": "Attuned_Perfect_Zinger_B",
+      "index": 1849
+    },
+    {
+      "uid": "Attuned_Perfect_Zinger_C",
+      "index": 1850
+    },
+    {
+      "uid": "Attuned_Perfect_Zinger_D",
+      "index": 1851
+    },
+    {
+      "uid": "Attuned_Perfect_Zinger_E",
+      "index": 1852
+    },
+    {
+      "uid": "Attuned_Perfect_Zinger_F",
+      "index": 1853
+    },
+    {
+      "uid": "Attuned_Performance_Shifter_A",
+      "index": 1854
+    },
+    {
+      "uid": "Attuned_Performance_Shifter_B",
+      "index": 1855
+    },
+    {
+      "uid": "Attuned_Performance_Shifter_C",
+      "index": 1856
+    },
+    {
+      "uid": "Attuned_Performance_Shifter_D",
+      "index": 1857
+    },
+    {
+      "uid": "Attuned_Performance_Shifter_E",
+      "index": 1858
+    },
+    {
+      "uid": "Attuned_Performance_Shifter_F",
+      "index": 1859
+    },
+    {
+      "uid": "Attuned_Perplex_A",
+      "index": 1860
+    },
+    {
+      "uid": "Attuned_Perplex_B",
+      "index": 1861
+    },
+    {
+      "uid": "Attuned_Perplex_C",
+      "index": 1862
+    },
+    {
+      "uid": "Attuned_Perplex_D",
+      "index": 1863
+    },
+    {
+      "uid": "Attuned_Perplex_E",
+      "index": 1864
+    },
+    {
+      "uid": "Attuned_Perplex_F",
+      "index": 1865
+    },
+    {
+      "uid": "Attuned_Positrons_Blast_A",
+      "index": 1866
+    },
+    {
+      "uid": "Attuned_Positrons_Blast_B",
+      "index": 1867
+    },
+    {
+      "uid": "Attuned_Positrons_Blast_C",
+      "index": 1868
+    },
+    {
+      "uid": "Attuned_Positrons_Blast_D",
+      "index": 1869
+    },
+    {
+      "uid": "Attuned_Positrons_Blast_E",
+      "index": 1870
+    },
+    {
+      "uid": "Attuned_Positrons_Blast_F",
+      "index": 1871
+    },
+    {
+      "uid": "Attuned_Pounding_Slugfest_A",
+      "index": 1872
+    },
+    {
+      "uid": "Attuned_Pounding_Slugfest_B",
+      "index": 1873
+    },
+    {
+      "uid": "Attuned_Pounding_Slugfest_C",
+      "index": 1874
+    },
+    {
+      "uid": "Attuned_Pounding_Slugfest_D",
+      "index": 1875
+    },
+    {
+      "uid": "Attuned_Power_Transfer_A",
+      "index": 1876
+    },
+    {
+      "uid": "Attuned_Power_Transfer_B",
+      "index": 1877
+    },
+    {
+      "uid": "Attuned_Power_Transfer_C",
+      "index": 1878
+    },
+    {
+      "uid": "Attuned_Power_Transfer_D",
+      "index": 1879
+    },
+    {
+      "uid": "Attuned_Power_Transfer_E",
+      "index": 1880
+    },
+    {
+      "uid": "Attuned_Power_Transfer_F",
+      "index": 1881
+    },
+    {
+      "uid": "Attuned_Preemptive_Optimization_A",
+      "index": 1882
+    },
+    {
+      "uid": "Attuned_Preemptive_Optimization_B",
+      "index": 1883
+    },
+    {
+      "uid": "Attuned_Preemptive_Optimization_C",
+      "index": 1884
+    },
+    {
+      "uid": "Attuned_Preemptive_Optimization_D",
+      "index": 1885
+    },
+    {
+      "uid": "Attuned_Preemptive_Optimization_E",
+      "index": 1886
+    },
+    {
+      "uid": "Attuned_Preemptive_Optimization_F",
+      "index": 1887
+    },
+    {
+      "uid": "Attuned_Preventive_Medicine_A",
+      "index": 1888
+    },
+    {
+      "uid": "Attuned_Preventive_Medicine_B",
+      "index": 1889
+    },
+    {
+      "uid": "Attuned_Preventive_Medicine_C",
+      "index": 1890
+    },
+    {
+      "uid": "Attuned_Preventive_Medicine_D",
+      "index": 1891
+    },
+    {
+      "uid": "Attuned_Preventive_Medicine_E",
+      "index": 1892
+    },
+    {
+      "uid": "Attuned_Preventive_Medicine_F",
+      "index": 1893
+    },
+    {
+      "uid": "Attuned_Pulverizing_Fisticuffs_A",
+      "index": 1894
+    },
+    {
+      "uid": "Attuned_Pulverizing_Fisticuffs_B",
+      "index": 1895
+    },
+    {
+      "uid": "Attuned_Pulverizing_Fisticuffs_C",
+      "index": 1896
+    },
+    {
+      "uid": "Attuned_Quickfoot_A",
+      "index": 1897
+    },
+    {
+      "uid": "Attuned_Quickfoot_B",
+      "index": 1898
+    },
+    {
+      "uid": "Attuned_Quickfoot_C",
+      "index": 1899
+    },
+    {
+      "uid": "Attuned_Razzle_Dazzle_A",
+      "index": 1900
+    },
+    {
+      "uid": "Attuned_Razzle_Dazzle_B",
+      "index": 1901
+    },
+    {
+      "uid": "Attuned_Razzle_Dazzle_C",
+      "index": 1902
+    },
+    {
+      "uid": "Attuned_Razzle_Dazzle_D",
+      "index": 1903
+    },
+    {
+      "uid": "Attuned_Razzle_Dazzle_E",
+      "index": 1904
+    },
+    {
+      "uid": "Attuned_Razzle_Dazzle_F",
+      "index": 1905
+    },
+    {
+      "uid": "Attuned_Reactive_Armor_A",
+      "index": 1906
+    },
+    {
+      "uid": "Attuned_Reactive_Armor_B",
+      "index": 1907
+    },
+    {
+      "uid": "Attuned_Reactive_Armor_C",
+      "index": 1908
+    },
+    {
+      "uid": "Attuned_Reactive_Armor_D",
+      "index": 1909
+    },
+    {
+      "uid": "Attuned_Reactive_Armor_E",
+      "index": 1910
+    },
+    {
+      "uid": "Attuned_Reactive_Armor_F",
+      "index": 1911
+    },
+    {
+      "uid": "Attuned_Reactive_Defenses_A",
+      "index": 1912
+    },
+    {
+      "uid": "Attuned_Reactive_Defenses_B",
+      "index": 1913
+    },
+    {
+      "uid": "Attuned_Reactive_Defenses_C",
+      "index": 1914
+    },
+    {
+      "uid": "Attuned_Reactive_Defenses_D",
+      "index": 1915
+    },
+    {
+      "uid": "Attuned_Reactive_Defenses_E",
+      "index": 1916
+    },
+    {
+      "uid": "Attuned_Reactive_Defenses_F",
+      "index": 1917
+    },
+    {
+      "uid": "Attuned_Rectified_Reticle_A",
+      "index": 1918
+    },
+    {
+      "uid": "Attuned_Rectified_Reticle_B",
+      "index": 1919
+    },
+    {
+      "uid": "Attuned_Rectified_Reticle_C",
+      "index": 1920
+    },
+    {
+      "uid": "Attuned_Red_Fortune_A",
+      "index": 1921
+    },
+    {
+      "uid": "Attuned_Red_Fortune_B",
+      "index": 1922
+    },
+    {
+      "uid": "Attuned_Red_Fortune_C",
+      "index": 1923
+    },
+    {
+      "uid": "Attuned_Red_Fortune_D",
+      "index": 1924
+    },
+    {
+      "uid": "Attuned_Red_Fortune_E",
+      "index": 1925
+    },
+    {
+      "uid": "Attuned_Red_Fortune_F",
+      "index": 1926
+    },
+    {
+      "uid": "Attuned_Regenerative_Tissue_A",
+      "index": 1927
+    },
+    {
+      "uid": "Attuned_Regenerative_Tissue_B",
+      "index": 1928
+    },
+    {
+      "uid": "Attuned_Regenerative_Tissue_C",
+      "index": 1929
+    },
+    {
+      "uid": "Attuned_Regenerative_Tissue_D",
+      "index": 1930
+    },
+    {
+      "uid": "Attuned_Regenerative_Tissue_E",
+      "index": 1931
+    },
+    {
+      "uid": "Attuned_Rooting_Grasp_A",
+      "index": 1932
+    },
+    {
+      "uid": "Attuned_Rooting_Grasp_B",
+      "index": 1933
+    },
+    {
+      "uid": "Attuned_Rooting_Grasp_C",
+      "index": 1934
+    },
+    {
+      "uid": "Attuned_Rooting_Grasp_D",
+      "index": 1935
+    },
+    {
+      "uid": "Attuned_Rooting_Grasp_E",
+      "index": 1936
+    },
+    {
+      "uid": "Attuned_Rope_A_Dope_A",
+      "index": 1937
+    },
+    {
+      "uid": "Attuned_Rope_A_Dope_B",
+      "index": 1938
+    },
+    {
+      "uid": "Attuned_Rope_A_Dope_C",
+      "index": 1939
+    },
+    {
+      "uid": "Attuned_Rope_A_Dope_D",
+      "index": 1940
+    },
+    {
+      "uid": "Attuned_Rope_A_Dope_E",
+      "index": 1941
+    },
+    {
+      "uid": "Attuned_Rope_A_Dope_F",
+      "index": 1942
+    },
+    {
+      "uid": "Attuned_Ruin_A",
+      "index": 1943
+    },
+    {
+      "uid": "Attuned_Ruin_B",
+      "index": 1944
+    },
+    {
+      "uid": "Attuned_Ruin_C",
+      "index": 1945
+    },
+    {
+      "uid": "Attuned_Ruin_D",
+      "index": 1946
+    },
+    {
+      "uid": "Attuned_Ruin_E",
+      "index": 1947
+    },
+    {
+      "uid": "Attuned_Salvo_A",
+      "index": 1948
+    },
+    {
+      "uid": "Attuned_Salvo_B",
+      "index": 1949
+    },
+    {
+      "uid": "Attuned_Salvo_C",
+      "index": 1950
+    },
+    {
+      "uid": "Attuned_Sciroccos_Dervish_A",
+      "index": 1951
+    },
+    {
+      "uid": "Attuned_Sciroccos_Dervish_B",
+      "index": 1952
+    },
+    {
+      "uid": "Attuned_Sciroccos_Dervish_C",
+      "index": 1953
+    },
+    {
+      "uid": "Attuned_Sciroccos_Dervish_D",
+      "index": 1954
+    },
+    {
+      "uid": "Attuned_Sciroccos_Dervish_E",
+      "index": 1955
+    },
+    {
+      "uid": "Attuned_Sciroccos_Dervish_F",
+      "index": 1956
+    },
+    {
+      "uid": "Attuned_Serendipity_A",
+      "index": 1957
+    },
+    {
+      "uid": "Attuned_Serendipity_B",
+      "index": 1958
+    },
+    {
+      "uid": "Attuned_Serendipity_C",
+      "index": 1959
+    },
+    {
+      "uid": "Attuned_Serendipity_D",
+      "index": 1960
+    },
+    {
+      "uid": "Attuned_Serendipity_E",
+      "index": 1961
+    },
+    {
+      "uid": "Attuned_Serendipity_F",
+      "index": 1962
+    },
+    {
+      "uid": "Attuned_Shield_Breaker_A",
+      "index": 1963
+    },
+    {
+      "uid": "Attuned_Shield_Breaker_B",
+      "index": 1964
+    },
+    {
+      "uid": "Attuned_Shield_Breaker_C",
+      "index": 1965
+    },
+    {
+      "uid": "Attuned_Shield_Breaker_D",
+      "index": 1966
+    },
+    {
+      "uid": "Attuned_Shield_Breaker_E",
+      "index": 1967
+    },
+    {
+      "uid": "Attuned_Shield_Breaker_F",
+      "index": 1968
+    },
+    {
+      "uid": "Attuned_Shield_Wall_A",
+      "index": 1969
+    },
+    {
+      "uid": "Attuned_Shield_Wall_B",
+      "index": 1970
+    },
+    {
+      "uid": "Attuned_Shield_Wall_C",
+      "index": 1971
+    },
+    {
+      "uid": "Attuned_Shield_Wall_D",
+      "index": 1972
+    },
+    {
+      "uid": "Attuned_Shield_Wall_E",
+      "index": 1973
+    },
+    {
+      "uid": "Attuned_Shield_Wall_F",
+      "index": 1974
+    },
+    {
+      "uid": "Attuned_Siphon_Insight_A",
+      "index": 1975
+    },
+    {
+      "uid": "Attuned_Siphon_Insight_B",
+      "index": 1976
+    },
+    {
+      "uid": "Attuned_Siphon_Insight_C",
+      "index": 1977
+    },
+    {
+      "uid": "Attuned_Siphon_Insight_D",
+      "index": 1978
+    },
+    {
+      "uid": "Attuned_Siphon_Insight_E",
+      "index": 1979
+    },
+    {
+      "uid": "Attuned_Siphon_Insight_F",
+      "index": 1980
+    },
+    {
+      "uid": "Attuned_Smashing_Haymaker_A",
+      "index": 1981
+    },
+    {
+      "uid": "Attuned_Smashing_Haymaker_B",
+      "index": 1982
+    },
+    {
+      "uid": "Attuned_Smashing_Haymaker_C",
+      "index": 1983
+    },
+    {
+      "uid": "Attuned_Smashing_Haymaker_D",
+      "index": 1984
+    },
+    {
+      "uid": "Attuned_Soaring_A",
+      "index": 1985
+    },
+    {
+      "uid": "Attuned_Soaring_B",
+      "index": 1986
+    },
+    {
+      "uid": "Attuned_Soaring_C",
+      "index": 1987
+    },
+    {
+      "uid": "Attuned_Sovereign_Right_A",
+      "index": 1988
+    },
+    {
+      "uid": "Attuned_Sovereign_Right_B",
+      "index": 1989
+    },
+    {
+      "uid": "Attuned_Sovereign_Right_C",
+      "index": 1990
+    },
+    {
+      "uid": "Attuned_Sovereign_Right_D",
+      "index": 1991
+    },
+    {
+      "uid": "Attuned_Sovereign_Right_E",
+      "index": 1992
+    },
+    {
+      "uid": "Attuned_Sovereign_Right_F",
+      "index": 1993
+    },
+    {
+      "uid": "Attuned_Springfoot_A",
+      "index": 1994
+    },
+    {
+      "uid": "Attuned_Springfoot_B",
+      "index": 1995
+    },
+    {
+      "uid": "Attuned_Springfoot_C",
+      "index": 1996
+    },
+    {
+      "uid": "Attuned_Stagger_A",
+      "index": 1997
+    },
+    {
+      "uid": "Attuned_Stagger_B",
+      "index": 1998
+    },
+    {
+      "uid": "Attuned_Stagger_C",
+      "index": 1999
+    },
+    {
+      "uid": "Attuned_Stagger_D",
+      "index": 2000
+    },
+    {
+      "uid": "Attuned_Stagger_E",
+      "index": 2001
+    },
+    {
+      "uid": "Attuned_Steadfast_Protection_A",
+      "index": 2002
+    },
+    {
+      "uid": "Attuned_Steadfast_Protection_B",
+      "index": 2003
+    },
+    {
+      "uid": "Attuned_Steadfast_Protection_C",
+      "index": 2004
+    },
+    {
+      "uid": "Attuned_Sting_of_the_Manticore_A",
+      "index": 2005
+    },
+    {
+      "uid": "Attuned_Sting_of_the_Manticore_B",
+      "index": 2006
+    },
+    {
+      "uid": "Attuned_Sting_of_the_Manticore_C",
+      "index": 2007
+    },
+    {
+      "uid": "Attuned_Sting_of_the_Manticore_D",
+      "index": 2008
+    },
+    {
+      "uid": "Attuned_Sting_of_the_Manticore_E",
+      "index": 2009
+    },
+    {
+      "uid": "Attuned_Sting_of_the_Manticore_F",
+      "index": 2010
+    },
+    {
+      "uid": "Attuned_Stupefy_A",
+      "index": 2011
+    },
+    {
+      "uid": "Attuned_Stupefy_B",
+      "index": 2012
+    },
+    {
+      "uid": "Attuned_Stupefy_C",
+      "index": 2013
+    },
+    {
+      "uid": "Attuned_Stupefy_D",
+      "index": 2014
+    },
+    {
+      "uid": "Attuned_Stupefy_E",
+      "index": 2015
+    },
+    {
+      "uid": "Attuned_Stupefy_F",
+      "index": 2016
+    },
+    {
+      "uid": "Attuned_Sudden_Acceleration_A",
+      "index": 2017
+    },
+    {
+      "uid": "Attuned_Sudden_Acceleration_B",
+      "index": 2018
+    },
+    {
+      "uid": "Attuned_Sudden_Acceleration_C",
+      "index": 2019
+    },
+    {
+      "uid": "Attuned_Sudden_Acceleration_D",
+      "index": 2020
+    },
+    {
+      "uid": "Attuned_Sudden_Acceleration_E",
+      "index": 2021
+    },
+    {
+      "uid": "Attuned_Sudden_Acceleration_F",
+      "index": 2022
+    },
+    {
+      "uid": "Attuned_Synapses_Shock_A",
+      "index": 2023
+    },
+    {
+      "uid": "Attuned_Synapses_Shock_B",
+      "index": 2024
+    },
+    {
+      "uid": "Attuned_Synapses_Shock_C",
+      "index": 2025
+    },
+    {
+      "uid": "Attuned_Synapses_Shock_D",
+      "index": 2026
+    },
+    {
+      "uid": "Attuned_Synapses_Shock_E",
+      "index": 2027
+    },
+    {
+      "uid": "Attuned_Synapses_Shock_F",
+      "index": 2028
+    },
+    {
+      "uid": "Attuned_Tempered_Readiness_A",
+      "index": 2029
+    },
+    {
+      "uid": "Attuned_Tempered_Readiness_B",
+      "index": 2030
+    },
+    {
+      "uid": "Attuned_Tempered_Readiness_C",
+      "index": 2031
+    },
+    {
+      "uid": "Attuned_Tempered_Readiness_D",
+      "index": 2032
+    },
+    {
+      "uid": "Attuned_Tempered_Readiness_E",
+      "index": 2033
+    },
+    {
+      "uid": "Attuned_Tempered_Readiness_F",
+      "index": 2034
+    },
+    {
+      "uid": "Attuned_Tempest_A",
+      "index": 2035
+    },
+    {
+      "uid": "Attuned_Tempest_B",
+      "index": 2036
+    },
+    {
+      "uid": "Attuned_Tempest_C",
+      "index": 2037
+    },
+    {
+      "uid": "Attuned_Tempest_D",
+      "index": 2038
+    },
+    {
+      "uid": "Attuned_Theft_of_Essence_A",
+      "index": 2039
+    },
+    {
+      "uid": "Attuned_Theft_of_Essence_B",
+      "index": 2040
+    },
+    {
+      "uid": "Attuned_Theft_of_Essence_C",
+      "index": 2041
+    },
+    {
+      "uid": "Attuned_Theft_of_Essence_D",
+      "index": 2042
+    },
+    {
+      "uid": "Attuned_Theft_of_Essence_E",
+      "index": 2043
+    },
+    {
+      "uid": "Attuned_Theft_of_Essence_F",
+      "index": 2044
+    },
+    {
+      "uid": "Attuned_Thrust_A",
+      "index": 2045
+    },
+    {
+      "uid": "Attuned_Thrust_B",
+      "index": 2046
+    },
+    {
+      "uid": "Attuned_Thrust_C",
+      "index": 2047
+    },
+    {
+      "uid": "Attuned_Thrust_D",
+      "index": 2048
+    },
+    {
+      "uid": "Attuned_Thunderstrike_A",
+      "index": 2049
+    },
+    {
+      "uid": "Attuned_Thunderstrike_B",
+      "index": 2050
+    },
+    {
+      "uid": "Attuned_Thunderstrike_C",
+      "index": 2051
+    },
+    {
+      "uid": "Attuned_Thunderstrike_D",
+      "index": 2052
+    },
+    {
+      "uid": "Attuned_Thunderstrike_E",
+      "index": 2053
+    },
+    {
+      "uid": "Attuned_Thunderstrike_F",
+      "index": 2054
+    },
+    {
+      "uid": "Attuned_TimeSpace_Manipulation_A",
+      "index": 2055
+    },
+    {
+      "uid": "Attuned_TimeSpace_Manipulation_B",
+      "index": 2056
+    },
+    {
+      "uid": "Attuned_TimeSpace_Manipulation_C",
+      "index": 2057
+    },
+    {
+      "uid": "Attuned_Titanium_Coating_A",
+      "index": 2058
+    },
+    {
+      "uid": "Attuned_Titanium_Coating_B",
+      "index": 2059
+    },
+    {
+      "uid": "Attuned_Titanium_Coating_C",
+      "index": 2060
+    },
+    {
+      "uid": "Attuned_Titanium_Coating_D",
+      "index": 2061
+    },
+    {
+      "uid": "Attuned_Titanium_Coating_E",
+      "index": 2062
+    },
+    {
+      "uid": "Attuned_Titanium_Coating_F",
+      "index": 2063
+    },
+    {
+      "uid": "Attuned_Touch_of_Death_A",
+      "index": 2064
+    },
+    {
+      "uid": "Attuned_Touch_of_Death_B",
+      "index": 2065
+    },
+    {
+      "uid": "Attuned_Touch_of_Death_C",
+      "index": 2066
+    },
+    {
+      "uid": "Attuned_Touch_of_Death_D",
+      "index": 2067
+    },
+    {
+      "uid": "Attuned_Touch_of_Death_E",
+      "index": 2068
+    },
+    {
+      "uid": "Attuned_Touch_of_Death_F",
+      "index": 2069
+    },
+    {
+      "uid": "Attuned_Touch_of_Lady_Grey_A",
+      "index": 2070
+    },
+    {
+      "uid": "Attuned_Touch_of_Lady_Grey_B",
+      "index": 2071
+    },
+    {
+      "uid": "Attuned_Touch_of_Lady_Grey_C",
+      "index": 2072
+    },
+    {
+      "uid": "Attuned_Touch_of_Lady_Grey_D",
+      "index": 2073
+    },
+    {
+      "uid": "Attuned_Touch_of_Lady_Grey_E",
+      "index": 2074
+    },
+    {
+      "uid": "Attuned_Touch_of_Lady_Grey_F",
+      "index": 2075
+    },
+    {
+      "uid": "Attuned_Touch_of_the_Nictus_A",
+      "index": 2076
+    },
+    {
+      "uid": "Attuned_Touch_of_the_Nictus_B",
+      "index": 2077
+    },
+    {
+      "uid": "Attuned_Touch_of_the_Nictus_C",
+      "index": 2078
+    },
+    {
+      "uid": "Attuned_Touch_of_the_Nictus_D",
+      "index": 2079
+    },
+    {
+      "uid": "Attuned_Touch_of_the_Nictus_E",
+      "index": 2080
+    },
+    {
+      "uid": "Attuned_Touch_of_the_Nictus_F",
+      "index": 2081
+    },
+    {
+      "uid": "Attuned_Trap_of_the_Hunter_A",
+      "index": 2082
+    },
+    {
+      "uid": "Attuned_Trap_of_the_Hunter_B",
+      "index": 2083
+    },
+    {
+      "uid": "Attuned_Trap_of_the_Hunter_C",
+      "index": 2084
+    },
+    {
+      "uid": "Attuned_Trap_of_the_Hunter_D",
+      "index": 2085
+    },
+    {
+      "uid": "Attuned_Trap_of_the_Hunter_E",
+      "index": 2086
+    },
+    {
+      "uid": "Attuned_Trap_of_the_Hunter_F",
+      "index": 2087
+    },
+    {
+      "uid": "Attuned_Triage_A",
+      "index": 2088
+    },
+    {
+      "uid": "Attuned_Triage_B",
+      "index": 2089
+    },
+    {
+      "uid": "Attuned_Triage_C",
+      "index": 2090
+    },
+    {
+      "uid": "Attuned_Triage_D",
+      "index": 2091
+    },
+    {
+      "uid": "Attuned_Triumphant_Insult_A",
+      "index": 2092
+    },
+    {
+      "uid": "Attuned_Triumphant_Insult_B",
+      "index": 2093
+    },
+    {
+      "uid": "Attuned_Triumphant_Insult_C",
+      "index": 2094
+    },
+    {
+      "uid": "Attuned_Unbounded_Leap_A",
+      "index": 2095
+    },
+    {
+      "uid": "Attuned_Unbounded_Leap_B",
+      "index": 2096
+    },
+    {
+      "uid": "Attuned_Unbounded_Leap_C",
+      "index": 2097
+    },
+    {
+      "uid": "Attuned_Unbreakable_Guard_A",
+      "index": 2098
+    },
+    {
+      "uid": "Attuned_Unbreakable_Guard_B",
+      "index": 2099
+    },
+    {
+      "uid": "Attuned_Unbreakable_Guard_C",
+      "index": 2100
+    },
+    {
+      "uid": "Attuned_Unbreakable_Guard_D",
+      "index": 2101
+    },
+    {
+      "uid": "Attuned_Unbreakable_Guard_E",
+      "index": 2102
+    },
+    {
+      "uid": "Attuned_Unbreakable_Guard_F",
+      "index": 2103
+    },
+    {
+      "uid": "Attuned_Undermined_Defenses_A",
+      "index": 2104
+    },
+    {
+      "uid": "Attuned_Undermined_Defenses_B",
+      "index": 2105
+    },
+    {
+      "uid": "Attuned_Undermined_Defenses_C",
+      "index": 2106
+    },
+    {
+      "uid": "Attuned_Undermined_Defenses_D",
+      "index": 2107
+    },
+    {
+      "uid": "Attuned_Undermined_Defenses_E",
+      "index": 2108
+    },
+    {
+      "uid": "Attuned_Undermined_Defenses_F",
+      "index": 2109
+    },
+    {
+      "uid": "Attuned_Unquestioning_Loyalty_A",
+      "index": 2110
+    },
+    {
+      "uid": "Attuned_Unquestioning_Loyalty_B",
+      "index": 2111
+    },
+    {
+      "uid": "Attuned_Unquestioning_Loyalty_C",
+      "index": 2112
+    },
+    {
+      "uid": "Attuned_Unquestioning_Loyalty_D",
+      "index": 2113
+    },
+    {
+      "uid": "Attuned_Unspeakable_Terror_A",
+      "index": 2114
+    },
+    {
+      "uid": "Attuned_Unspeakable_Terror_B",
+      "index": 2115
+    },
+    {
+      "uid": "Attuned_Unspeakable_Terror_C",
+      "index": 2116
+    },
+    {
+      "uid": "Attuned_Unspeakable_Terror_D",
+      "index": 2117
+    },
+    {
+      "uid": "Attuned_Unspeakable_Terror_E",
+      "index": 2118
+    },
+    {
+      "uid": "Attuned_Unspeakable_Terror_F",
+      "index": 2119
+    },
+    {
+      "uid": "Attuned_Volley_Fire_A",
+      "index": 2120
+    },
+    {
+      "uid": "Attuned_Volley_Fire_B",
+      "index": 2121
+    },
+    {
+      "uid": "Attuned_Volley_Fire_C",
+      "index": 2122
+    },
+    {
+      "uid": "Attuned_Volley_of_Velocity_A",
+      "index": 2123
+    },
+    {
+      "uid": "Attuned_Volley_of_Velocity_B",
+      "index": 2124
+    },
+    {
+      "uid": "Attuned_Volley_of_Velocity_C",
+      "index": 2125
+    },
+    {
+      "uid": "Attuned_Warp_A",
+      "index": 2126
+    },
+    {
+      "uid": "Attuned_Warp_B",
+      "index": 2127
+    },
+    {
+      "uid": "Attuned_Warp_C",
+      "index": 2128
+    },
+    {
+      "uid": "Attuned_Warp_D",
+      "index": 2129
+    },
+    {
+      "uid": "Attuned_Winters_Gift_A",
+      "index": 2130
+    },
+    {
+      "uid": "Attuned_Winters_Gift_B",
+      "index": 2131
+    },
+    {
+      "uid": "Attuned_Winters_Gift_C",
+      "index": 2132
+    },
+    {
+      "uid": "Crafted_Artillery_A",
+      "index": 2133
+    },
+    {
+      "uid": "Crafted_Artillery_B",
+      "index": 2134
+    },
+    {
+      "uid": "Crafted_Artillery_C",
+      "index": 2135
+    },
+    {
+      "uid": "Crafted_Artillery_D",
+      "index": 2136
+    },
+    {
+      "uid": "Crafted_Artillery_E",
+      "index": 2137
+    },
+    {
+      "uid": "Crafted_Artillery_F",
+      "index": 2138
+    },
+    {
+      "uid": "Superior_Attuned_Absolute_Amazement_A",
+      "index": 2139
+    },
+    {
+      "uid": "Superior_Attuned_Absolute_Amazement_B",
+      "index": 2140
+    },
+    {
+      "uid": "Superior_Attuned_Absolute_Amazement_C",
+      "index": 2141
+    },
+    {
+      "uid": "Superior_Attuned_Absolute_Amazement_D",
+      "index": 2142
+    },
+    {
+      "uid": "Superior_Attuned_Absolute_Amazement_E",
+      "index": 2143
+    },
+    {
+      "uid": "Superior_Attuned_Absolute_Amazement_F",
+      "index": 2144
+    },
+    {
+      "uid": "Superior_Attuned_Apocalypse_A",
+      "index": 2145
+    },
+    {
+      "uid": "Superior_Attuned_Apocalypse_B",
+      "index": 2146
+    },
+    {
+      "uid": "Superior_Attuned_Apocalypse_C",
+      "index": 2147
+    },
+    {
+      "uid": "Superior_Attuned_Apocalypse_D",
+      "index": 2148
+    },
+    {
+      "uid": "Superior_Attuned_Apocalypse_E",
+      "index": 2149
+    },
+    {
+      "uid": "Superior_Attuned_Apocalypse_F",
+      "index": 2150
+    },
+    {
+      "uid": "Superior_Attuned_Armageddon_A",
+      "index": 2151
+    },
+    {
+      "uid": "Superior_Attuned_Armageddon_B",
+      "index": 2152
+    },
+    {
+      "uid": "Superior_Attuned_Armageddon_C",
+      "index": 2153
+    },
+    {
+      "uid": "Superior_Attuned_Armageddon_D",
+      "index": 2154
+    },
+    {
+      "uid": "Superior_Attuned_Armageddon_E",
+      "index": 2155
+    },
+    {
+      "uid": "Superior_Attuned_Armageddon_F",
+      "index": 2156
+    },
+    {
+      "uid": "Superior_Attuned_Coercive_Persuasion_A",
+      "index": 2157
+    },
+    {
+      "uid": "Superior_Attuned_Coercive_Persuasion_B",
+      "index": 2158
+    },
+    {
+      "uid": "Superior_Attuned_Coercive_Persuasion_C",
+      "index": 2159
+    },
+    {
+      "uid": "Superior_Attuned_Coercive_Persuasion_D",
+      "index": 2160
+    },
+    {
+      "uid": "Superior_Attuned_Coercive_Persuasion_E",
+      "index": 2161
+    },
+    {
+      "uid": "Superior_Attuned_Coercive_Persuasion_F",
+      "index": 2162
+    },
+    {
+      "uid": "Superior_Attuned_Fortunata_Hypnosis_A",
+      "index": 2163
+    },
+    {
+      "uid": "Superior_Attuned_Fortunata_Hypnosis_B",
+      "index": 2164
+    },
+    {
+      "uid": "Superior_Attuned_Fortunata_Hypnosis_C",
+      "index": 2165
+    },
+    {
+      "uid": "Superior_Attuned_Fortunata_Hypnosis_D",
+      "index": 2166
+    },
+    {
+      "uid": "Superior_Attuned_Fortunata_Hypnosis_E",
+      "index": 2167
+    },
+    {
+      "uid": "Superior_Attuned_Fortunata_Hypnosis_F",
+      "index": 2168
+    },
+    {
+      "uid": "Superior_Attuned_Gravitational_Anchor_A",
+      "index": 2169
+    },
+    {
+      "uid": "Superior_Attuned_Gravitational_Anchor_B",
+      "index": 2170
+    },
+    {
+      "uid": "Superior_Attuned_Gravitational_Anchor_C",
+      "index": 2171
+    },
+    {
+      "uid": "Superior_Attuned_Gravitational_Anchor_D",
+      "index": 2172
+    },
+    {
+      "uid": "Superior_Attuned_Gravitational_Anchor_E",
+      "index": 2173
+    },
+    {
+      "uid": "Superior_Attuned_Gravitational_Anchor_F",
+      "index": 2174
+    },
+    {
+      "uid": "Superior_Attuned_Hecatomb_A",
+      "index": 2175
+    },
+    {
+      "uid": "Superior_Attuned_Hecatomb_B",
+      "index": 2176
+    },
+    {
+      "uid": "Superior_Attuned_Hecatomb_C",
+      "index": 2177
+    },
+    {
+      "uid": "Superior_Attuned_Hecatomb_D",
+      "index": 2178
+    },
+    {
+      "uid": "Superior_Attuned_Hecatomb_E",
+      "index": 2179
+    },
+    {
+      "uid": "Superior_Attuned_Hecatomb_F",
+      "index": 2180
+    },
+    {
+      "uid": "Superior_Attuned_Ragnarok_A",
+      "index": 2181
+    },
+    {
+      "uid": "Superior_Attuned_Ragnarok_B",
+      "index": 2182
+    },
+    {
+      "uid": "Superior_Attuned_Ragnarok_C",
+      "index": 2183
+    },
+    {
+      "uid": "Superior_Attuned_Ragnarok_D",
+      "index": 2184
+    },
+    {
+      "uid": "Superior_Attuned_Ragnarok_E",
+      "index": 2185
+    },
+    {
+      "uid": "Superior_Attuned_Ragnarok_F",
+      "index": 2186
+    },
+    {
+      "uid": "Superior_Attuned_Soulbound_Allegiance_A",
+      "index": 2187
+    },
+    {
+      "uid": "Superior_Attuned_Soulbound_Allegiance_B",
+      "index": 2188
+    },
+    {
+      "uid": "Superior_Attuned_Soulbound_Allegiance_C",
+      "index": 2189
+    },
+    {
+      "uid": "Superior_Attuned_Soulbound_Allegiance_D",
+      "index": 2190
+    },
+    {
+      "uid": "Superior_Attuned_Soulbound_Allegiance_E",
+      "index": 2191
+    },
+    {
+      "uid": "Superior_Attuned_Soulbound_Allegiance_F",
+      "index": 2192
+    },
+    {
+      "uid": "Superior_Attuned_Unbreakable_Constraint_A",
+      "index": 2193
+    },
+    {
+      "uid": "Superior_Attuned_Unbreakable_Constraint_B",
+      "index": 2194
+    },
+    {
+      "uid": "Superior_Attuned_Unbreakable_Constraint_C",
+      "index": 2195
+    },
+    {
+      "uid": "Superior_Attuned_Unbreakable_Constraint_D",
+      "index": 2196
+    },
+    {
+      "uid": "Superior_Attuned_Unbreakable_Constraint_E",
+      "index": 2197
+    },
+    {
+      "uid": "Superior_Attuned_Unbreakable_Constraint_F",
+      "index": 2198
+    },
+    {
+      "uid": "Synthetic_Hamidon_Accuracy_Mez",
+      "index": 2199
+    },
+    {
+      "uid": "Synthetic_Hamidon_Buff_Endurance_Discount",
+      "index": 2200
+    },
+    {
+      "uid": "Synthetic_Hamidon_Buff_Recharge",
+      "index": 2201
+    },
+    {
+      "uid": "Synthetic_Hamidon_Damage_Accuracy",
+      "index": 2202
+    },
+    {
+      "uid": "Synthetic_Hamidon_Damage_Mez",
+      "index": 2203
+    },
+    {
+      "uid": "Synthetic_Hamidon_Damage_Range",
+      "index": 2204
+    },
+    {
+      "uid": "Synthetic_Hamidon_DeBuff_Accuracy",
+      "index": 2205
+    },
+    {
+      "uid": "Synthetic_Hamidon_DeBuff_Endurance_Discount",
+      "index": 2206
+    },
+    {
+      "uid": "Synthetic_Hamidon_Heal_Endurance_Discount",
+      "index": 2207
+    },
+    {
+      "uid": "Synthetic_Hamidon_Res_Damage_Endurance_Discount",
+      "index": 2208
+    },
+    {
+      "uid": "Synthetic_Hamidon_Travel_Endurance_Discount",
+      "index": 2209
+    },
+    {
+      "uid": "Yins_Magic_Accuracy",
+      "index": 2210
+    },
+    {
+      "uid": "Yins_Mutation_Damage",
+      "index": 2211
+    },
+    {
+      "uid": "Yins_Natural_Damage",
+      "index": 2212
+    },
+    {
+      "uid": "Yins_Science_Recharge",
+      "index": 2213
+    },
+    {
+      "uid": "Yins_Technology_Endurance_Discount",
+      "index": 2214
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MidsReborn.Packager.MainWindow"
+        Title="Mids Reborn Packager" Width="970" Height="760"
+        MinWidth="790" MinHeight="620" Background="#071421"
+        FontFamily="Inter, Segoe UI" Foreground="#E8F3FC">
+  <Window.Styles>
+    <Style Selector="TextBlock.heading">
+      <Setter Property="FontSize" Value="24" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Foreground" Value="#F2F8FD" />
+    </Style>
+    <Style Selector="TextBlock.subtitle">
+      <Setter Property="FontSize" Value="13" />
+      <Setter Property="Foreground" Value="#A9C3D6" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
+    <Style Selector="TextBlock.section">
+      <Setter Property="FontSize" Value="14" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Margin" Value="0,12,0,7" />
+    </Style>
+    <Style Selector="Button.nav">
+      <Setter Property="HorizontalContentAlignment" Value="Left" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="Padding" Value="15,11" />
+      <Setter Property="Foreground" Value="#BBD3E5" />
+    </Style>
+    <Style Selector="Button.nav.active">
+      <Setter Property="Background" Value="#174C72" />
+      <Setter Property="Foreground" Value="White" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+    </Style>
+    <Style Selector="Button.primary">
+      <Setter Property="Background" Value="#2580B8" />
+      <Setter Property="BorderBrush" Value="#2580B8" />
+      <Setter Property="Foreground" Value="White" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+    </Style>
+    <Style Selector="Border.panel">
+      <Setter Property="Background" Value="#102639" />
+      <Setter Property="BorderBrush" Value="#2A4A62" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="8" />
+      <Setter Property="Padding" Value="14" />
+    </Style>
+    <Style Selector="TextBlock.status">
+      <Setter Property="Foreground" Value="#BCE1F8" />
+      <Setter Property="TextWrapping" Value="Wrap" />
+    </Style>
+  </Window.Styles>
+  <Grid RowDefinitions="50,*">
+    <Border Grid.Row="0" Background="#10283E" BorderBrush="#29465E" BorderThickness="0,0,0,1" Padding="17,0">
+      <Grid ColumnDefinitions="Auto,*,Auto" VerticalAlignment="Center">
+        <Border Grid.Column="0" Width="27" Height="27" CornerRadius="6" Background="#1B729F" Margin="0,0,11,0">
+          <TextBlock Text="M" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+        </Border>
+        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+          <TextBlock Text="Mids Reborn Packager" FontWeight="SemiBold" />
+          <TextBlock Text="Release workspace" Foreground="#A8C4D9" />
+        </StackPanel>
+        <TextBlock Grid.Column="2" Text="LOCAL FILES ONLY · NO UPLOAD ACCESS" Foreground="#A8C4D9" FontSize="11" />
+      </Grid>
+    </Border>
+    <Grid Grid.Row="1" ColumnDefinitions="190,*">
+      <Border Grid.Column="0" Background="#0B1B2B" BorderBrush="#29445B" BorderThickness="0,0,1,0" Padding="10,21">
+        <StackPanel Spacing="5">
+          <TextBlock Text="RELEASE WORKFLOW" FontSize="11" FontWeight="Bold" Foreground="#84A8C1" Margin="9,0,0,8" />
+          <Button x:Name="PackagesNav" Classes="nav active" Content="1   Packages" Click="ShowPackages" />
+          <Button x:Name="ManifestNav" Classes="nav" Content="2   Manifest" Click="ShowManifest" />
+          <Button x:Name="InstallationNav" Classes="nav" Content="Installer / ZIP" Click="ShowInstallation" />
+          <Button x:Name="KeyNav" Classes="nav" Content="⚿   Signing key" Click="ShowKey" />
+          <Border BorderBrush="#29445B" BorderThickness="0,1,0,0" Margin="9,23,9,8" />
+          <TextBlock Text="Detected application" Foreground="#8FAEC4" FontSize="12" Margin="9,0,0,0" />
+          <TextBlock x:Name="SidebarVersion" Text="Reading Version.props…" FontWeight="SemiBold" Margin="9,0,0,9" />
+          <TextBlock Text="GitHub uploads and site publication are manual." TextWrapping="Wrap" Foreground="#8FAEC4" FontSize="12" Margin="9,8,9,0" />
+        </StackPanel>
+      </Border>
+      <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
+        <Grid Margin="28,23,30,27">
+          <StackPanel x:Name="PackagesPage" Spacing="9">
+            <TextBlock Text="STEP 1 OF 2" Foreground="#68BCE9" FontSize="11" FontWeight="Bold" />
+            <TextBlock Text="Create update packages" Classes="heading" />
+            <TextBlock Text="Each selected component becomes a separate complete .mru file. No signing key or GitHub access is needed for this step." Classes="subtitle" Margin="0,0,0,10" />
+            <TextBlock Text="Components" Classes="section" />
+            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto">
+              <Border Grid.Row="0" Grid.Column="0" Classes="panel" Margin="0,0,5,8">
+                <StackPanel><CheckBox x:Name="ApplicationCheck" Content="Mids Reborn application" IsChecked="True" Checked="ApplicationSelectionChanged" Unchecked="ApplicationSelectionChanged" /><TextBlock x:Name="ApplicationVersion" Text="Reading version…" Classes="subtitle" Margin="25,3,0,0" /></StackPanel>
+              </Border>
+              <Border Grid.Row="0" Grid.Column="1" Classes="panel" Margin="5,0,0,8">
+                <StackPanel><CheckBox x:Name="HomecomingCheck" Content="Homecoming game data" IsChecked="True" /><TextBlock x:Name="HomecomingVersion" Text="Checking release bundle…" Classes="subtitle" Margin="25,3,0,0" /></StackPanel>
+              </Border>
+              <Border Grid.Row="1" Grid.Column="0" Classes="panel" Margin="0,0,5,0">
+                <StackPanel><CheckBox x:Name="RebirthCheck" Content="Rebirth game data" IsEnabled="False" /><TextBlock x:Name="RebirthVersion" Text="No release bundle available" Classes="subtitle" Margin="25,3,0,0" /></StackPanel>
+              </Border>
+              <Border Grid.Row="1" Grid.Column="1" Classes="panel" Margin="5,0,0,0">
+                <StackPanel><CheckBox x:Name="ThunderSpyCheck" Content="ThunderSpy game data" IsEnabled="False" /><TextBlock x:Name="ThunderSpyVersion" Text="No release bundle available" Classes="subtitle" Margin="25,3,0,0" /></StackPanel>
+              </Border>
+            </Grid>
+            <TextBlock Text="Source folders" Classes="section" />
+            <TextBlock Text="Solution folder" Classes="subtitle" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="RepositoryBox" Grid.Column="0" Watermark="Choose solution folder" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseRepository" /></Grid>
+            <TextBlock Text="Release provider bundles" Classes="subtitle" Margin="0,6,0,0" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="ProvidersBox" Grid.Column="0" Watermark="ProviderDatabases folder" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseProviders" /></Grid>
+            <TextBlock Text="Output" Classes="section" />
+            <TextBlock Text="Release tag" Classes="subtitle" />
+            <TextBox x:Name="ReleaseTagBox" Watermark="Application tag from Version.props, or provider release tag" />
+            <TextBlock Text="New or empty output folder" Classes="subtitle" Margin="0,6,0,0" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="OutputBox" Grid.Column="0" Watermark="Choose output folder" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseOutput" /></Grid>
+            <StackPanel Orientation="Horizontal" Spacing="9" Margin="0,15,0,0">
+              <Button x:Name="CreatePackagesButton" Classes="primary" Content="Create packages" Click="CreatePackages" />
+              <Button Content="Continue to manifest →" Click="ShowManifest" />
+            </StackPanel>
+            <Border Classes="panel" Margin="0,11,0,0"><StackPanel Spacing="7"><TextBlock x:Name="PackageStatus" Classes="status" Text="Ready to create local packages." /><TextBlock x:Name="PackageFiles" TextWrapping="Wrap" Foreground="#A9C3D6" /></StackPanel></Border>
+          </StackPanel>
+          <StackPanel x:Name="ManifestPage" IsVisible="False" Spacing="9">
+            <TextBlock Text="STEP 2 OF 2" Foreground="#68BCE9" FontSize="11" FontWeight="Bold" />
+            <TextBlock Text="Finalize update manifest" Classes="heading" />
+            <TextBlock Text="Upload the .mru files manually. The packager creates the signed manifest locally; it does not contact GitHub or publish to the update site." Classes="subtitle" Margin="0,0,0,10" />
+            <TextBlock Text="Package folder" Classes="section" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="PackageFolderBox" Grid.Column="0" Watermark="Folder containing the .mru files" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowsePackageFolder" /></Grid>
+            <TextBlock Text="Manifest history" Classes="section" />
+            <RadioButton x:Name="FirstManifestRadio" GroupName="ManifestHistory" Content="First public 4.0 manifest" IsChecked="True" Checked="ManifestHistoryChanged" />
+            <RadioButton x:Name="ExistingManifestRadio" GroupName="ManifestHistory" Content="Update an existing signed manifest" Checked="ManifestHistoryChanged" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="PreviousManifestBox" Grid.Column="0" Watermark="Previous update_manifest.json" IsEnabled="False" /><Button x:Name="BrowsePreviousButton" Grid.Column="1" Content="Browse…" IsEnabled="False" Margin="8,0,0,0" Click="BrowsePreviousManifest" /></Grid>
+            <TextBlock Text="Download location" Classes="section" />
+            <TextBlock Text="Public GitHub release asset folder URL" Classes="subtitle" />
+            <TextBox x:Name="DownloadBaseBox" Watermark="https://github.com/OWNER/REPO/releases/download/TAG/" />
+            <TextBlock Text="The URL is included in the manifest. Confirm the published links manually before uploading the manifest. No GitHub login or API access is used." Classes="subtitle" Margin="0,0,0,4" />
+            <TextBlock x:Name="SelectedKeyText" Text="Signing key: select a trusted private key in Signing key." Classes="subtitle" />
+            <StackPanel Orientation="Horizontal" Spacing="9" Margin="0,16,0,0">
+              <Button x:Name="CreateManifestButton" Classes="primary" Content="Create signed manifest" Click="CreateManifest" />
+              <Button Content="Signing key →" Click="ShowKey" />
+            </StackPanel>
+            <Border Classes="panel" Margin="0,11,0,0"><TextBlock x:Name="ManifestStatus" Classes="status" Text="The manifest is generated offline. Manual publication is the final step." /></Border>
+          </StackPanel>
+          <StackPanel x:Name="InstallationPage" IsVisible="False" Spacing="9">
+            <TextBlock Text="LOCAL INSTALLATION FILES" Foreground="#68BCE9" FontSize="11" FontWeight="Bold" />
+            <TextBlock Text="Prepare installer and ZIP files" Classes="heading" />
+            <TextBlock Text="The release layout is assembled from the verified .mru packages. The ZIP contains exactly that layout. Nothing is uploaded." Classes="subtitle" Margin="0,0,0,10" />
+            <TextBlock Text="Installation type" Classes="section" />
+            <RadioButton x:Name="ReleaseInstallationRadio" GroupName="InstallationMode" Content="Release files for Advanced Installer and ZIP" IsChecked="True" Checked="InstallationModeChanged" />
+            <RadioButton x:Name="DevelopmentInstallationRadio" GroupName="InstallationMode" Content="Isolated development test installation" Checked="InstallationModeChanged" />
+            <TextBlock x:Name="InstallationModeHint" Classes="subtitle" Text="The release files use the same application bytes as the selected .mru package." />
+            <TextBlock Text="Mids source folder" Classes="section" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="InstallationRepositoryBox" Grid.Column="0" Watermark="Choose the Mids solution folder" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseInstallationRepository" /></Grid>
+            <StackPanel x:Name="ReleasePackageInputs" Spacing="6">
+              <TextBlock Text="Verified .mru package folder" Classes="section" />
+              <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="InstallationPackageFolderBox" Grid.Column="0" Watermark="Folder containing the application .mru" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseInstallationPackages" /></Grid>
+              <TextBlock Text="Create the application package on Packages first. Initial providers require their own .mru files in this folder." Classes="subtitle" />
+            </StackPanel>
+            <StackPanel x:Name="DevelopmentProviderInputs" IsVisible="False" Spacing="6">
+              <TextBlock Text="Development provider bundle folder" Classes="section" />
+              <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="InstallationProvidersBox" Grid.Column="0" Watermark="ProviderDatabases folder" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseInstallationProviders" /></Grid>
+              <TextBlock Text="This mode publishes a Debug app and accepts development provider bundles. It creates no ZIP." Classes="subtitle" />
+            </StackPanel>
+            <TextBlock Text="Providers included at first launch" Classes="section" />
+            <StackPanel Orientation="Horizontal" Spacing="20">
+              <CheckBox x:Name="InstallationHomecomingCheck" Content="Homecoming" />
+              <CheckBox x:Name="InstallationRebirthCheck" Content="Rebirth" />
+              <CheckBox x:Name="InstallationThunderSpyCheck" Content="ThunderSpy" />
+            </StackPanel>
+            <TextBlock Text="Select none for an app-only installation. An installer that offers provider choices must set install-state for the chosen folders." Classes="subtitle" />
+            <TextBlock Text="New or empty output folder" Classes="section" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="InstallationOutputBox" Grid.Column="0" Watermark="Choose a new output folder" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseInstallationOutput" /></Grid>
+            <Button x:Name="CreateInstallationButton" Classes="primary" Content="Create installer layout and ZIP" HorizontalAlignment="Left" Margin="0,12,0,0" Click="CreateInstallation" />
+            <Border Classes="panel" Margin="0,11,0,0"><TextBlock x:Name="InstallationStatus" Classes="status" Text="Create application packages first, then prepare local installation files." /></Border>
+          </StackPanel>
+          <StackPanel x:Name="KeyPage" IsVisible="False" Spacing="9">
+            <TextBlock Text="MAINTAINER SETUP" Foreground="#68BCE9" FontSize="11" FontWeight="Bold" />
+            <TextBlock Text="Update signing key" Classes="heading" />
+            <TextBlock Text="The private key signs the manifest. Mids and Updater contain only the matching public key. Provider databases are not signed." Classes="subtitle" Margin="0,0,0,10" />
+            <Border Classes="panel"><StackPanel Spacing="4"><TextBlock Text="Currently trusted by this build" FontWeight="SemiBold" /><TextBlock x:Name="TrustedKeyText" TextWrapping="Wrap" Classes="subtitle" /></StackPanel></Border>
+            <TextBlock Text="Use an existing private key" Classes="section" />
+            <TextBlock Text="Encrypted PEM file" Classes="subtitle" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="PrivateKeyBox" Grid.Column="0" Watermark="Choose private key" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowsePrivateKey" /></Grid>
+            <TextBlock Text="Passphrase" Classes="subtitle" Margin="0,5,0,0" />
+            <TextBox x:Name="PrivatePasswordBox" PasswordChar="●" Watermark="Only needed for an encrypted key" />
+            <StackPanel Orientation="Horizontal" Spacing="9" Margin="0,7,0,0">
+              <Button Content="Check key" Click="InspectKey" />
+              <Button x:Name="RegisterKeyButton" Content="Register public key in Mids source" Click="RegisterKey" />
+            </StackPanel>
+            <TextBlock x:Name="KeyStatus" Classes="status" Text="Select a private key to check it or register its public half in the Mids source." />
+            <TextBlock Text="Create a dedicated update key" Classes="section" Margin="0,20,0,7" />
+            <TextBlock Text="Save encrypted private key in the ignored .release-keys folder or another local folder" Classes="subtitle" />
+            <Grid ColumnDefinitions="*,Auto"><TextBox x:Name="NewPrivateKeyBox" Grid.Column="0" Watermark="Choose a new .pem file" /><Button Grid.Column="1" Content="Browse…" Margin="8,0,0,0" Click="BrowseNewPrivateKey" /></Grid>
+            <Grid ColumnDefinitions="*,*" Margin="0,7,0,0">
+              <StackPanel Grid.Column="0" Margin="0,0,5,0" Spacing="5"><TextBlock Text="Passphrase" Classes="subtitle" /><TextBox x:Name="NewPasswordBox" PasswordChar="●" /></StackPanel>
+              <StackPanel Grid.Column="1" Margin="5,0,0,0" Spacing="5"><TextBlock Text="Confirm passphrase" Classes="subtitle" /><TextBox x:Name="ConfirmPasswordBox" PasswordChar="●" /></StackPanel>
+            </Grid>
+            <Button x:Name="GenerateKeyButton" Classes="primary" Content="Generate encrypted key" HorizontalAlignment="Left" Margin="0,10,0,0" Click="GenerateKey" />
+            <Border Classes="panel" Margin="0,11,0,0"><TextBlock x:Name="GenerationStatus" Classes="status" Text="Generating a key registers its public half in the shared Mids source. Rebuild Mids and Updater, then restart Packager before signing." /></Border>
+          </StackPanel>
+        </Grid>
+      </ScrollViewer>
+    </Grid>
+  </Grid>
+</Window>

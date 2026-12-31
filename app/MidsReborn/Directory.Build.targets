@@ -1,0 +1,41 @@
+<Project>
+  <Target Name="AssembleVisualStudioInstallation" AfterTargets="Build"
+          Condition="'$(Platform)' == 'x64' and ('$(Configuration)' == 'Debug' or '$(Configuration)' == 'Release') and '$(DesignTimeBuild)' != 'true' and '$(AssembleVisualStudioInstallation)' != 'false'">
+    <PropertyGroup>
+      <_VisualStudioInstallRoot>$([System.IO.Path]::GetFullPath('$(TargetDir)..'))</_VisualStudioInstallRoot>
+      <_ExpectedVisualStudioInstallRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\bin\x64\$(Configuration)\$(TargetFramework)'))</_ExpectedVisualStudioInstallRoot>
+      <_VisualStudioPublishRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\artifacts\vs-publish\$(Configuration)'))</_VisualStudioPublishRoot>
+      <_LauncherPublishDir>$(_VisualStudioPublishRoot)\launcher\</_LauncherPublishDir>
+      <_UpdaterPublishDir>$(_VisualStudioPublishRoot)\updater\</_UpdaterPublishDir>
+    </PropertyGroup>
+    <Error Condition="'$(_VisualStudioInstallRoot)' != '$(_ExpectedVisualStudioInstallRoot)'"
+           Text="Visual Studio install root must be $(_ExpectedVisualStudioInstallRoot)." />
+    <Error Condition="Exists('$(_VisualStudioInstallRoot)\.updates\pending.json')"
+           Text="A pending update must be recovered through MidsLauncher.exe before F5." />
+    <MSBuild Projects="$(MSBuildProjectDirectory)\..\..\updater\MidsReborn.Launcher\MidsReborn.Launcher.csproj"
+             Targets="Restore;Publish"
+             Properties="Configuration=$(Configuration);RuntimeIdentifier=win-x64;SelfContained=false;PublishSingleFile=true;PublishDir=$(_LauncherPublishDir)" />
+    <MSBuild Projects="$(MSBuildProjectDirectory)\..\..\updater\Updater\Updater.csproj"
+             Targets="Restore;Publish"
+             Properties="Configuration=$(Configuration);RuntimeIdentifier=win-x64;SelfContained=false;PublishSingleFile=true;PublishDir=$(_UpdaterPublishDir)" />
+    <Copy SourceFiles="$(_LauncherPublishDir)MidsLauncher.exe"
+          DestinationFiles="$(_VisualStudioInstallRoot)\MidsLauncher.exe" />
+    <Copy SourceFiles="$(_UpdaterPublishDir)Updater.exe"
+          DestinationFiles="$(_VisualStudioInstallRoot)\Updater.exe" />
+    <Exec Command="dotnet run --project &quot;$(MSBuildProjectDirectory)\..\..\maintainer-tools\MidsReborn.InstallTools\MidsReborn.InstallTools.csproj&quot; -c $(Configuration) -- sync-vs-install &quot;$(_VisualStudioInstallRoot)&quot; &quot;$(MSBuildProjectDirectory)\..\..\ProviderDatabases&quot;" />
+  </Target>
+  <Target Name="CleanVisualStudioInstallation" AfterTargets="Clean"
+          Condition="'$(Platform)' == 'x64' and ('$(Configuration)' == 'Debug' or '$(Configuration)' == 'Release') and '$(DesignTimeBuild)' != 'true' and '$(AssembleVisualStudioInstallation)' != 'false'">
+    <PropertyGroup>
+      <_VisualStudioInstallRoot>$([System.IO.Path]::GetFullPath('$(TargetDir)..'))</_VisualStudioInstallRoot>
+      <_ExpectedVisualStudioInstallRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\bin\x64\$(Configuration)\$(TargetFramework)'))</_ExpectedVisualStudioInstallRoot>
+      <_VisualStudioPublishRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\artifacts\vs-publish\$(Configuration)'))</_VisualStudioPublishRoot>
+    </PropertyGroup>
+    <Error Condition="'$(_VisualStudioInstallRoot)' != '$(_ExpectedVisualStudioInstallRoot)'"
+           Text="Visual Studio install root must be $(_ExpectedVisualStudioInstallRoot)." />
+    <Error Condition="Exists('$(_VisualStudioInstallRoot)\.updates\pending.json')"
+           Text="A pending update must be recovered through MidsLauncher.exe before Clean." />
+    <RemoveDir Directories="$(_VisualStudioInstallRoot)\current;$(_VisualStudioInstallRoot)\providers;$(_VisualStudioInstallRoot)\.updates;$(_VisualStudioInstallRoot)\.history;$(_VisualStudioInstallRoot)\.vs-homecoming-staging;$(_VisualStudioInstallRoot)\.vs-homecoming-previous;$(_VisualStudioPublishRoot)" />
+    <Delete Files="$(_VisualStudioInstallRoot)\MidsLauncher.exe;$(_VisualStudioInstallRoot)\Updater.exe;$(_VisualStudioInstallRoot)\install-state.json;$(_VisualStudioInstallRoot)\.update.lock" />
+  </Target>
+</Project>

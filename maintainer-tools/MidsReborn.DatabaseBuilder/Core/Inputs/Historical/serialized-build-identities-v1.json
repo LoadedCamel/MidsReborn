@@ -1,0 +1,29 @@
+{
+  "contractVersion": 1,
+  "fixtures": [
+    {
+      "provider": "Homecoming",
+      "format": "MBD",
+      "applicationVersion": "3.7.5.21",
+      "databaseVersion": "2024.8.865",
+      "kind": "Power",
+      "referenceType": "Uid",
+      "legacyUid": "Blaster_Support.Tactical_Arrow.Gymnastics",
+      "expectedTargetKey": "power:Blaster_Support.Tactical_Arrow.Quickness",
+      "sourceFileSha256": "e5611eeaf4701adee9cb57762cf4db8ab5b6ce7008611c7aedb2e968a775fc03",
+      "evidence": "Supplied MBD saved Gymnastics at level 24. The historical displayed meaning was Gymnastics, not the current same-UID Oil Slick Arrow."
+    },
+    {
+      "provider": "Homecoming",
+      "format": "MBD",
+      "applicationVersion": "3.7.5.21",
+      "databaseVersion": "2024.8.865",
+      "kind": "Power",
+      "referenceType": "Uid",
+      "legacyUid": "Blaster_Support.Tactical_Arrow.Oil_Slick_Arrow",
+      "expectedTargetKey": "power:Blaster_Support.Tactical_Arrow.Gymnastics",
+      "sourceFileSha256": "e5611eeaf4701adee9cb57762cf4db8ab5b6ce7008611c7aedb2e968a775fc03",
+      "evidence": "Supplied MBD saved Oil Slick Arrow at level 30. The historical displayed meaning was Oil Slick Arrow, not the current same-UID power."
+    }
+  ]
+}

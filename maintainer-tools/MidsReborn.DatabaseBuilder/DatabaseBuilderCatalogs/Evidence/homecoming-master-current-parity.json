@@ -1,0 +1,676 @@
+{
+    "schemaVersion":  1,
+    "provider":  "homecoming",
+    "masterCommit":  "2912aabbfb7ca178534b756a6e19f9400b1210b3",
+    "masterI12Sha256":  "859d4692a19828ca7e04002f158e5f78bf98a4744e20f1b3799b7284fac49552",
+    "omniSourceRevision":  "20260703_0118",
+    "catalogRevision":  3,
+    "summary":  {
+                    "masterEntries":  82,
+                    "matchedExact":  79,
+                    "missingCatalog":  0,
+                    "sourceTargetAbsent":  3,
+                    "currentAdditionsRequiringEvidence":  0
+                },
+    "masterParity":  [
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Born_In_Battle",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Born_In_Battle",
+                             "catalogEntryId":  "catalog:homecoming:accolade:born-in-battle",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Crey_CBX-9_Pistol",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Crey_CBX-9_Pistol",
+                             "catalogEntryId":  "catalog:homecoming:accolade:crey-cbx-9-pistol",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Demonic_Aura",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Demonic_Aura",
+                             "catalogEntryId":  "catalog:homecoming:accolade:demonic-aura",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Eye_of_the_Magus",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Eye_of_the_Magus",
+                             "catalogEntryId":  "catalog:homecoming:accolade:eye-of-the-magus",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Force_of_Nature",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Force_of_Nature",
+                             "catalogEntryId":  "catalog:homecoming:accolade:force-of-nature",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve",
+                             "catalogEntryId":  "catalog:homecoming:accolade:freedom-phalanx-reserve",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones",
+                             "catalogEntryId":  "catalog:homecoming:accolade:geas-of-the-kind-ones",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.High_Pain_Threshold",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.High_Pain_Threshold",
+                             "catalogEntryId":  "catalog:homecoming:accolade:high-pain-threshold",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Invader",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Invader",
+                             "catalogEntryId":  "catalog:homecoming:accolade:invader",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Mark_and_Recall",
+                             "status":  "source_target_absent",
+                             "currentTargetKey":  "",
+                             "catalogEntryId":  "",
+                             "reason":  "The historical exact target is absent from current Omni; a provider rename, replacement, or retirement requires review."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Marshall",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Marshall",
+                             "catalogEntryId":  "catalog:homecoming:accolade:marshall",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Megalomaniac",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Megalomaniac",
+                             "catalogEntryId":  "catalog:homecoming:accolade:megalomaniac",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Portable_Workbench",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Portable_Workbench",
+                             "catalogEntryId":  "catalog:homecoming:accolade:portable-workbench",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Portal_Jockey",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Portal_Jockey",
+                             "catalogEntryId":  "catalog:homecoming:accolade:portal-jockey",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.RIWE_Accolade_Power",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.RIWE_Accolade_Power",
+                             "catalogEntryId":  "catalog:homecoming:accolade:riwe-accolade-power",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Sheer_Willpower",
+                             "status":  "source_target_absent",
+                             "currentTargetKey":  "",
+                             "catalogEntryId":  "",
+                             "reason":  "The historical exact target is absent from current Omni; a provider rename, replacement, or retirement requires review."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Stolen_Immobilizer_Ray",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Stolen_Immobilizer_Ray",
+                             "catalogEntryId":  "catalog:homecoming:accolade:stolen-immobilizer-ray",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Task_Force_Commander",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Task_Force_Commander",
+                             "catalogEntryId":  "catalog:homecoming:accolade:task-force-commander",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.The_Atlas_Medallion",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.The_Atlas_Medallion",
+                             "catalogEntryId":  "catalog:homecoming:accolade:the-atlas-medallion",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "accolade",
+                             "masterTargetKey":  "power:Temporary_Powers.Accolades.Vanguard_Medal",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Accolades.Vanguard_Medal",
+                             "catalogEntryId":  "catalog:homecoming:accolade:vanguard-medal",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Day_Job_Powers.Combat_Shield",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Day_Job_Powers.Combat_Shield",
+                             "catalogEntryId":  "catalog:homecoming:temporary:combat-shield",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Alt_Defense_Amplifier_1_hour",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Alt_Defense_Amplifier_1_hour",
+                             "catalogEntryId":  "catalog:homecoming:temporary:alt-defense-amplifier-1-hour",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour",
+                             "catalogEntryId":  "catalog:homecoming:temporary:alt-offense-amplifier-1-hour",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour",
+                             "catalogEntryId":  "catalog:homecoming:temporary:alt-survival-amplifier-1-hour",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Anger_Monument",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Anger_Monument",
+                             "catalogEntryId":  "catalog:homecoming:temporary:anger-monument",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield",
+                             "catalogEntryId":  "catalog:homecoming:temporary:arachnos-power-shield",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Confusion_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Confusion_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:confusion-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Cryonite_Armor",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Cryonite_Armor",
+                             "catalogEntryId":  "catalog:homecoming:temporary:cryonite-armor",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience",
+                             "catalogEntryId":  "catalog:homecoming:temporary:crystal-of-resilience",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Fear_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Fear_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:fear-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Fire_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Fire_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:fire-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Grant_Invisibility",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Grant_Invisibility",
+                             "catalogEntryId":  "catalog:homecoming:temporary:grant-invisibility",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower",
+                             "catalogEntryId":  "catalog:homecoming:temporary:grheroalignmentpower",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRRogueAlignmentPower",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRRogueAlignmentPower",
+                             "catalogEntryId":  "catalog:homecoming:temporary:grroguealignmentpower",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRVigilanteAlignmentPower",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRVigilanteAlignmentPower",
+                             "catalogEntryId":  "catalog:homecoming:temporary:grvigilantealignmentpower",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRVillainAlignmentPower",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.GRVillainAlignmentPower",
+                             "catalogEntryId":  "catalog:homecoming:temporary:grvillainalignmentpower",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental",
+                             "catalogEntryId":  "catalog:homecoming:temporary:heart-of-a-storm-elemental",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed",
+                             "catalogEntryId":  "catalog:homecoming:temporary:increase-attack-speed",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed",
+                             "catalogEntryId":  "catalog:homecoming:temporary:increase-flight-speed",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed",
+                             "catalogEntryId":  "catalog:homecoming:temporary:increase-jump-speed",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Perception",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Perception",
+                             "catalogEntryId":  "catalog:homecoming:temporary:increase-perception",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Run_Speed",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Increase_Run_Speed",
+                             "catalogEntryId":  "catalog:homecoming:temporary:increase-run-speed",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Knockback_Increase",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Knockback_Increase",
+                             "catalogEntryId":  "catalog:homecoming:temporary:knockback-increase",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Knockback_Protection",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Knockback_Protection",
+                             "catalogEntryId":  "catalog:homecoming:temporary:knockback-protection",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Lethal_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Lethal_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:lethal-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-flight-pack",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-increase-endurance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-increase-health",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-increase-movement-speed",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-increase-regeneration",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-low-g-pack",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield",
+                             "catalogEntryId":  "catalog:homecoming:temporary:mayhem-store-kinetic-shield",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Sleep_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Sleep_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:sleep-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Slow_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Slow_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:slow-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Smashing_Resistance",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Smashing_Resistance",
+                             "catalogEntryId":  "catalog:homecoming:temporary:smashing-resistance",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.The_Perfect_Eye",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.The_Perfect_Eye",
+                             "catalogEntryId":  "catalog:homecoming:temporary:the-perfect-eye",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.The_True_Furnace",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.The_True_Furnace",
+                             "catalogEntryId":  "catalog:homecoming:temporary:the-true-furnace",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Warburg_Biological",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Warburg_Biological",
+                             "catalogEntryId":  "catalog:homecoming:temporary:warburg-biological",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Wedding_Band",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Wedding_Band",
+                             "catalogEntryId":  "catalog:homecoming:temporary:wedding-band",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "temporary",
+                             "masterTargetKey":  "power:Temporary_Powers.Temporary_Powers.Wedding_Band_FB",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Temporary_Powers.Temporary_Powers.Wedding_Band_FB",
+                             "catalogEntryId":  "catalog:homecoming:temporary:wedding-band-fb",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Alt_Cheetah_Travel_Power",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Alt_Cheetah_Travel_Power",
+                             "catalogEntryId":  "catalog:homecoming:prestige:alt-cheetah-travel-power",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Alt_Coyote_Travel_Power",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Alt_Coyote_Travel_Power",
+                             "catalogEntryId":  "catalog:homecoming:prestige:alt-coyote-travel-power",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Alt_Hover_Board",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Alt_Hover_Board",
+                             "catalogEntryId":  "catalog:homecoming:prestige:alt-hover-board",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Alt_Magic_Carpet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Alt_Magic_Carpet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:alt-magic-carpet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Alt_Panther_Travel_Power",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Alt_Panther_Travel_Power",
+                             "catalogEntryId":  "catalog:homecoming:prestige:alt-panther-travel-power",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Alt_Void_Skiff",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Alt_Void_Skiff",
+                             "catalogEntryId":  "catalog:homecoming:prestige:alt-void-skiff",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Prestige_Atletic_Run",
+                             "status":  "source_target_absent",
+                             "currentTargetKey":  "",
+                             "catalogEntryId":  "",
+                             "reason":  "The historical exact target is absent from current Omni; a provider rename, replacement, or retirement requires review."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Prestige_Beast_Run",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Prestige_Beast_Run",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-beast-run",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_BestBuy_Sprintp",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_BestBuy_Sprintp",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-bestbuy-sprintp",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_BlueWisp_Pet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_BlueWisp_Pet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-bluewisp-pet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_DVD_Glidep",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_DVD_Glidep",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-dvd-glidep",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_EB_Sprintp",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_EB_Sprintp",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-eb-sprintp",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_Gamestop_Sprintp",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_Gamestop_Sprintp",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-gamestop-sprintp",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_generic_Sprintp",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_generic_Sprintp",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-generic-sprintp",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_Jump_Pack_Temp",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_Jump_Pack_Temp",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-jump-pack-temp",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Prestige_Ninja_Run",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Prestige_Ninja_Run",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-ninja-run",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_PowerDrone_Pet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_PowerDrone_Pet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-powerdrone-pet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_PowerOscillator_Pet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_PowerOscillator_Pet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-poweroscillator-pet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_RedWisp_Pet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_RedWisp_Pet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-redwisp-pet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_ShieldDrone_Pet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_ShieldDrone_Pet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-shielddrone-pet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.prestige_ShieldOscillator_Pet",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.prestige_ShieldOscillator_Pet",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-shieldoscillator-pet",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         },
+                         {
+                             "group":  "prestige",
+                             "masterTargetKey":  "power:Inherent.Inherent.Prestige_Steam_Jump",
+                             "status":  "matched_exact",
+                             "currentTargetKey":  "power:Inherent.Inherent.Prestige_Steam_Jump",
+                             "catalogEntryId":  "catalog:homecoming:prestige:prestige-steam-jump",
+                             "reason":  "Exact master target exists in the current Omni export and provider catalog."
+                         }
+                     ],
+    "currentAdditions":  [
+
+                         ]
+}

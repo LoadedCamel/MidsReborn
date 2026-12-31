@@ -1,0 +1,370 @@
+schema_version: 3
+provider: rebirth
+catalog_revision: 2
+automatic_roots:
+  pool_powersets: []
+  inherent_powers: []
+review:
+  status: draft
+  reviewed_source_revision: ''
+  reviewed_by: ''
+  reviewed_at_utc: ''
+  notes: Provider catalog awaits evidence-backed review.
+entries:
+- id: catalog:rebirth:reviewed:event-cop
+  target_key: power:Inherent.Inherent.Event_Cop
+  expected_source_hash: 0f8c9af4b51dadb72e3733bf35d13ecaeed7fb128ae0005aa24d66fdfe584d4f
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_cop.json"
+    revision: "0f8c9af4b51dadb72e3733bf35d13ecaeed7fb128ae0005aa24d66fdfe584d4f"
+    locator: power:Inherent.Inherent.Event_Cop
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-coralax
+  target_key: power:Inherent.Inherent.Event_Coralax
+  expected_source_hash: c00f8a95a2454fd8e3fd90d5dd85e35d8f2cd4f2788425e0f1243e750272de9a
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_coralax.json"
+    revision: "c00f8a95a2454fd8e3fd90d5dd85e35d8f2cd4f2788425e0f1243e750272de9a"
+    locator: power:Inherent.Inherent.Event_Coralax
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-freakshow-boss
+  target_key: power:Inherent.Inherent.Event_Freakshow_Boss
+  expected_source_hash: da8dfea76ebaf0fb48d8fc3dea5f897c1a25a6fe3ddf3d762635b4aa5e29673d
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_freakshow_boss.json"
+    revision: "da8dfea76ebaf0fb48d8fc3dea5f897c1a25a6fe3ddf3d762635b4aa5e29673d"
+    locator: power:Inherent.Inherent.Event_Freakshow_Boss
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-ghoul
+  target_key: power:Inherent.Inherent.Event_Ghoul
+  expected_source_hash: b759b3758022419111569a33bc1ca0c24c3b6b2ee314df9c9d6a94950960d367
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_ghoul.json"
+    revision: "b759b3758022419111569a33bc1ca0c24c3b6b2ee314df9c9d6a94950960d367"
+    locator: power:Inherent.Inherent.Event_Ghoul
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-goldbricker
+  target_key: power:Inherent.Inherent.Event_Goldbricker
+  expected_source_hash: c0c6eeb5f81e1f2539edd6be496a87f209cbc5b5a22d1c29ecedb8edbabf1cf8
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_goldbricker.json"
+    revision: "c0c6eeb5f81e1f2539edd6be496a87f209cbc5b5a22d1c29ecedb8edbabf1cf8"
+    locator: power:Inherent.Inherent.Event_Goldbricker
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-harlequin
+  target_key: power:Inherent.Inherent.Event_Harlequin
+  expected_source_hash: a8f8c82c6351bbc7f43374db80590ad67ac5615ebe4a9de11404b1383e8fe921
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_harlequin.json"
+    revision: "a8f8c82c6351bbc7f43374db80590ad67ac5615ebe4a9de11404b1383e8fe921"
+    locator: power:Inherent.Inherent.Event_Harlequin
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-koa
+  target_key: power:Inherent.Inherent.Event_KoA
+  expected_source_hash: dfe5a973d54bf0b65c70dac2c35d690f1081d5c69e6c418771ebb7f02b9788f4
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_koa.json"
+    revision: "dfe5a973d54bf0b65c70dac2c35d690f1081d5c69e6c418771ebb7f02b9788f4"
+    locator: power:Inherent.Inherent.Event_KoA
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-olympian
+  target_key: power:Inherent.Inherent.Event_Olympian
+  expected_source_hash: 75c8f96dd2b8e90aad17a4b92d8b8aa977c01c2e6ea73a41998fa171ac74fcad
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_olympian.json"
+    revision: "75c8f96dd2b8e90aad17a4b92d8b8aa977c01c2e6ea73a41998fa171ac74fcad"
+    locator: power:Inherent.Inherent.Event_Olympian
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-ppd-hardsuit
+  target_key: power:Inherent.Inherent.Event_PPD_Hardsuit
+  expected_source_hash: 9fef2c3e74c32adcc81161fb8172b0c5e8bdc4ecf35360a0121bfe912ff7a614
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_ppd_hardsuit.json"
+    revision: "9fef2c3e74c32adcc81161fb8172b0c5e8bdc4ecf35360a0121bfe912ff7a614"
+    locator: power:Inherent.Inherent.Event_PPD_Hardsuit
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-ranger
+  target_key: power:Inherent.Inherent.Event_Ranger
+  expected_source_hash: 6c93455f60151891618ab9cca50cb84139f92d7b91517233e811e4c48fe9efed
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_ranger.json"
+    revision: "6c93455f60151891618ab9cca50cb84139f92d7b91517233e811e4c48fe9efed"
+    locator: power:Inherent.Inherent.Event_Ranger
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-rikti
+  target_key: power:Inherent.Inherent.Event_Rikti
+  expected_source_hash: a6c767ca3a65c3e7a30b29ebc7edac6b8050293a0e45d9581fd3d61ea295fea4
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_rikti.json"
+    revision: "a6c767ca3a65c3e7a30b29ebc7edac6b8050293a0e45d9581fd3d61ea295fea4"
+    locator: power:Inherent.Inherent.Event_Rikti
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-ringmistress
+  target_key: power:Inherent.Inherent.Event_RingMistress
+  expected_source_hash: 5219b931eb49c853b18653242b3696efd1d1fb4a095b7911666f94aed9ad3910
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_ringmistress.json"
+    revision: "5219b931eb49c853b18653242b3696efd1d1fb4a095b7911666f94aed9ad3910"
+    locator: power:Inherent.Inherent.Event_RingMistress
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-riptide
+  target_key: power:Inherent.Inherent.Event_Riptide
+  expected_source_hash: 89271649c3c8dee14513d8ba16a2c4a64a80586325c6f60d99480602c0dcf6fa
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_riptide.json"
+    revision: "89271649c3c8dee14513d8ba16a2c4a64a80586325c6f60d99480602c0dcf6fa"
+    locator: power:Inherent.Inherent.Event_Riptide
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-rulushin
+  target_key: power:Inherent.Inherent.Event_RuluShin
+  expected_source_hash: ae8af07f8005a1ec12a1d54beddf83ab4ce72c826b491b835c484128fb0ac0d5
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_rulushin.json"
+    revision: "ae8af07f8005a1ec12a1d54beddf83ab4ce72c826b491b835c484128fb0ac0d5"
+    locator: power:Inherent.Inherent.Event_RuluShin
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-talon
+  target_key: power:Inherent.Inherent.Event_Talon
+  expected_source_hash: f9aadc33fd0d0976c914123356d5b506ead7b5fca4bd992a9071fee6b65cda67
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_talon.json"
+    revision: "f9aadc33fd0d0976c914123356d5b506ead7b5fca4bd992a9071fee6b65cda67"
+    locator: power:Inherent.Inherent.Event_Talon
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-vahzilok
+  target_key: power:Inherent.Inherent.Event_Vahzilok
+  expected_source_hash: e6b57a0d0f43fe4bfa421c2e7d11d6166276b39f7c6d9d1fcf03f2176d9749ac
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_vahzilok.json"
+    revision: "e6b57a0d0f43fe4bfa421c2e7d11d6166276b39f7c6d9d1fcf03f2176d9749ac"
+    locator: power:Inherent.Inherent.Event_Vahzilok
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:event-victoria
+  target_key: power:Inherent.Inherent.Event_Victoria
+  expected_source_hash: 0261ff1a7311ed8bf4bf225bbbec9fbce3ec2bcacca57618d49901d9ebaf8d51
+  disposition: intentionally_excluded
+  reason: "Only changes costume and InCostume mode; no static character-build effect."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/event_victoria.json"
+    revision: "0261ff1a7311ed8bf4bf225bbbec9fbce3ec2bcacca57618d49901d9ebaf8d51"
+    locator: power:Inherent.Inherent.Event_Victoria
+    note: "Current effects contain Set_Costume and Set_Mode only; no combat attribute or build choice is modeled."
+- id: catalog:rebirth:reviewed:battle-euphoria
+  target_key: power:Inherent.Inherent.Battle_Euphoria
+  expected_source_hash: 96437ab1b05bc7a628ce6d3c4e73c6ae4f2fab081983d10de5e6611e746cdae2
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/battle_euphoria.json"
+    revision: "96437ab1b05bc7a628ce6d3c4e73c6ae4f2fab081983d10de5e6611e746cdae2"
+    locator: power:Inherent.Inherent.Battle_Euphoria
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:rebirth:reviewed:hac-rez
+  target_key: power:Inherent.Inherent.HAC_Rez
+  expected_source_hash: 008ae0ccae8bb3655b24d8ce5286711b4422ff7b4911920efa3c4495725a535c
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/hac_rez.json"
+    revision: "008ae0ccae8bb3655b24d8ce5286711b4422ff7b4911920efa3c4495725a535c"
+    locator: power:Inherent.Inherent.HAC_Rez
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:rebirth:reviewed:hac--standard
+  target_key: power:Inherent.Inherent.HAC__Standard
+  expected_source_hash: 0dbb6aeb0e42909f29b5428b66081ba4d06bff083b2cb659b56c998f63ad262d
+  disposition: intentionally_excluded
+  reason: "Requires an archetype absent from this provider playable-class export."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/hac__standard.json"
+    revision: "0dbb6aeb0e42909f29b5428b66081ba4d06bff083b2cb659b56c998f63ad262d"
+    locator: power:Inherent.Inherent.HAC__Standard
+    note: "The exact class required by this power is absent from the exported playable archetypes."
+- id: catalog:rebirth:reviewed:black-dwarf-smite
+  target_key: power:Inherent.Inherent.Black_Dwarf_Smite
+  expected_source_hash: 1a2f4d03ac6a11403682c0fd6c506fd31ae58219ff80084852330df94df5bf9c
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/black_dwarf_smite.json"
+    revision: "1a2f4d03ac6a11403682c0fd6c506fd31ae58219ff80084852330df94df5bf9c"
+    locator: power:Inherent.Inherent.Black_Dwarf_Smite
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:black-dwarf-step
+  target_key: power:Inherent.Inherent.Black_Dwarf_Step
+  expected_source_hash: fe0fb72655750e70005b7798ba02c88d30d100d4e4d149cc25174ee7e4369cf3
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/black_dwarf_step.json"
+    revision: "fe0fb72655750e70005b7798ba02c88d30d100d4e4d149cc25174ee7e4369cf3"
+    locator: power:Inherent.Inherent.Black_Dwarf_Step
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:black-dwarf-strike
+  target_key: power:Inherent.Inherent.Black_Dwarf_Strike
+  expected_source_hash: f0e2bcbafeb45b85bb083d0ee785e4b125cc740cd108ff4f529cdfdb14f6e8f7
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/black_dwarf_strike.json"
+    revision: "f0e2bcbafeb45b85bb083d0ee785e4b125cc740cd108ff4f529cdfdb14f6e8f7"
+    locator: power:Inherent.Inherent.Black_Dwarf_Strike
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:bright-nova-blast
+  target_key: power:Inherent.Inherent.Bright_Nova_Blast
+  expected_source_hash: 12df2eabafb92b7618dae848c1513640eff891242c4a63c2c00da52f25db9332
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/bright_nova_blast.json"
+    revision: "12df2eabafb92b7618dae848c1513640eff891242c4a63c2c00da52f25db9332"
+    locator: power:Inherent.Inherent.Bright_Nova_Blast
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:bright-nova-bolt
+  target_key: power:Inherent.Inherent.Bright_Nova_Bolt
+  expected_source_hash: c999fe2291ec4e98295e1ec731e891d42f1652ba4b6276bba94ae004be8dd9b3
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/bright_nova_bolt.json"
+    revision: "c999fe2291ec4e98295e1ec731e891d42f1652ba4b6276bba94ae004be8dd9b3"
+    locator: power:Inherent.Inherent.Bright_Nova_Bolt
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:dark-nova-blast
+  target_key: power:Inherent.Inherent.Dark_Nova_Blast
+  expected_source_hash: d3b64427021cdbda826b6a9033214faa66b306d63e32ffc283618c80a1208264
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/dark_nova_blast.json"
+    revision: "d3b64427021cdbda826b6a9033214faa66b306d63e32ffc283618c80a1208264"
+    locator: power:Inherent.Inherent.Dark_Nova_Blast
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:dark-nova-bolt
+  target_key: power:Inherent.Inherent.Dark_Nova_Bolt
+  expected_source_hash: c39c297929d95a25be89fb14ece58192ee8b5a53bed050f113230615cdfb6c06
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/dark_nova_bolt.json"
+    revision: "c39c297929d95a25be89fb14ece58192ee8b5a53bed050f113230615cdfb6c06"
+    locator: power:Inherent.Inherent.Dark_Nova_Bolt
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:white-dwarf-smite
+  target_key: power:Inherent.Inherent.White_Dwarf_Smite
+  expected_source_hash: 72e466efabfc2acbf16b15349ec70a40d86ea3400189e1af60e3f767f5dc2af7
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/white_dwarf_smite.json"
+    revision: "72e466efabfc2acbf16b15349ec70a40d86ea3400189e1af60e3f767f5dc2af7"
+    locator: power:Inherent.Inherent.White_Dwarf_Smite
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:white-dwarf-strike
+  target_key: power:Inherent.Inherent.White_Dwarf_Strike
+  expected_source_hash: 486453ad4f53eb9b7e87a7be18bbdfbcd8557167279b4fad151d2f72985f260b
+  disposition: dependency_only
+  reason: "Kheldian form capability gated by a form mode; never an independent planner choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/white_dwarf_strike.json"
+    revision: "486453ad4f53eb9b7e87a7be18bbdfbcd8557167279b4fad151d2f72985f260b"
+    locator: power:Inherent.Inherent.White_Dwarf_Strike
+    note: "Source requires literal 0 and a Kheldian form mode; retain for the corresponding form preview."
+- id: catalog:rebirth:reviewed:prestige-inspirationgrant
+  target_key: power:Inherent.Inherent.prestige_InspirationGrant
+  expected_source_hash: adb0cedb0abbc6398992f9d08c6179597c1d0b31a6fdc5cabc411e02374af6b8
+  disposition: intentionally_excluded
+  reason: "Reward or map-visibility utility has no static build-planner contribution."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/prestige_inspirationgrant.json"
+    revision: "adb0cedb0abbc6398992f9d08c6179597c1d0b31a6fdc5cabc411e02374af6b8"
+    locator: power:Inherent.Inherent.prestige_InspirationGrant
+    note: "Current effects are reward/grant inspiration or Clear_Fog, with no build-calculable attribute."
+- id: catalog:rebirth:reviewed:prestige-reveal
+  target_key: power:Inherent.Inherent.prestige_reveal
+  expected_source_hash: 8c7705043d1d83d6b1f77f8e14dc3d1a1bb51affae861bcd4b8a975900bef8fc
+  disposition: intentionally_excluded
+  reason: "Reward or map-visibility utility has no static build-planner contribution."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/prestige_reveal.json"
+    revision: "8c7705043d1d83d6b1f77f8e14dc3d1a1bb51affae861bcd4b8a975900bef8fc"
+    locator: power:Inherent.Inherent.prestige_reveal
+    note: "Current effects are reward/grant inspiration or Clear_Fog, with no build-calculable attribute."
+- id: catalog:rebirth:reviewed:spider-pet-web-grenade
+  target_key: power:Inherent.Inherent.Spider_Pet_Web_Grenade
+  expected_source_hash: 600b7cd3c014c1d45e7559de3897ee976a03418a07466fc6ac6e128d4cdae50c
+  disposition: dependency_only
+  reason: "Web Grenade is available only through the product-gated Spider pet power, not as a free choice."
+  evidence:
+  - kind: maintainer_analysis
+    reference: "powers/inherent/inherent/spider_pet_web_grenade.json"
+    revision: "600b7cd3c014c1d45e7559de3897ee976a03418a07466fc6ac6e128d4cdae50c"
+    locator: power:Inherent.Inherent.Spider_Pet_Web_Grenade
+    note: "The source requires prestige_Spider_Pet; retain as its hidden capability pending parent ownership review."
+families: []
+incarnate_branches:
+  enabled: []
+  disabled: []
+  structural: []

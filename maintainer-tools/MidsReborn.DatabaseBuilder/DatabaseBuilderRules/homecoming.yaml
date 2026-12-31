@@ -1,0 +1,959 @@
+schema_version: 4
+scope: homecoming
+provider_facts: {}
+legacy_compatibility:
+  expected_snapshot_hash: f1cc1a6bcdc6398f4b8afbaf8b1d7c2c6ced0cf1417b2de72cd0e99a4e8e8fd2
+  powerset_aliases:
+  - source_powerset: Controller_Buff.Electrical_Affinity
+    target_powerset: Controller_Buff.Shock_Therapy
+    reason: Homecoming retained the Electrical Affinity display name but the current provider export uses the Shock_Therapy internal powerset name.
+  - source_powerset: Corruptor_Buff.Electrical_Affinity
+    target_powerset: Corruptor_Buff.Shock_Therapy
+    reason: Homecoming retained the Electrical Affinity display name but the current provider export uses the Shock_Therapy internal powerset name.
+  - source_powerset: Mastermind_Buff.Electrical_Affinity
+    target_powerset: Mastermind_Buff.Shock_Therapy
+    reason: Homecoming retained the Electrical Affinity display name but the current provider export uses the Shock_Therapy internal powerset name.
+  - source_powerset: Blaster_Support.Temporal_Manipulation
+    target_powerset: Blaster_Support.Time_Manipulation
+    reason: Homecoming retained the Temporal Manipulation display name but the current provider export uses the Time_Manipulation internal powerset name.
+  mappings: []
+  build_translations:
+  - id: build-translation:homecoming:warshade-shadow-step:inherent-uid
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Shadow_Step
+    target_key: power:Warshade_Defensive.Umbral_Aura.Shadow_Step
+    reason: Older Warshade builds slotted the Inherent mirror; current Homecoming provides the same auto-issued, slottable Shadow Step through the Warshade secondary powerset.
+  - id: build-translation:homecoming:warshade-shadow-recall:inherent-uid
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Shadow_Recall
+    target_key: power:Warshade_Defensive.Umbral_Aura.Shadow_Recall
+    reason: Older Warshade builds slotted the Inherent mirror; current Homecoming provides the same auto-issued, slottable Shadow Recall through the Warshade secondary powerset.
+  - id: build-translation:homecoming:peacebringer-bright-nova:bright-nova-blast
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Bright_Nova_Blast
+    target_key: power:Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Blast
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-bright-nova:bright-nova-bolt
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Bright_Nova_Bolt
+    target_key: power:Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Bolt
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-bright-nova:bright-nova-detonation
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Bright_Nova_Detonation
+    target_key: power:Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Detonation
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-bright-nova:bright-nova-scatter
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Bright_Nova_Scatter
+    target_key: power:Peacebringer_Offensive.Luminous_Blast.Bright_Nova_Scatter
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-white-dwarf:white-dwarf-antagonize
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.White_Dwarf_Antagonize
+    target_key: power:Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Antagonize
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-white-dwarf:white-dwarf-flare
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.White_Dwarf_Flare
+    target_key: power:Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Flare
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-white-dwarf:white-dwarf-smite
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.White_Dwarf_Smite
+    target_key: power:Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Smite
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-white-dwarf:white-dwarf-step
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.White_Dwarf_Step
+    target_key: power:Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Step
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-white-dwarf:white-dwarf-strike
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.White_Dwarf_Strike
+    target_key: power:Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Strike
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:peacebringer-white-dwarf:white-dwarf-sublimation
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.White_Dwarf_Sublimation
+    target_key: power:Peacebringer_Defensive.Luminous_Aura.White_Dwarf_Sublimation
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-dark-nova:dark-nova-blast
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Dark_Nova_Blast
+    target_key: power:Warshade_Offensive.Umbral_Blast.Dark_Nova_Blast
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-dark-nova:dark-nova-bolt
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Dark_Nova_Bolt
+    target_key: power:Warshade_Offensive.Umbral_Blast.Dark_Nova_Bolt
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-dark-nova:dark-nova-detonation
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Dark_Nova_Detonation
+    target_key: power:Warshade_Offensive.Umbral_Blast.Dark_Nova_Detonation
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-dark-nova:dark-nova-emanation
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Dark_Nova_Emanation
+    target_key: power:Warshade_Offensive.Umbral_Blast.Dark_Nova_Emanation
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-black-dwarf:black-dwarf-antagonize
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Black_Dwarf_Antagonize
+    target_key: power:Warshade_Defensive.Umbral_Aura.Black_Dwarf_Antagonize
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-black-dwarf:black-dwarf-drain
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Black_Dwarf_Drain
+    target_key: power:Warshade_Defensive.Umbral_Aura.Black_Dwarf_Drain
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-black-dwarf:black-dwarf-mire
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Black_Dwarf_Mire
+    target_key: power:Warshade_Defensive.Umbral_Aura.Black_Dwarf_Mire
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-black-dwarf:black-dwarf-smite
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Black_Dwarf_Smite
+    target_key: power:Warshade_Defensive.Umbral_Aura.Black_Dwarf_Smite
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-black-dwarf:black-dwarf-step
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Black_Dwarf_Step
+    target_key: power:Warshade_Defensive.Umbral_Aura.Black_Dwarf_Step
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:warshade-black-dwarf:black-dwarf-strike
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Black_Dwarf_Strike
+    target_key: power:Warshade_Defensive.Umbral_Aura.Black_Dwarf_Strike
+    reason: Mids 3.8 saved the slotted Kheldian form power under the Inherent mirror; the current Homecoming powerset power owns the form slotting.
+  - id: build-translation:homecoming:afterburner:inherent-uid
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Afterburner
+    target_key: power:Pool.Flight.Fly_Boost
+    reason: Index-based Homecoming-lineage builds identify the historical auto-granted Afterburner through Inherent.Inherent.Afterburner; it must map to Fly_Boost and never to the provider record now named Evasive Maneuvers.
+  - id: build-translation:homecoming:afterburner:uid
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Pool.Flight.Afterburner
+    target_key: power:Pool.Flight.Fly_Boost
+    reason: Name-based character builds created before the Homecoming Flight-pool change must map the old selectable Afterburner identity to the current auto-granted Fly_Boost power, not to Evasive Maneuvers.
+  - id: build-translation:homecoming:pack-mentality:inherent-uid
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Mastermind_Summon.Beast_Mastery.Pack_Mentality
+    target_key: power:Inherent.Inherent.Pack_Mentality
+    reason: Homecoming-lineage builds saved Beast Mastery Pack Mentality as an inherent power under the historical Mastermind_Summon identity; preserve its stack state through the current synthetic planner control rather than the hidden temporary payload.
+  - id: build-translation:homecoming:prestige-grant:alt-cheetah-travel-power
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Alt_Cheetah_Travel_Power
+    target_key: power:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:alt-coyote-travel-power
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Alt_Coyote_Travel_Power
+    target_key: power:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:alt-hover-board
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Alt_Hover_Board
+    target_key: power:Prestige.Prestige_Travel.Alt_Hover_Board
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:alt-magic-carpet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Alt_Magic_Carpet
+    target_key: power:Prestige.Prestige_Travel.Alt_Magic_Carpet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:alt-panther-travel-power
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Alt_Panther_Travel_Power
+    target_key: power:Prestige.Prestige_Travel.Alt_Panther_Travel_Power
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:alt-void-skiff
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Alt_Void_Skiff
+    target_key: power:Prestige.Prestige_Travel.Alt_Void_Skiff
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-athletic-run
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Prestige_Atletic_Run
+    target_key: power:Prestige.Prestige_Travel.Prestige_Athletic_Run
+    reason: Historical Homecoming builds saved the misspelled Inherent Athletic Run identity; current Omni identifies the selectable Athletic Run power under Prestige Travel, and the reviewed catalog ties these exact identities together.
+  - id: build-translation:homecoming:prestige-grant:prestige-beast-run
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Prestige_Beast_Run
+    target_key: power:Prestige.Prestige_Travel.Prestige_Beast_Run
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-bluewisp-pet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_BlueWisp_Pet
+    target_key: power:Prestige.Combat_Pets.prestige_BlueWisp_Pet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-jump-pack-temp
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_Jump_Pack_Temp
+    target_key: power:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-ninja-run
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Prestige_Ninja_Run
+    target_key: power:Prestige.Prestige_Travel.Prestige_Ninja_Run
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-powerdrone-pet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_PowerDrone_Pet
+    target_key: power:Prestige.Combat_Pets.prestige_PowerDrone_Pet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-poweroscillator-pet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_PowerOscillator_Pet
+    target_key: power:Prestige.Combat_Pets.prestige_PowerOscillator_Pet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-redwisp-pet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_RedWisp_Pet
+    target_key: power:Prestige.Combat_Pets.prestige_RedWisp_Pet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-shielddrone-pet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_ShieldDrone_Pet
+    target_key: power:Prestige.Combat_Pets.prestige_ShieldDrone_Pet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-shieldoscillator-pet
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.prestige_ShieldOscillator_Pet
+    target_key: power:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:prestige-grant:prestige-steam-jump
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Inherent.Inherent.Prestige_Steam_Jump
+    target_key: power:Prestige.Prestige_Travel.Prestige_Steam_Jump
+    reason: Historical Mids builds saved the hidden one-time Inherent grant token; current Omni grants this exact visible Prestige power, which owns the actual gameplay effects.
+  - id: build-translation:homecoming:tactical-arrow:gymnastics-2024-8-865
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Blaster_Support.Tactical_Arrow.Gymnastics
+    legacy_display_name: Gymnastics
+    saved_reference: Blaster_Support.Tactical_Arrow.Gymnastics
+    source_id: homecoming:3.7.5.21:2024.8.865:95211987eadc086a
+    source_hash: 95211987eadc086a9f899caf5d03c7dab937467e17a5f632ea5e733371e2cd18
+    database_version: 2024.8.865
+    target_key: power:Blaster_Support.Tactical_Arrow.Quickness
+    target_identity_hash: 148b2575729cd63b0b99a1ee8b8cd612fe4ce8731c5dafaf5ab7bfa0685788aa
+    evidence: Saved 3.7.5.21 MBD SHA-256 e5611eeaf4701adee9cb57762cf4db8ab5b6ce7008611c7aedb2e968a775fc03 and exact Homecoming I12/EnhDB at Git commit 89249ad4f; I12 index 9892 displays Gymnastics.
+    reason: The saved level-24 Gymnastics power maps to the current power displayed as Gymnastics, whose UID is now Quickness.
+  - id: build-translation:homecoming:tactical-arrow:oil-slick-2024-8-865
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Blaster_Support.Tactical_Arrow.Oil_Slick_Arrow
+    legacy_display_name: Oil Slick Arrow
+    saved_reference: Blaster_Support.Tactical_Arrow.Oil_Slick_Arrow
+    source_id: homecoming:3.7.5.21:2024.8.865:95211987eadc086a
+    source_hash: 95211987eadc086a9f899caf5d03c7dab937467e17a5f632ea5e733371e2cd18
+    database_version: 2024.8.865
+    target_key: power:Blaster_Support.Tactical_Arrow.Gymnastics
+    target_identity_hash: f960b3cb66289b27e6d9324a7e371d57ff26a72c1eeb57dbfca23022a515f60d
+    evidence: Saved 3.7.5.21 MBD SHA-256 e5611eeaf4701adee9cb57762cf4db8ab5b6ce7008611c7aedb2e968a775fc03 and exact Homecoming I12/EnhDB at Git commit 89249ad4f; I12 index 9890 displays Oil Slick Arrow.
+    reason: The saved level-30 Oil Slick Arrow maps to the current power displayed as Oil Slick Arrow, whose UID is now Gymnastics.
+  - id: build-translation:homecoming:electricity:dynamo-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Blaster_Support.Electricity_Manipulation.Lightning_Field
+    legacy_display_name: Dynamo
+    saved_reference: Blaster_Support.Electricity_Manipulation.Lightning_Field
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Blaster_Support.Electricity_Manipulation.Lightning_Clap
+    target_identity_hash: a527e20767ab389d240283a23256fa43ba9c4d2d9a37b602d02b388aec861ad3
+    evidence: Pinned Homecoming 3.8 I12.mhd at Git commit 67e98fd11 has index 102 named Dynamo; current Homecoming export names Lightning_Clap Dynamo.
+    reason: Preserve the historical Dynamo choice and index by its power identity rather than the reused internal UID.
+  - id: build-translation:homecoming:electricity:force-of-thunder-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Blaster_Support.Electricity_Manipulation.Lightning_Clap
+    legacy_display_name: Force of Thunder
+    saved_reference: Blaster_Support.Electricity_Manipulation.Lightning_Clap
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Blaster_Support.Electricity_Manipulation.Lightning_Field
+    target_identity_hash: e80a02ff63155eeb3ce72368b11b98be27fcedd4d729cb61d3752236f1905f28
+    evidence: Pinned Homecoming 3.8 I12.mhd at Git commit 67e98fd11 has index 105 named Force of Thunder; current Homecoming export names Lightning_Field Force of Thunder.
+    reason: Preserve the historical Force of Thunder choice and index by its power identity rather than the reused internal UID.
+  - id: build-translation:homecoming:tactical-arrow:oil-slick-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Blaster_Support.Tactical_Arrow.Oil_Slick_Arrow
+    legacy_display_name: Oil Slick Arrow
+    saved_reference: Blaster_Support.Tactical_Arrow.Oil_Slick_Arrow
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Blaster_Support.Tactical_Arrow.Gymnastics
+    target_identity_hash: f960b3cb66289b27e6d9324a7e371d57ff26a72c1eeb57dbfca23022a515f60d
+    evidence: Pinned Homecoming 3.8 I12.mhd at Git commit 67e98fd11 has index 9890 named Oil Slick Arrow; current Homecoming export names Gymnastics Oil Slick Arrow.
+    reason: Preserve the historical Oil Slick Arrow choice and index by its power identity rather than the reused internal UID.
+  - id: build-translation:homecoming:tactical-arrow:gymnastics-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Blaster_Support.Tactical_Arrow.Gymnastics
+    legacy_display_name: Gymnastics
+    saved_reference: Blaster_Support.Tactical_Arrow.Gymnastics
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Blaster_Support.Tactical_Arrow.Quickness
+    target_identity_hash: 148b2575729cd63b0b99a1ee8b8cd612fe4ce8731c5dafaf5ab7bfa0685788aa
+    evidence: Pinned Homecoming 3.8 I12.mhd at Git commit 67e98fd11 has index 9892 named Gymnastics; current Homecoming export names Quickness Gymnastics.
+    reason: Preserve the historical Gymnastics choice and index by its power identity rather than the reused internal UID.
+  - id: build-translation:homecoming:stalker-shield:deflection-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Stalker_Defense.Shield_Defense.Deflection
+    legacy_display_name: Deflection
+    saved_reference: Stalker_Defense.Shield_Defense.Deflection
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Stalker_Defense.Shield_Defense.Active_Defense
+    target_identity_hash: 154d70e1a4d632f06c8242813da9480b72d5d8835bcdf30ad6296cdf37c99e1a
+    evidence: Pinned 3.8 I12.mhd has index 10079 named Deflection at level 1; current Shield Defense names Active_Defense Deflection.
+    reason: Preserve the old Deflection choice and index through the three-way Shield Defense UID reuse.
+  - id: build-translation:homecoming:stalker-shield:battle-agility-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Stalker_Defense.Shield_Defense.Battle_Agility
+    legacy_display_name: Battle Agility
+    saved_reference: Stalker_Defense.Shield_Defense.Battle_Agility
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Stalker_Defense.Shield_Defense.Deflection
+    target_identity_hash: f0609b1a8ea7dca6a732a275ca9c7771d25ec199cd3719346097e70cce1e44f0
+    evidence: Pinned 3.8 I12.mhd has index 10076 named Battle Agility at level 4; current Shield Defense names Deflection Battle Agility.
+    reason: Preserve the old Battle Agility choice and index through the three-way Shield Defense UID reuse.
+  - id: build-translation:homecoming:stalker-shield:active-defense-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Stalker_Defense.Shield_Defense.Active_Defense
+    legacy_display_name: Active Defense
+    saved_reference: Stalker_Defense.Shield_Defense.Active_Defense
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Stalker_Defense.Shield_Defense.Battle_Agility
+    target_identity_hash: 3fd23ddb2870fcddc86a4418d806189def0ee958cf2fe0703e5a482f7b82ed5c
+    evidence: Pinned 3.8 I12.mhd has index 10077 named Active Defense at level 16; current Shield Defense names Battle_Agility Active Defense.
+    reason: Preserve the old Active Defense choice and index through the three-way Shield Defense UID reuse.
+  - id: build-translation:homecoming:stalker-ninjitsu:smoke-flash-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Stalker_Defense.Ninjitsu.Smoke_Flash
+    legacy_display_name: Smoke Flash
+    saved_reference: Stalker_Defense.Ninjitsu.Smoke_Flash
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    target_key: power:Stalker_Defense.Ninjitsu.Blinding_Powder
+    target_identity_hash: 73f75a750f144e5b5603313e9463d8a3fb6b20d0d44347604c375f9b0d51ce5b
+    evidence: Pinned 3.8 I12.mhd has index 2385 named Smoke Flash at level 24; current Ninjitsu names Blinding_Powder Smoke Flash at level 28.
+    reason: Preserve the historical Smoke Flash choice and index when Homecoming moved it to a new UID and level.
+  - id: build-translation:homecoming:stalker-ninjitsu:blinding-powder-retired-3-8
+    kind: Power
+    reference_type: Uid
+    legacy_uid: Stalker_Defense.Ninjitsu.Blinding_Powder
+    legacy_display_name: Blinding Powder
+    saved_reference: Stalker_Defense.Ninjitsu.Blinding_Powder
+    source_id: homecoming:3.8.0.0:2026.1.1242:712b61d9e1d4c3b6
+    source_hash: 712b61d9e1d4c3b65b8237c20a118a51dd941200ba30bd2c5d0fd708b0502741
+    database_version: 2026.1.1242
+    intentionally_retired: true
+    evidence: Pinned 3.8 I12.mhd has index 2386 named Blinding Powder at level 28; current Ninjitsu no longer has that power and reuses its UID for Smoke Flash.
+    reason: Do not silently load a removed Blinding Powder selection as Smoke Flash; reserve the old index and report the retired choice.
+planner_overrides:
+# Homecoming class caps come from the named attrib_strength_max and
+# attrib_resistance_max vectors in each archetype source record.
+- id: planner-override:homecoming:prismatic-shield-click-buff:controller
+  operation: click-buff
+  key: power:Controller_Buff.Light_Affinity.Sanctuary_of_Light
+  expected_source_hash: 3eac6e06642a0be685e9a0d0edcfa0faeea1bbc97decf80d34919164a6498fdd
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The shield's repeated Auto ally aura includes its owner while the placed shield is active; its short pulse duration is not the shield lifetime.
+- id: planner-override:homecoming:prismatic-shield-click-buff:corruptor
+  operation: click-buff
+  key: power:Corruptor_Buff.Light_Affinity.Sanctuary_of_Light
+  expected_source_hash: cebc31b076e467a881a739d358109b9d55a7044846a290f2037f836850e7d390
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The shield's repeated Auto ally aura includes its owner while the placed shield is active; its short pulse duration is not the shield lifetime.
+- id: planner-override:homecoming:prismatic-shield-click-buff:defender
+  operation: click-buff
+  key: power:Defender_Buff.Light_Affinity.Sanctuary_of_Light
+  expected_source_hash: 38f9f1724fbe2405cbc925ffc9439322a7780f9b15e4deaaae114a07f6a33de8
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The shield's repeated Auto ally aura includes its owner while the placed shield is active; its short pulse duration is not the shield lifetime.
+- id: planner-override:homecoming:prismatic-shield-click-buff:mastermind
+  operation: click-buff
+  key: power:Mastermind_Buff.Light_Affinity.Sanctuary_of_Light
+  expected_source_hash: 728a36f27697699984e5f966bd7003fbdcd76a7728be617345c3a9153fded7d1
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The shield's repeated Auto ally aura includes its owner while the placed shield is active; its short pulse duration is not the shield lifetime.
+- id: planner-override:homecoming:temporal-bomb-click-buff:controller
+  operation: click-buff
+  key: power:Controller_Buff.Traps.Time_Bomb
+  expected_source_hash: 520346d91a8b83df15b9952baaa43671e003db85cc9e98b9ec5021fadd06a6b9
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The placed bomb has a timed Auto ally aura. Enabling its planner bubble assumes the owner stands inside that aura.
+- id: planner-override:homecoming:temporal-bomb-click-buff:corruptor
+  operation: click-buff
+  key: power:Corruptor_Buff.Traps.Time_Bomb
+  expected_source_hash: 799fea92c2fe96313be26b6146d574999e1edbb498b137f9e76a5ac460931102
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The placed bomb has a timed Auto ally aura. Enabling its planner bubble assumes the owner stands inside that aura.
+- id: planner-override:homecoming:temporal-bomb-click-buff:defender
+  operation: click-buff
+  key: power:Defender_Buff.Traps.Time_Bomb
+  expected_source_hash: 3fe2adf225efd3a36a34879c352a911309bb0e6a44ca6b267b96dcfe3adaf74e
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The placed bomb has a timed Auto ally aura. Enabling its planner bubble assumes the owner stands inside that aura.
+- id: planner-override:homecoming:apex-predator-click-buff:swarm
+  operation: click-buff
+  key: power:Mastermind_Summon.Beast_Mastery.Call_Swarm
+  expected_source_hash: 8fa72c74c8cd9476092a1ca269199849c57d9a7144a5d7983daa752786533330
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The authored Apex Predator group grants sustained Self and pet buffs from Call Swarm; its active contribution is a Mids planner choice independent of attack damage.
+- id: planner-override:homecoming:apex-predator-click-buff:hawk
+  operation: click-buff
+  key: power:Mastermind_Summon.Beast_Mastery.Call_Hawk
+  expected_source_hash: a0193d6fd1ee859b667de12bc90a4e8b610e0c9ff3dd66ee28d8368617b9145e
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The authored Apex Predator group grants sustained Self and pet buffs from Call Hawk; its active contribution is a Mids planner choice independent of attack damage.
+- id: planner-override:homecoming:apex-predator-click-buff:ravens
+  operation: click-buff
+  key: power:Mastermind_Summon.Beast_Mastery.Call_Locusts
+  expected_source_hash: 70e630ce2d7101b00a5a25ecbde12eb33a629633b9353ee88966346a69d34fb7
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: The authored Apex Predator group grants sustained Self and pet buffs from Call Ravens; its active contribution is a Mids planner choice independent of attack damage.
+- id: planner-override:homecoming:storm-cell-click-buff:blaster
+  operation: click-buff
+  key: power:Blaster_Ranged.Storm_Blast.Storm_Cell
+  expected_source_hash: 7021cd92e0f60b93db0763b95a4f60f871e1a756570783159f1881c946756165
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: Storm Cell grants the caster a timed StormCell mode; the planner must let users choose whether that mode is active.
+- id: planner-override:homecoming:storm-cell-click-buff:corruptor
+  operation: click-buff
+  key: power:Corruptor_Ranged.Storm_Blast.Storm_Cell
+  expected_source_hash: 7d421fc8166d3d743e6f5122891352f3b5d1dd2dd71ac56df923c88d5f5b7134
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: Storm Cell grants the caster a timed StormCell mode; the planner must let users choose whether that mode is active.
+- id: planner-override:homecoming:storm-cell-click-buff:defender
+  operation: click-buff
+  key: power:Defender_Ranged.Storm_Blast.Storm_Cell
+  expected_source_hash: bd642b81e9c535ddf3ac61bdf4d0dc8e7a90dcf2d83d24832e4cbd192eff05a8
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: Storm Cell grants the caster a timed StormCell mode; the planner must let users choose whether that mode is active.
+- id: planner-override:homecoming:storm-cell-click-buff:sentinel
+  operation: click-buff
+  key: power:Sentinel_Ranged.Storm_Blast.Storm_Cell
+  expected_source_hash: a918a6098fc6ecc426a9867a0adaa98b6f95ff3ec598989d70df7bb1b3d1906f
+  source_selector: planner_click_buff
+  expected_click_buff: false
+  click_buff: true
+  reason: Storm Cell grants the caster a timed StormCell mode; the planner must let users choose whether that mode is active.
+- id: planner-override:homecoming:phalanx-applicability:brute
+  operation: effect-applicability
+  key: power:Brute_Defense.Shield_Defense.Phalanx_Fighting
+  expected_source_hash: 607af63999e7c49aa7ed03e2be07086b2cbe0f8f272c3eea6ed9c396fcd725b6
+  source_selector: effects[2]
+  expected_is_pvp: PVP_ONLY
+  is_pvp: EITHER
+  reason: Homecoming developers confirmed that Phalanx Fighting has no PvP-only effects; this Self Strength group is also active in PvE.
+- id: planner-override:homecoming:phalanx-applicability:scrapper
+  operation: effect-applicability
+  key: power:Scrapper_Defense.Shield_Defense.Phalanx_Fighting
+  expected_source_hash: cb53ed5a4843f22bf58bd68be8ce43d5b302f83b6d75396e55155a3c7b0e7bd4
+  source_selector: effects[2]
+  expected_is_pvp: PVP_ONLY
+  is_pvp: EITHER
+  reason: Homecoming developers confirmed that Phalanx Fighting has no PvP-only effects; this Self Strength group is also active in PvE.
+- id: planner-override:homecoming:phalanx-applicability:tanker
+  operation: effect-applicability
+  key: power:Tanker_Defense.Shield_Defense.Phalanx_Fighting
+  expected_source_hash: 048e5a340b0df9a4bd652fdaba801031fa020c3fd1badecbc905a087a69f869b
+  source_selector: effects[2]
+  expected_is_pvp: PVP_ONLY
+  is_pvp: EITHER
+  reason: Homecoming developers confirmed that Phalanx Fighting has no PvP-only effects; this Self Strength group is also active in PvE.
+- id: planner-override:homecoming:guarded-spin-overlap:brute
+  operation: patch
+  key: power:Brute_Melee.Staff_Fighting.Guarded_Spin
+  expected_source_hash: 6ffb690a7c2be1f32beb7d6927eb7604ff9d65b93aa8089a635c0320394da2ab
+  source_selector: effects[2].templates[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Guarded Spin casts
+      kind: recast-overlap
+      owner: power:Brute_Melee.Staff_Fighting.Guarded_Spin
+      minimum: 1
+      maximum: 3
+      default: 1
+      increment: 1
+      duration_seconds: 10
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Brute_Melee.Staff_Fighting.Guarded_Spin
+      source_selector: effects[2].templates[0]
+  reason: A power-local recast count repeats only the ten-second Self defense Stack effect. Feasible overlap is checked from this build's enhanced recharge and cast time; the exported ordinary Stack limit is not a stack cap.
+- id: planner-override:homecoming:guarded-spin-overlap:scrapper
+  operation: patch
+  key: power:Scrapper_Melee.Staff_Fighting.Guarded_Spin
+  expected_source_hash: c4aa9c29f6958c59bf268de964e93e54524e1dab8d3c3694ea0d3fa756e157eb
+  source_selector: effects[2].templates[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Guarded Spin casts
+      kind: recast-overlap
+      owner: power:Scrapper_Melee.Staff_Fighting.Guarded_Spin
+      minimum: 1
+      maximum: 3
+      default: 1
+      increment: 1
+      duration_seconds: 10
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Scrapper_Melee.Staff_Fighting.Guarded_Spin
+      source_selector: effects[2].templates[0]
+  reason: A power-local recast count repeats only the ten-second Self defense Stack effect. Feasible overlap is checked from this build's enhanced recharge and cast time; the exported ordinary Stack limit is not a stack cap.
+- id: planner-override:homecoming:guarded-spin-overlap:stalker
+  operation: patch
+  key: power:Stalker_Melee.Staff_Fighting.Guarded_Spin
+  expected_source_hash: 346059f240b8ba0352a4c365031761d86cedb98e48e533ae783e83c9d4f2febf
+  source_selector: effects[3].templates[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Guarded Spin casts
+      kind: recast-overlap
+      owner: power:Stalker_Melee.Staff_Fighting.Guarded_Spin
+      minimum: 1
+      maximum: 3
+      default: 1
+      increment: 1
+      duration_seconds: 10
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Stalker_Melee.Staff_Fighting.Guarded_Spin
+      source_selector: effects[3].templates[0]
+  reason: A power-local recast count repeats only the ten-second Self defense Stack effect, not the Assassin's Focus grant. Feasible overlap uses enhanced recharge and cast time.
+- id: planner-override:homecoming:guarded-spin-overlap:tanker
+  operation: patch
+  key: power:Tanker_Melee.Staff_Fighting.Guarded_Spin
+  expected_source_hash: 7512c86a66b9690de8794b8f7876ee8c8fb11cf0afccf4981cd4796fb9180f39
+  source_selector: effects[2].templates[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Guarded Spin casts
+      kind: recast-overlap
+      owner: power:Tanker_Melee.Staff_Fighting.Guarded_Spin
+      minimum: 1
+      maximum: 3
+      default: 1
+      increment: 1
+      duration_seconds: 10
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Tanker_Melee.Staff_Fighting.Guarded_Spin
+      source_selector: effects[2].templates[0]
+  reason: A power-local recast count repeats only the ten-second Self defense Stack effect. Feasible overlap is checked from this build's enhanced recharge and cast time; the exported ordinary Stack limit is not a stack cap.
+- id: planner-override:homecoming:sunless-mire-foes
+  operation: patch
+  key: power:Warshade_Offensive.Umbral_Blast.Sunless_Mire
+  expected_source_hash: cd16094f6c7f17f421eacf8c216e62423fa82e9cd317fbee7ea4a269fc3d80d6
+  source_selector: effects[1]
+  properties:
+    planner_inputs:
+    - key: targets-hit
+      label: Targets hit
+      kind: targets-affected
+      owner: power:Warshade_Offensive.Umbral_Blast.Sunless_Mire
+      minimum: 0
+      maximum: 10
+      default: 1
+      increment: 1
+    planner_input_bindings:
+    - input_key: targets-hit
+      kind: repeat-source-count
+      power_key: power:Warshade_Offensive.Umbral_Blast.Sunless_Mire
+      source_selector: effects[1].templates[2]
+    - input_key: targets-hit
+      kind: repeat-source-count
+      power_key: power:Warshade_Offensive.Umbral_Blast.Sunless_Mire
+      source_selector: effects[1].templates[3]
+  reason: Each affected foe repeats the Self ToHit and Damage Stack templates in the unconditioned AoE group. Foe damage and foe debuffs remain one application per target, never multiplied in one target's HUD result.
+- id: planner-override:homecoming:eclipse-foes
+  operation: patch
+  key: power:Warshade_Defensive.Umbral_Aura.Eclipse
+  expected_source_hash: d725e0ce15a46c34b2547d8e2f65f7b472ddad6f0f3787b5e19b1400ad7d918e
+  source_selector: effects[0]
+  properties:
+    planner_inputs:
+    - key: targets-hit
+      label: Targets hit
+      kind: targets-affected
+      owner: power:Warshade_Defensive.Umbral_Aura.Eclipse
+      minimum: 0
+      maximum: 16
+      default: 1
+      increment: 1
+    planner_input_bindings:
+    - input_key: targets-hit
+      kind: repeat-source-count
+      power_key: power:Warshade_Defensive.Umbral_Aura.Eclipse
+      source_selector: effects[0].templates[2]
+    - input_key: targets-hit
+      kind: repeat-source-count
+      power_key: power:Warshade_Defensive.Umbral_Aura.Eclipse
+      source_selector: effects[0].templates[3]
+  reason: The source describes Endurance gain and resistance increasing with foes affected; count only its direct Self Endurance return and timed resistance templates, leaving foe drains and suppression unchanged.
+- id: planner-override:homecoming:widow-follow-up-overlap
+  operation: patch
+  key: power:Widow_Training.Widow_Training.Follow_Up
+  expected_source_hash: 4e1d3edefaf110bfcee0af24a64d2e9fbab45a6c1cd54a860047140aadbe1a38
+  source_selector: effects[4]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Follow Up casts
+      kind: recast-overlap
+      owner: power:Widow_Training.Widow_Training.Follow_Up
+      minimum: 1
+      maximum: 3
+      default: 1
+      increment: 1
+      duration_seconds: 10
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Widow_Training.Widow_Training.Follow_Up
+      source_selector: effects[4].templates[0]
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Widow_Training.Widow_Training.Follow_Up
+      source_selector: effects[4].templates[1]
+  reason: Recast overlap repeats only the two ten-second Self Stack buffs, subject to the build's feasible enhanced recharge and cast time. The instant attack damage is not multiplied.
+- id: planner-override:homecoming:healing-flames-overlap:brute_defense
+  operation: patch
+  key: power:Brute_Defense.Fiery_Aura.Healing_Flames
+  expected_source_hash: 97b26944ca94a1aabf2bd8322b75c2510293a8a4a19324fa8e9285ce3b0b0956
+  source_selector: effects[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Healing Flames casts
+      kind: recast-overlap
+      owner: power:Brute_Defense.Fiery_Aura.Healing_Flames
+      minimum: 1
+      maximum: 5
+      default: 1
+      increment: 1
+      duration_seconds: 60
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Brute_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[1]
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Brute_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[2]
+  reason: Recast overlap repeats only the sixty-second Self Psionic and Toxic resistance Stack effects, not the instant Heal. Five is a planner UI ceiling subject to this build's feasible recharge, not an exported server stack cap.
+- id: planner-override:homecoming:healing-flames-overlap:scrapper_defense
+  operation: patch
+  key: power:Scrapper_Defense.Fiery_Aura.Healing_Flames
+  expected_source_hash: 5ec20434d1701d22165dc4d0538b57413d13ad517269acf682591f423cab5b0a
+  source_selector: effects[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Healing Flames casts
+      kind: recast-overlap
+      owner: power:Scrapper_Defense.Fiery_Aura.Healing_Flames
+      minimum: 1
+      maximum: 5
+      default: 1
+      increment: 1
+      duration_seconds: 60
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Scrapper_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[1]
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Scrapper_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[2]
+  reason: Recast overlap repeats only the sixty-second Self Psionic and Toxic resistance Stack effects, not the instant Heal. Five is a planner UI ceiling subject to this build's feasible recharge, not an exported server stack cap.
+- id: planner-override:homecoming:healing-flames-overlap:stalker_defense
+  operation: patch
+  key: power:Stalker_Defense.Fiery_Aura.Healing_Flames
+  expected_source_hash: ef9f63244f8478fa9de239e2ba20ef29ea7c08a670014e37a4d9de5157b66b99
+  source_selector: effects[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Healing Flames casts
+      kind: recast-overlap
+      owner: power:Stalker_Defense.Fiery_Aura.Healing_Flames
+      minimum: 1
+      maximum: 5
+      default: 1
+      increment: 1
+      duration_seconds: 60
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Stalker_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[1]
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Stalker_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[2]
+  reason: Recast overlap repeats only the sixty-second Self Psionic and Toxic resistance Stack effects, not the instant Heal. Five is a planner UI ceiling subject to this build's feasible recharge, not an exported server stack cap.
+- id: planner-override:homecoming:healing-flames-overlap:tanker_defense
+  operation: patch
+  key: power:Tanker_Defense.Fiery_Aura.Healing_Flames
+  expected_source_hash: bd34675ca95d89d64e318a500faf720cb092bb403012843b83696368183f2ba1
+  source_selector: effects[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Healing Flames casts
+      kind: recast-overlap
+      owner: power:Tanker_Defense.Fiery_Aura.Healing_Flames
+      minimum: 1
+      maximum: 5
+      default: 1
+      increment: 1
+      duration_seconds: 60
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Tanker_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[1]
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Tanker_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[2]
+  reason: Recast overlap repeats only the sixty-second Self Psionic and Toxic resistance Stack effects, not the instant Heal. Five is a planner UI ceiling subject to this build's feasible recharge, not an exported server stack cap.
+- id: planner-override:homecoming:healing-flames-overlap:sentinel_defense
+  operation: patch
+  key: power:Sentinel_Defense.Fiery_Aura.Healing_Flames
+  expected_source_hash: 7fe608c3645993541646985daa0fe4d8bddcead1ea848b448b637eea4e3b859a
+  source_selector: effects[0]
+  properties:
+    planner_inputs:
+    - key: overlapping-casts
+      label: Healing Flames casts
+      kind: recast-overlap
+      owner: power:Sentinel_Defense.Fiery_Aura.Healing_Flames
+      minimum: 1
+      maximum: 5
+      default: 1
+      increment: 1
+      duration_seconds: 60
+    planner_input_bindings:
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Sentinel_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[1]
+    - input_key: overlapping-casts
+      kind: repeat-source-count
+      power_key: power:Sentinel_Defense.Fiery_Aura.Healing_Flames
+      source_selector: effects[0].templates[2]
+  reason: Recast overlap repeats only the sixty-second Self Psionic and Toxic resistance Stack effects, not the instant Heal. Five is a planner UI ceiling subject to this build's feasible recharge, not an exported server stack cap.
+
+- id: planner-override:homecoming:soul-transfer-info-lead:alive-payload
+  operation: patch
+  key: power:Redirects.Dark_Armor.Soul_Transfer
+  expected_source_hash: 42e594a26bfbd4468810534b3c419dfd9571d8763ec172c4094876318489475c
+  properties:
+    planner_primary_outcome_family: Absorb
+  reason: The shared alive redirect payload has a 30-second Self Absorb. Put the reviewed Info lead on the actual branch payload rather than forcing one lead on five player-facing shells with different alive and defeated outcomes.
+- id: planner-override:homecoming:soul-transfer-info-lead:defeated-payload
+  operation: patch
+  key: power:Redirects.Dark_Armor.Soul_Transfer_Dead
+  expected_source_hash: cbba5296402f1855db87a48edafa4e1ab1b1f672f2e61aa017580afbf1a8093f
+  properties:
+    planner_primary_outcome_family: Heal
+  reason: The shared defeated redirect payload has a quantified foe-count-dependent Self Heal. Put the reviewed Info lead on the actual branch payload rather than forcing one lead on five player-facing shells with different alive and defeated outcomes.
+- id: planner-override:homecoming:soul-transfer-info-lead:dark-mastery
+  operation: patch
+  key: power:Epic.Dark_Mastery.Soul_Transfer
+  expected_source_hash: 0b7e5770edfb7c3d72c3ae5bc7beb4141cbc826cfb4c9d1a5472e478f88807dc
+  properties:
+    planner_primary_outcome_family: Heal
+  reason: Epic Dark Mastery is a defeated-only Soul Transfer whose quantified, foe-count-dependent Self Heal is its useful build-planner Info headline.
+planner_state_families:
+- family: energy_focus
+  reason: Mids retains the historical Energy Focus toggle as a curated planner state for Energy Melee and Energy Assault; current Omni conditions test the Energy Store redirects that this toggle represents.
+  evidence_reference: DatabaseBuilderInputs/Seed/Homecoming/seed.json
+- family: combat_engagement
+  reason: Mids exposes Engagement as its static in-combat state control.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: street_justice_combo
+  reason: Mids exposes Combo levels 1 through 3 for Street Justice calculations.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: staff_perfection
+  reason: Mids exposes Perfection levels 1 through 3 and uses exact hidden Body, Mind, and Soul payloads.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: assassination
+  required_archetypes:
+  - archetype:Class_Stalker
+  reason: Mids exposes Stalker assassination and hidden-state controls.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: assassins_focus
+  required_archetypes:
+  - archetype:Class_Stalker
+  reason: Mids tracks the Stalker Assassin's Focus state used by retained powers.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: opportunity
+  required_archetypes:
+  - archetype:Class_Sentinel
+  reason: Mids tracks the Sentinel Opportunity state used by retained powers.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: domination
+  required_archetypes:
+  - archetype:Class_Dominator
+  reason: Mids tracks Dominator Domination state used by retained powers.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: fury
+  required_archetypes:
+  - archetype:Class_Brute
+  reason: Mids tracks Brute Fury used by retained powers.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: containment
+  required_archetypes:
+  - archetype:Class_Controller
+  reason: Mids exposes Controller Containment state used by static calculations.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: defiance
+  required_archetypes:
+  - archetype:Class_Blaster
+  reason: Mids retains the Blaster Defiance planner state.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: blood_frenzy
+  reason: Mids tracks Savage Melee Blood Frenzy stacks and its exact hidden payload.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: street_cred
+  reason: Mids exposes the current Street Cred stack count for Gang War without simulating the attacks that earn it.
+  evidence_reference: powers/temporary_powers/temporary_powers/street_cred.json
+- family: seismic_pressure
+  reason: Mids exposes Seismic Pressure's authored ten-stack count without simulating its accumulation.
+  evidence_reference: powers/redirects/seismic_blast/seismic_stress.json
+- family: storm_brewing
+  reason: Mids exposes the separate five-stack Storm Brewing state and uses its authored tagged chance modifiers without simulating attack events.
+  evidence_reference: powers/temporary_powers/temporary_powers/stormblast_stormbrewing.json
+- family: storm_high_winds
+  reason: Mids exposes the temporary High Winds state for Storm Cell as an explicit player-selected scenario using the imported wind-speed power.
+  evidence_reference: powers/redirects/storm_blast/stormcell_windspeed.json
+- family: storm_high_winds_sentinel
+  reason: Mids exposes the Sentinel-specific High Winds state for Storm Cell using its imported wind-speed power.
+  evidence_reference: powers/redirects/storm_blast/stormcell_windspeed_sentinel.json
+- family: arcane_power
+  reason: Arcane Proc is an auto-issued event power; Mids exposes its next-Arcane-Bolt state as an explicit off-by-default planner toggle.
+  evidence_reference: powers/pool/sorcery/arcane_proc.json
+- family: seismic_shockwaves_blaster
+  reason: Mids exposes the temporary Blaster Seismic Shockwaves state as a curated toggle linked to its authored buff payload.
+  evidence_reference: powers/blaster_ranged/seismic_blast/shockwaves.json
+- family: seismic_shockwaves_corruptor
+  reason: Mids exposes the temporary Corruptor Seismic Shockwaves state as a curated toggle linked to its authored buff payload.
+  evidence_reference: powers/corruptor_ranged/seismic_blast/shockwaves.json
+- family: seismic_shockwaves_defender
+  reason: Mids exposes the temporary Defender Seismic Shockwaves state as a curated toggle linked to its authored buff payload.
+  evidence_reference: powers/defender_ranged/seismic_blast/shockwaves.json
+- family: seismic_shockwaves_sentinel
+  reason: Mids exposes the temporary Sentinel Seismic Shockwaves state as a curated toggle linked to its authored buff payload.
+  evidence_reference: powers/sentinel_ranged/seismic_blast/shockwaves.json
+- family: pack_mentality
+  reason: Mids tracks Beast Mastery Pack Mentality stacks and exact hidden payload.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: insight
+  reason: Mids exposes Psionic Melee Insight and its exact hidden payload.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json
+- family: fast_mode
+  reason: Mids exposes Titan Weapons Momentum under its historical Fast_Mode identity.
+  evidence_reference: DatabaseBuilderInputs/Evidence/homecoming-planner-state-parity.json

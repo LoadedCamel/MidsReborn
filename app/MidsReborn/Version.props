@@ -1,0 +1,16 @@
+<Project>
+  <!--
+    This is the single, source-controlled application release identity used by
+    Visual Studio, dotnet, CI, Windows file metadata, and the Mids UI.
+
+    Advancing to another distributed build is an intentional reviewed change:
+      - prerelease: set VersionSuffix (for example beta.4) and increment ReleaseRevision
+      - stable: clear VersionSuffix and increment ReleaseRevision
+  -->
+  <PropertyGroup>
+    <VersionPrefix>4.0.0</VersionPrefix>
+    <VersionSuffix>beta.4</VersionSuffix>
+    <ReleaseRevision>4</ReleaseRevision>
+    <MidsReleaseLabel>Final Beta</MidsReleaseLabel>
+  </PropertyGroup>
+</Project>

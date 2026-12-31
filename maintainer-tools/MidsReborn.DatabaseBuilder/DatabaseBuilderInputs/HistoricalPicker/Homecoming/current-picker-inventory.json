@@ -1,0 +1,4778 @@
+{
+  "schemaVersion": 1,
+  "provider": "homecoming",
+  "sourcePath": "MidsReborn/Databases/Homecoming/I12.mhd",
+  "sourceSha256": "72c3db2eec6e9be67647e2d29742b59ea48a6035c2d30513652b5f223ae5f147",
+  "sourceBranch": "working-tree",
+  "sourceRevision": "5ea39695e8ccea449964e6df88ab721640db5dd9",
+  "entries": [
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Born_In_Battle",
+      "targetKey": "power:Temporary_Powers.Accolades.Born_In_Battle",
+      "displayName": "Born In Battle",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 0
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Demonic_Aura",
+      "targetKey": "power:Temporary_Powers.Accolades.Demonic_Aura",
+      "displayName": "Demonic Aura",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 1
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Eye_of_the_Magus",
+      "targetKey": "power:Temporary_Powers.Accolades.Eye_of_the_Magus",
+      "displayName": "Eye of the Magus",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 2
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Force_of_Nature",
+      "targetKey": "power:Temporary_Powers.Accolades.Force_of_Nature",
+      "displayName": "Force of Nature",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 3
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve",
+      "targetKey": "power:Temporary_Powers.Accolades.Freedom_Phalanx_Reserve",
+      "displayName": "Freedom Phalanx Reserve",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 4
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones",
+      "targetKey": "power:Temporary_Powers.Accolades.Geas_of_the_Kind_Ones",
+      "displayName": "Geas of the Kind Ones",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 5
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.High_Pain_Threshold",
+      "targetKey": "power:Temporary_Powers.Accolades.High_Pain_Threshold",
+      "displayName": "High Pain Threshold",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 6
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Invader",
+      "targetKey": "power:Temporary_Powers.Accolades.Invader",
+      "displayName": "Invader",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 7
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Iron_Man",
+      "targetKey": "power:Temporary_Powers.Accolades.Iron_Man",
+      "displayName": "Iron Man",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 8
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Labyrinth_Conqueror",
+      "targetKey": "power:Temporary_Powers.Accolades.Labyrinth_Conqueror",
+      "displayName": "Conqueror of the Labyrinth",
+      "surface": "accolade",
+      "audience": "all",
+      "order": 9
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Marshall",
+      "targetKey": "power:Temporary_Powers.Accolades.Marshall",
+      "displayName": "Marshal",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 10
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Mazebreaker",
+      "targetKey": "power:Temporary_Powers.Accolades.Mazebreaker",
+      "displayName": "Mazebreaker",
+      "surface": "accolade",
+      "audience": "all",
+      "order": 11
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Megalomaniac",
+      "targetKey": "power:Temporary_Powers.Accolades.Megalomaniac",
+      "displayName": "Megalomaniac",
+      "surface": "accolade",
+      "audience": "villain_side",
+      "order": 12
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Portal_Jockey",
+      "targetKey": "power:Temporary_Powers.Accolades.Portal_Jockey",
+      "displayName": "Portal Jockey",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 13
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.RIWE_Accolade_Power",
+      "targetKey": "power:Temporary_Powers.Accolades.RIWE_Accolade_Power",
+      "displayName": "Elusive Mind",
+      "surface": "accolade",
+      "audience": "all",
+      "order": 14
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.SFC_Accolade_Power",
+      "targetKey": "power:Temporary_Powers.Accolades.SFC_Accolade_Power",
+      "displayName": "Sheer Willpower",
+      "surface": "accolade",
+      "audience": "all",
+      "order": 15
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Super_Patriot",
+      "targetKey": "power:Temporary_Powers.Accolades.Super_Patriot",
+      "displayName": "Super Patriot",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 16
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Task_Force_Commander",
+      "targetKey": "power:Temporary_Powers.Accolades.Task_Force_Commander",
+      "displayName": "Task Force Commander",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 17
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.The_Atlas_Medallion",
+      "targetKey": "power:Temporary_Powers.Accolades.The_Atlas_Medallion",
+      "displayName": "The Atlas Medallion",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 18
+    },
+    {
+      "legacyIdentity": "accolade:Temporary_Powers.Accolades.Vanguard_Medal",
+      "targetKey": "power:Temporary_Powers.Accolades.Vanguard_Medal",
+      "displayName": "Vanguard Medal",
+      "surface": "accolade",
+      "audience": "hero_side",
+      "order": 19
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Combat_Shield",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Combat_Shield",
+      "displayName": "Combat Shield",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 0
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Greater",
+      "displayName": "Frozen Hand of Death",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 1
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_ColdNegative_Resistance_Lesser",
+      "displayName": "Cold Hand of Death",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 2
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Greater",
+      "displayName": "Cimeroran Citizen",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 3
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Damage_Resistance_Lesser",
+      "displayName": "Cimeroran",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 4
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Greater",
+      "displayName": "Elite Ranger",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 5
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_DPS_Buff_Lesser",
+      "displayName": "Ranger",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 6
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Greater",
+      "displayName": "Master Predator",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 7
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Improved_Recharge_Time_Lesser",
+      "displayName": "Predator",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 8
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Greater",
+      "displayName": "Expert Duelist",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 9
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Increase_Endurance_Lesser",
+      "displayName": "Duelist",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 10
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Greater",
+      "displayName": "Frequent Commuter",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 11
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Movement_Increase_Lesser",
+      "displayName": "Commuter",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 12
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Greater",
+      "displayName": "Master Psychologist",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 13
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Day_Job_Psionic_Resistance_Lesser",
+      "displayName": "Psychologist",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 14
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Pilot_Greater",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Pilot_Greater",
+      "displayName": "Experienced Pilot",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 15
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Pilot_Lesser",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Pilot_Lesser",
+      "displayName": "Pilot",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 16
+    },
+    {
+      "legacyIdentity": "day_job:Temporary_Powers.Day_Job_Powers.Time_Traveler",
+      "targetKey": "power:Temporary_Powers.Day_Job_Powers.Time_Traveler",
+      "displayName": "Time Lord\u0027s Boon",
+      "surface": "day_job",
+      "audience": "all",
+      "order": 17
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Boost",
+      "targetKey": "power:Incarnate.Alpha.Agility_Boost",
+      "displayName": "Agility Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 0
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Agility_Core_Boost",
+      "displayName": "Agility Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 1
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Agility_Core_Paragon",
+      "displayName": "Agility Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 2
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Agility_Partial_Core_Revamp",
+      "displayName": "Agility Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 3
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Agility_Partial_Radial_Revamp",
+      "displayName": "Agility Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 4
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Agility_Radial_Boost",
+      "displayName": "Agility Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 5
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Agility_Radial_Paragon",
+      "displayName": "Agility Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 6
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Agility_Total_Core_Revamp",
+      "displayName": "Agility Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 7
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Agility_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Agility_Total_Radial_Revamp",
+      "displayName": "Agility Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 8
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Boost",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Boost",
+      "displayName": "Cardiac Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 9
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Core_Boost",
+      "displayName": "Cardiac Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 10
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Core_Paragon",
+      "displayName": "Cardiac Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 11
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Partial_Core_Revamp",
+      "displayName": "Cardiac Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 12
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Partial_Radial_Revamp",
+      "displayName": "Cardiac Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 13
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Radial_Boost",
+      "displayName": "Cardiac Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 14
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Radial_Paragon",
+      "displayName": "Cardiac Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 15
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Total_Core_Revamp",
+      "displayName": "Cardiac Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 16
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Cardiac_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Cardiac_Total_Radial_Revamp",
+      "displayName": "Cardiac Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 17
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Boost",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Boost",
+      "displayName": "Intuition Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 18
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Core_Boost",
+      "displayName": "Intuition Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 19
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Core_Paragon",
+      "displayName": "Intuition Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 20
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Partial_Core_Revamp",
+      "displayName": "Intuition Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 21
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Partial_Radial_Revamp",
+      "displayName": "Intuition Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 22
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Radial_Boost",
+      "displayName": "Intuition Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 23
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Radial_Paragon",
+      "displayName": "Intuition Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 24
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Total_Core_Revamp",
+      "displayName": "Intuition Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 25
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Intuition_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Intuition_Total_Radial_Revamp",
+      "displayName": "Intuition Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 26
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Boost",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Boost",
+      "displayName": "Musculature Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 27
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Core_Boost",
+      "displayName": "Musculature Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 28
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Core_Paragon",
+      "displayName": "Musculature Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 29
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Partial_Core_Revamp",
+      "displayName": "Musculature Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 30
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Partial_Radial_Revamp",
+      "displayName": "Musculature Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 31
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Radial_Boost",
+      "displayName": "Musculature Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 32
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Radial_Paragon",
+      "displayName": "Musculature Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 33
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Total_Core_Revamp",
+      "displayName": "Musculature Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 34
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Musculature_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Musculature_Total_Radial_Revamp",
+      "displayName": "Musculature Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 35
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Boost",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Boost",
+      "displayName": "Nerve Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 36
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Core_Boost",
+      "displayName": "Nerve Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 37
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Core_Paragon",
+      "displayName": "Nerve Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 38
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Partial_Core_Revamp",
+      "displayName": "Nerve Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 39
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Partial_Radial_Revamp",
+      "displayName": "Nerve Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 40
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Radial_Boost",
+      "displayName": "Nerve Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 41
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Radial_Paragon",
+      "displayName": "Nerve Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 42
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Total_Core_Revamp",
+      "displayName": "Nerve Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 43
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Nerve_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Nerve_Total_Radial_Revamp",
+      "displayName": "Nerve Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 44
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Boost",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Boost",
+      "displayName": "Resilient Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 45
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Core_Boost",
+      "displayName": "Resilient Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 46
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Core_Paragon",
+      "displayName": "Resilient Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 47
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Partial_Core_Revamp",
+      "displayName": "Resilient Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 48
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Partial_Radial_Revamp",
+      "displayName": "Resilient Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 49
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Radial_Boost",
+      "displayName": "Resilient Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 50
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Radial_Paragon",
+      "displayName": "Resilient Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 51
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Total_Core_Revamp",
+      "displayName": "Resilient Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 52
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Resilient_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Resilient_Total_Radial_Revamp",
+      "displayName": "Resilient Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 53
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Boost",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Boost",
+      "displayName": "Spiritual Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 54
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Core_Boost",
+      "displayName": "Spiritual Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 55
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Core_Paragon",
+      "displayName": "Spiritual Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 56
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Partial_Core_Revamp",
+      "displayName": "Spiritual Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 57
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Partial_Radial_Revamp",
+      "displayName": "Spiritual Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 58
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Radial_Boost",
+      "displayName": "Spiritual Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 59
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Radial_Paragon",
+      "displayName": "Spiritual Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 60
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Total_Core_Revamp",
+      "displayName": "Spiritual Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 61
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Spiritual_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Spiritual_Total_Radial_Revamp",
+      "displayName": "Spiritual Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 62
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Boost",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Boost",
+      "displayName": "Vigor Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 63
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Core_Boost",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Core_Boost",
+      "displayName": "Vigor Core Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 64
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Core_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Core_Paragon",
+      "displayName": "Vigor Core Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 65
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Partial_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Partial_Core_Revamp",
+      "displayName": "Vigor Partial Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 66
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Partial_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Partial_Radial_Revamp",
+      "displayName": "Vigor Partial Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 67
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Radial_Boost",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Radial_Boost",
+      "displayName": "Vigor Radial Boost",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 68
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Radial_Paragon",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Radial_Paragon",
+      "displayName": "Vigor Radial Paragon",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 69
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Total_Core_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Total_Core_Revamp",
+      "displayName": "Vigor Total Core Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 70
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Alpha.Vigor_Total_Radial_Revamp",
+      "targetKey": "power:Incarnate.Alpha.Vigor_Total_Radial_Revamp",
+      "displayName": "Vigor Total Radial Revamp",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 71
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Core_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Core_Epiphany",
+      "displayName": "Ageless Core Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 72
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Core_Invocation",
+      "displayName": "Ageless Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 73
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Invocation",
+      "displayName": "Ageless Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 74
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Partial_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Partial_Core_Invocation",
+      "displayName": "Ageless Partial Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 75
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Partial_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Partial_Radial_Invocation",
+      "displayName": "Ageless Partial Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 76
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Radial_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Radial_Epiphany",
+      "displayName": "Ageless Radial Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 77
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Radial_Invocation",
+      "displayName": "Ageless Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 78
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Total_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Total_Core_Invocation",
+      "displayName": "Ageless Total Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 79
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Ageless_Total_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Ageless_Total_Radial_Invocation",
+      "displayName": "Ageless Total Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 80
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Core_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Core_Epiphany",
+      "displayName": "Barrier Core Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 81
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Core_Invocation",
+      "displayName": "Barrier Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 82
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Invocation",
+      "displayName": "Barrier Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 83
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Partial_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Partial_Core_Invocation",
+      "displayName": "Barrier Partial Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 84
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Partial_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Partial_Radial_Invocation",
+      "displayName": "Barrier Partial Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 85
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Radial_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Radial_Epiphany",
+      "displayName": "Barrier Radial Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 86
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Radial_Invocation",
+      "displayName": "Barrier Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 87
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Total_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Total_Core_Invocation",
+      "displayName": "Barrier Total Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 88
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Barrier_Total_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Barrier_Total_Radial_Invocation",
+      "displayName": "Barrier Total Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 89
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Core_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Core_Epiphany",
+      "displayName": "Clarion Core Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 90
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Core_Invocation",
+      "displayName": "Clarion Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 91
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Invocation",
+      "displayName": "Clarion Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 92
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Partial_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Partial_Core_Invocation",
+      "displayName": "Clarion Partial Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 93
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Partial_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Partial_Radial_Invocation",
+      "displayName": "Clarion Partial Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 94
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Radial_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Radial_Epiphany",
+      "displayName": "Clarion Radial Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 95
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Radial_Invocation",
+      "displayName": "Clarion Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 96
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Total_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Total_Core_Invocation",
+      "displayName": "Clarion Total Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 97
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Clarion_Total_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Clarion_Total_Radial_Invocation",
+      "displayName": "Clarion Total Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 98
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Core_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Core_Epiphany",
+      "displayName": "Incandescence Core Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 99
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Core_Invocation",
+      "displayName": "Incandescence Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 100
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Invocation",
+      "displayName": "Incandescence Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 101
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Partial_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Partial_Core_Invocation",
+      "displayName": "Incandescence Partial Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 102
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Partial_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Partial_Radial_Invocation",
+      "displayName": "Incandescence Partial Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 103
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Radial_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Radial_Epiphany",
+      "displayName": "Incandescence Radial Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 104
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Radial_Invocation",
+      "displayName": "Incandescence Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 105
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Total_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Total_Core_Invocation",
+      "displayName": "Incandescence Total Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 106
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Incandescence_Total_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Incandescence_Total_Radial_Invocation",
+      "displayName": "Incandescence Total Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 107
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Core_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Core_Epiphany",
+      "displayName": "Rebirth Core Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 108
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Core_Invocation",
+      "displayName": "Rebirth Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 109
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Invocation",
+      "displayName": "Rebirth Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 110
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Partial_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Partial_Core_Invocation",
+      "displayName": "Rebirth Partial Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 111
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Partial_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Partial_Radial_Invocation",
+      "displayName": "Rebirth Partial Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 112
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Radial_Epiphany",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Radial_Epiphany",
+      "displayName": "Rebirth Radial Epiphany",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 113
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Radial_Invocation",
+      "displayName": "Rebirth Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 114
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Total_Core_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Total_Core_Invocation",
+      "displayName": "Rebirth Total Core Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 115
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Destiny.Rebirth_Total_Radial_Invocation",
+      "targetKey": "power:Incarnate.Destiny.Rebirth_Total_Radial_Invocation",
+      "displayName": "Rebirth Total Radial Invocation",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 116
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Core_Embodiment",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Core_Embodiment",
+      "displayName": "Assault Core Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 117
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Core_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Core_Genome",
+      "displayName": "Assault Core Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 118
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Genome",
+      "displayName": "Assault Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 119
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Partial_Core_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Partial_Core_Graft",
+      "displayName": "Assault Partial Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 120
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Partial_Radial_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Partial_Radial_Graft",
+      "displayName": "Assault Partial Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 121
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Radial_Embodiment",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Radial_Embodiment",
+      "displayName": "Assault Radial Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 122
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Radial_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Radial_Genome",
+      "displayName": "Assault Radial Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 123
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Total_Core_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Total_Core_Graft",
+      "displayName": "Assault Total Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 124
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Assault_Total_Radial_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Assault_Total_Radial_Graft",
+      "displayName": "Assault Total Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 125
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Core_Embodiment",
+      "targetKey": "power:Incarnate.Hybrid.Control_Core_Embodiment",
+      "displayName": "Control Core Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 126
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Core_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Control_Core_Genome",
+      "displayName": "Control Core Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 127
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Control_Genome",
+      "displayName": "Control Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 128
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Partial_Core_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Control_Partial_Core_Graft",
+      "displayName": "Control Partial Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 129
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Partial_Radial_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Control_Partial_Radial_Graft",
+      "displayName": "Control Partial Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 130
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Radial_Embodiment",
+      "targetKey": "power:Incarnate.Hybrid.Control_Radial_Embodiment",
+      "displayName": "Control Radial Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 131
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Radial_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Control_Radial_Genome",
+      "displayName": "Control Radial Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 132
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Total_Core_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Control_Total_Core_Graft",
+      "displayName": "Control Total Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 133
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Control_Total_Radial_Graft",
+      "targetKey": "power:Incarnate.Hybrid.Control_Total_Radial_Graft",
+      "displayName": "Control Total Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 134
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_1",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_1",
+      "displayName": "Melee Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 135
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_2",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_2",
+      "displayName": "Melee Core Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 136
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_3",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_3",
+      "displayName": "Melee Radial Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 137
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_4",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_4",
+      "displayName": "Melee Total Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 138
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_5",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_5",
+      "displayName": "Melee Partial Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 139
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_6",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_6",
+      "displayName": "Melee Partial Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 140
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_7",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_7",
+      "displayName": "Melee Total Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 141
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_8",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_8",
+      "displayName": "Melee Core Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 142
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Melee_Genome_9",
+      "targetKey": "power:Incarnate.Hybrid.Melee_Genome_9",
+      "displayName": "Melee Radial Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 143
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome",
+      "displayName": "Support Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 144
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_2",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_2",
+      "displayName": "Support Core Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 145
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_3",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_3",
+      "displayName": "Support Radial Genome",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 146
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_4",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_4",
+      "displayName": "Support Total Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 147
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_5",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_5",
+      "displayName": "Support Partial Core Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 148
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_6",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_6",
+      "displayName": "Support Partial Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 149
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_7",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_7",
+      "displayName": "Support Total Radial Graft",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 150
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_8",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_8",
+      "displayName": "Support Core Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 151
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Hybrid.Support_Genome_9",
+      "targetKey": "power:Incarnate.Hybrid.Support_Genome_9",
+      "displayName": "Support Radial Embodiment",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 152
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Core_Flawless_Interface",
+      "displayName": "Cognitive Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 153
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Core_Interface",
+      "displayName": "Cognitive Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 154
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Interface",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Interface",
+      "displayName": "Cognitive Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 155
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Partial_Core_Conversion",
+      "displayName": "Cognitive Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 156
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Partial_Radial_Conversion",
+      "displayName": "Cognitive Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 157
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Radial_Flawless_Interface",
+      "displayName": "Cognitive Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 158
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Radial_Interface",
+      "displayName": "Cognitive Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 159
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Total_Core_Conversion",
+      "displayName": "Cognitive Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 160
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Cognitive_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Cognitive_Total_Radial_Conversion",
+      "displayName": "Cognitive Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 161
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Core_Flawless_Interface",
+      "displayName": "Degenerative Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 162
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Core_Interface",
+      "displayName": "Degenerative Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 163
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Interface",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Interface",
+      "displayName": "Degenerative Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 164
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Partial_Core_Conversion",
+      "displayName": "Degenerative Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 165
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Partial_Radial_Conversion",
+      "displayName": "Degenerative Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 166
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Radial_Flawless_Interface",
+      "displayName": "Degenerative Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 167
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Radial_Interface",
+      "displayName": "Degenerative Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 168
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Total_Core_Conversion",
+      "displayName": "Degenerative Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 169
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Degenerative_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Degenerative_Total_Radial_Conversion",
+      "displayName": "Degenerative Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 170
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Core_Flawless_Interface",
+      "displayName": "Diamagnetic Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 171
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Core_Interface",
+      "displayName": "Diamagnetic Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 172
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Interface",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Interface",
+      "displayName": "Diamagnetic Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 173
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Partial_Core_Conversion",
+      "displayName": "Diamagnetic Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 174
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Partial_Radial_Conversion",
+      "displayName": "Diamagnetic Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 175
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Radial_Flawless_Interface",
+      "displayName": "Diamagnetic Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 176
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Radial_Interface",
+      "displayName": "Diamagnetic Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 177
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Total_Core_Conversion",
+      "displayName": "Diamagnetic Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 178
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Diamagnetic_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Diamagnetic_Total_Radial_Conversion",
+      "displayName": "Diamagnetic Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 179
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Core_Flawless_Interface",
+      "displayName": "Gravitic Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 180
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Core_Interface",
+      "displayName": "Gravitic Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 181
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Interface",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Interface",
+      "displayName": "Gravitic Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 182
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Partial_Core_Conversion",
+      "displayName": "Gravitic Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 183
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Partial_Radial_Conversion",
+      "displayName": "Gravitic Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 184
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Radial_Flawless_Interface",
+      "displayName": "Gravitic Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 185
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Radial_Interface",
+      "displayName": "Gravitic Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 186
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Total_Core_Conversion",
+      "displayName": "Gravitic Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 187
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Gravitic_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Gravitic_Total_Radial_Conversion",
+      "displayName": "Gravitic Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 188
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Core_Flawless_Interface",
+      "displayName": "Paralytic Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 189
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Core_Interface",
+      "displayName": "Paralytic Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 190
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Interface",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Interface",
+      "displayName": "Paralytic Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 191
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Partial_Core_Conversion",
+      "displayName": "Paralytic Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 192
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Partial_Radial_Conversion",
+      "displayName": "Paralytic Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 193
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Radial_Flawless_Interface",
+      "displayName": "Paralytic Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 194
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Radial_Interface",
+      "displayName": "Paralytic Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 195
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Total_Core_Conversion",
+      "displayName": "Paralytic Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 196
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Paralytic_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Paralytic_Total_Radial_Conversion",
+      "displayName": "Paralytic Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 197
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Core_Flawless_Interface",
+      "displayName": "Preemptive Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 198
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Core_Interface",
+      "displayName": "Preemptive Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 199
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Interface",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Interface",
+      "displayName": "Preemptive Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 200
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Partial_Core_Conversion",
+      "displayName": "Preemptive Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 201
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Partial_Radial_Conversion",
+      "displayName": "Preemptive Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 202
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Radial_Flawless_Interface",
+      "displayName": "Preemptive Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 203
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Radial_Interface",
+      "displayName": "Preemptive Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 204
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Total_Core_Conversion",
+      "displayName": "Preemptive Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 205
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Preemptive_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Preemptive_Total_Radial_Conversion",
+      "displayName": "Preemptive Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 206
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Reactive_Core_Flawless_Interface",
+      "displayName": "Reactive Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 207
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Reactive_Core_Interface",
+      "displayName": "Reactive Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 208
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Interface",
+      "targetKey": "power:Incarnate.Interface.Reactive_Interface",
+      "displayName": "Reactive Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 209
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Reactive_Partial_Core_Conversion",
+      "displayName": "Reactive Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 210
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Reactive_Partial_Radial_Conversion",
+      "displayName": "Reactive Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 211
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Reactive_Radial_Flawless_Interface",
+      "displayName": "Reactive Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 212
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Reactive_Radial_Interface",
+      "displayName": "Reactive Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 213
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Reactive_Total_Core_Conversion",
+      "displayName": "Reactive Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 214
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Reactive_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Reactive_Total_Radial_Conversion",
+      "displayName": "Reactive Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 215
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Core_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Spectral_Core_Flawless_Interface",
+      "displayName": "Spectral Core Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 216
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Core_Interface",
+      "targetKey": "power:Incarnate.Interface.Spectral_Core_Interface",
+      "displayName": "Spectral Core Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 217
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Interface",
+      "targetKey": "power:Incarnate.Interface.Spectral_Interface",
+      "displayName": "Spectral Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 218
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Partial_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Spectral_Partial_Core_Conversion",
+      "displayName": "Spectral Partial Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 219
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Partial_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Spectral_Partial_Radial_Conversion",
+      "displayName": "Spectral Partial Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 220
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Radial_Flawless_Interface",
+      "targetKey": "power:Incarnate.Interface.Spectral_Radial_Flawless_Interface",
+      "displayName": "Spectral Radial Flawless Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 221
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Radial_Interface",
+      "targetKey": "power:Incarnate.Interface.Spectral_Radial_Interface",
+      "displayName": "Spectral Radial Interface",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 222
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Total_Core_Conversion",
+      "targetKey": "power:Incarnate.Interface.Spectral_Total_Core_Conversion",
+      "displayName": "Spectral Total Core Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 223
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Interface.Spectral_Total_Radial_Conversion",
+      "targetKey": "power:Incarnate.Interface.Spectral_Total_Radial_Conversion",
+      "displayName": "Spectral Total Radial Conversion",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 224
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Core_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Core_Final_Judgement",
+      "displayName": "Cryonic Core Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 225
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Core_Judgement",
+      "displayName": "Cryonic Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 226
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Judgement",
+      "displayName": "Cryonic Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 227
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Partial_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Partial_Core_Judgement",
+      "displayName": "Cryonic Partial Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 228
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Partial_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Partial_Radial_Judgement",
+      "displayName": "Cryonic Partial Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 229
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Radial_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Radial_Final_Judgement",
+      "displayName": "Cryonic Radial Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 230
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Radial_Judgement",
+      "displayName": "Cryonic Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 231
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Total_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Total_Core_Judgement",
+      "displayName": "Cryonic Total Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 232
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Cryonic_Total_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Cryonic_Total_Radial_Judgement",
+      "displayName": "Cryonic Total Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 233
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Core_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Core_Final_Judgement",
+      "displayName": "Ion Core Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 234
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Core_Judgement",
+      "displayName": "Ion Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 235
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Judgement",
+      "displayName": "Ion Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 236
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Partial_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Partial_Core_Judgement",
+      "displayName": "Ion Partial Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 237
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Partial_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Partial_Radial_Judgement",
+      "displayName": "Ion Partial Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 238
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Radial_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Radial_Final_Judgement",
+      "displayName": "Ion Radial Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 239
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Radial_Judgement",
+      "displayName": "Ion Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 240
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Total_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Total_Core_Judgement",
+      "displayName": "Ion Total Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 241
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Ion_Total_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Ion_Total_Radial_Judgement",
+      "displayName": "Ion Total Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 242
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Core_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Core_Final_Judgement",
+      "displayName": "Mighty Core Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 243
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Core_Judgement",
+      "displayName": "Mighty Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 244
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Judgement",
+      "displayName": "Mighty Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 245
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Partial_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Partial_Core_Judgement",
+      "displayName": "Mighty Partial Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 246
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Partial_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Partial_Radial_Judgement",
+      "displayName": "Mighty Partial Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 247
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Radial_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Radial_Final_Judgement",
+      "displayName": "Mighty Radial Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 248
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Radial_Judgement",
+      "displayName": "Mighty Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 249
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Total_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Total_Core_Judgement",
+      "displayName": "Mighty Total Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 250
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Mighty_Total_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Mighty_Total_Radial_Judgement",
+      "displayName": "Mighty Total Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 251
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Core_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Core_Final_Judgement",
+      "displayName": "Pyronic Core Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 252
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Core_Judgement",
+      "displayName": "Pyronic Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 253
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Judgement",
+      "displayName": "Pyronic Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 254
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Partial_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Partial_Core_Judgement",
+      "displayName": "Pyronic Partial Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 255
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Partial_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Partial_Radial_Judgement",
+      "displayName": "Pyronic Partial Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 256
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Radial_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Radial_Final_Judgement",
+      "displayName": "Pyronic Radial Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 257
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Radial_Judgement",
+      "displayName": "Pyronic Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 258
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Total_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Total_Core_Judgement",
+      "displayName": "Pyronic Total Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 259
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Pyronic_Total_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Pyronic_Total_Radial_Judgement",
+      "displayName": "Pyronic Total Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 260
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Core_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Core_Final_Judgement",
+      "displayName": "Void Core Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 261
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Core_Judgement",
+      "displayName": "Void Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 262
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Judgement",
+      "displayName": "Void Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 263
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Partial_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Partial_Core_Judgement",
+      "displayName": "Void Partial Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 264
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Partial_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Partial_Radial_Judgement",
+      "displayName": "Void Partial Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 265
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Radial_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Radial_Final_Judgement",
+      "displayName": "Void Radial Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 266
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Radial_Judgement",
+      "displayName": "Void Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 267
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Total_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Total_Core_Judgement",
+      "displayName": "Void Total Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 268
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Void_Total_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Void_Total_Radial_Judgement",
+      "displayName": "Void Total Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 269
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Core_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Core_Final_Judgement",
+      "displayName": "Vorpal Core Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 270
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Core_Judgement",
+      "displayName": "Vorpal Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 271
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Judgement",
+      "displayName": "Vorpal Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 272
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Partial_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Partial_Core_Judgement",
+      "displayName": "Vorpal Partial Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 273
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Partial_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Partial_Radial_Judgement",
+      "displayName": "Vorpal Partial Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 274
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Radial_Final_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Radial_Final_Judgement",
+      "displayName": "Vorpal Radial Final Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 275
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Radial_Judgement",
+      "displayName": "Vorpal Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 276
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Total_Core_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Total_Core_Judgement",
+      "displayName": "Vorpal Total Core Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 277
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Judgement.Vorpal_Total_Radial_Judgement",
+      "targetKey": "power:Incarnate.Judgement.Vorpal_Total_Radial_Judgement",
+      "displayName": "Vorpal Total Radial Judgement",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 278
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Ally",
+      "displayName": "Arachnos Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 279
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Core_Ally",
+      "displayName": "Arachnos Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 280
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Core_Superior_Ally",
+      "displayName": "Arachnos Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 281
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Partial_Core_Improved_Ally",
+      "displayName": "Arachnos Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 282
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Partial_Radial_Improved_Ally",
+      "displayName": "Arachnos Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 283
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Radial_Ally",
+      "displayName": "Arachnos Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 284
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Radial_Superior_Ally",
+      "displayName": "Arachnos Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 285
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Total_Core_Improved_Ally",
+      "displayName": "Arachnos Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 286
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Arachnos_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Arachnos_Total_Radial_Improved_Ally",
+      "displayName": "Arachnos Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 287
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Ally",
+      "displayName": "Banished Pantheon Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 288
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Core_Ally",
+      "displayName": "Banished Pantheon Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 289
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Core_Superior_Ally",
+      "displayName": "Banished Pantheon Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 290
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Partial_Core_Improved_Ally",
+      "displayName": "Banished Pantheon Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 291
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Partial_Radial_Improved_Ally",
+      "displayName": "Banished Pantheon Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 292
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Radial_Ally",
+      "displayName": "Banished Pantheon Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 293
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Radial_Superior_Ally",
+      "displayName": "Banished Pantheon Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 294
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Total_Core_Improved_Ally",
+      "displayName": "Banished Pantheon Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 295
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Banished_Pantheon_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Banished_Pantheon_Total_Radial_Improved_Ally",
+      "displayName": "Banished Pantheon Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 296
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Ally",
+      "displayName": "Carnival Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 297
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Core_Ally",
+      "displayName": "Carnival Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 298
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Core_Superior_Ally",
+      "displayName": "Carnival Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 299
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Partial_Core_Improved_Ally",
+      "displayName": "Carnival Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 300
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Partial_Radial_Improved_Ally",
+      "displayName": "Carnival Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 301
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Radial_Ally",
+      "displayName": "Carnival Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 302
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Radial_Superior_Ally",
+      "displayName": "Carnival Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 303
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Total_Core_Improved_Ally",
+      "displayName": "Carnival Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 304
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Carnival_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Carnival_Total_Radial_Improved_Ally",
+      "displayName": "Carnival Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 305
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Ally",
+      "displayName": "Cimeroran Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 306
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Core_Ally",
+      "displayName": "Cimeroran Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 307
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Core_Superior_Ally",
+      "displayName": "Cimeroran Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 308
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Partial_Core_Improved_Ally",
+      "displayName": "Cimeroran Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 309
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Partial_Radial_Improved_Ally",
+      "displayName": "Cimeroran Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 310
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Radial_Ally",
+      "displayName": "Cimeroran Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 311
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Radial_Superior_Ally",
+      "displayName": "Cimeroran Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 312
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Total_Core_Improved_Ally",
+      "displayName": "Cimeroran Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 313
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Cimeroran_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Cimeroran_Total_Radial_Improved_Ally",
+      "displayName": "Cimeroran Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 314
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Ally",
+      "displayName": "Clockwork Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 315
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Core_Ally",
+      "displayName": "Clockwork Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 316
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Core_Superior_Ally",
+      "displayName": "Clockwork Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 317
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Partial_Core_Improved_Ally",
+      "displayName": "Clockwork Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 318
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Partial_Radial_Improved_Ally",
+      "displayName": "Clockwork Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 319
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Radial_Ally",
+      "displayName": "Clockwork Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 320
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Radial_Superior_Ally",
+      "displayName": "Clockwork Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 321
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Total_Core_Improved_Ally",
+      "displayName": "Clockwork Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 322
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Clockwork_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Clockwork_Total_Radial_Improved_Ally",
+      "displayName": "Clockwork Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 323
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Ally",
+      "displayName": "Demons Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 324
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Core_Ally",
+      "displayName": "Demons Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 325
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Core_Superior_Ally",
+      "displayName": "Demons Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 326
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Partial_Core_Improved_Ally",
+      "displayName": "Demons Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 327
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Partial_Radial_Improved_Ally",
+      "displayName": "Demons Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 328
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Radial_Ally",
+      "displayName": "Demons Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 329
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Radial_Superior_Ally",
+      "displayName": "Demons Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 330
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Total_Core_Improved_Ally",
+      "displayName": "Demons Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 331
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Demons_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Demons_Total_Radial_Improved_Ally",
+      "displayName": "Demons Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 332
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Ally",
+      "displayName": "IDF Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 333
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Core_Ally",
+      "displayName": "IDF Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 334
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Core_Superior_Ally",
+      "displayName": "IDF Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 335
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Partial_Core_Improved_Ally",
+      "displayName": "IDF Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 336
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Partial_Radial_Improved_Ally",
+      "displayName": "IDF Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 337
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Radial_Ally",
+      "displayName": "IDF Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 338
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Radial_Superior_Ally",
+      "displayName": "IDF Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 339
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Total_Core_Improved_Ally",
+      "displayName": "IDF Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 340
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.IDF_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.IDF_Total_Radial_Improved_Ally",
+      "displayName": "IDF Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 341
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Ally",
+      "displayName": "Knives of Vengeance Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 342
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Core_Ally",
+      "displayName": "Knives of Vengeance Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 343
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Core_Superior_Ally",
+      "displayName": "Knives of Vengeance Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 344
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Partial_Core_Improved_Ally",
+      "displayName": "Knives of Vengeance Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 345
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Partial_Radial_Improved_Ally",
+      "displayName": "Knives of Vengeance Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 346
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Radial_Ally",
+      "displayName": "Knives of Vengeance Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 347
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Radial_Superior_Ally",
+      "displayName": "Knives of Vengeance Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 348
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Total_Core_Improved_Ally",
+      "displayName": "Knives of Vengeance Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 349
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Knives_of_Vengeance_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Knives_of_Vengeance_Total_Radial_Improved_Ally",
+      "displayName": "Knives of Vengeance Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 350
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Ally",
+      "displayName": "Longbow Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 351
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Core_Ally",
+      "displayName": "Longbow Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 352
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Core_Superior_Ally",
+      "displayName": "Longbow Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 353
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Partial_Core_Improved_Ally",
+      "displayName": "Longbow Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 354
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Partial_Radial_Improved_Ally",
+      "displayName": "Longbow Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 355
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Radial_Ally",
+      "displayName": "Longbow Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 356
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Radial_Superior_Ally",
+      "displayName": "Longbow Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 357
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Total_Core_Improved_Ally",
+      "displayName": "Longbow Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 358
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Longbow_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Longbow_Total_Radial_Improved_Ally",
+      "displayName": "Longbow Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 359
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Ally",
+      "displayName": "Nemesis Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 360
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Core_Ally",
+      "displayName": "Nemesis Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 361
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Core_Superior_Ally",
+      "displayName": "Nemesis Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 362
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Partial_Core_Improved_Ally",
+      "displayName": "Nemesis Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 363
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Partial_Radial_Improved_Ally",
+      "displayName": "Nemesis Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 364
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Radial_Ally",
+      "displayName": "Nemesis Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 365
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Radial_Superior_Ally",
+      "displayName": "Nemesis Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 366
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Total_Core_Improved_Ally",
+      "displayName": "Nemesis Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 367
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Nemesis_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Nemesis_Total_Radial_Improved_Ally",
+      "displayName": "Nemesis Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 368
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Ally",
+      "displayName": "Phantom Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 369
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Core_Ally",
+      "displayName": "Phantom Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 370
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Core_Superior_Ally",
+      "displayName": "Phantom Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 371
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Partial_Core_Improved_Ally",
+      "displayName": "Phantom Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 372
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Partial_Radial_Improved_Ally",
+      "displayName": "Phantom Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 373
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Radial_Ally",
+      "displayName": "Phantom Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 374
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Radial_Superior_Ally",
+      "displayName": "Phantom Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 375
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Total_Core_Improved_Ally",
+      "displayName": "Phantom Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 376
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Phantom_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Phantom_Total_Radial_Improved_Ally",
+      "displayName": "Phantom Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 377
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Ally",
+      "displayName": "Polar Lights Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 378
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Core_Ally",
+      "displayName": "Polar Lights Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 379
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Core_Superior_Ally",
+      "displayName": "Polar Lights Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 380
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Partial_Core_Improved_Ally",
+      "displayName": "Polar Lights Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 381
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Partial_Radial_Improved_Ally",
+      "displayName": "Polar Lights Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 382
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Radial_Ally",
+      "displayName": "Polar Lights Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 383
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Radial_Superior_Ally",
+      "displayName": "Polar Lights Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 384
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Total_Core_Improved_Ally",
+      "displayName": "Polar Lights Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 385
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Polar_Lights_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Polar_Lights_Total_Radial_Improved_Ally",
+      "displayName": "Polar Lights Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 386
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Ally",
+      "displayName": "Rikti Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 387
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Core_Ally",
+      "displayName": "Rikti Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 388
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Core_Superior_Ally",
+      "displayName": "Rikti Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 389
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Partial_Core_Improved_Ally",
+      "displayName": "Rikti Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 390
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Partial_Radial_Improved_Ally",
+      "displayName": "Rikti Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 391
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Radial_Ally",
+      "displayName": "Rikti Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 392
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Radial_Superior_Ally",
+      "displayName": "Rikti Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 393
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Total_Core_Improved_Ally",
+      "displayName": "Rikti Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 394
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rikti_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rikti_Total_Radial_Improved_Ally",
+      "displayName": "Rikti Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 395
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Ally",
+      "displayName": "Robotic Drones Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 396
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Core_Ally",
+      "displayName": "Robotic Drones Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 397
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Core_Superior_Ally",
+      "displayName": "Robotic Drones Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 398
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Partial_Core_Improved_Ally",
+      "displayName": "Robotic Drones Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 399
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Partial_Radial_Improved_Ally",
+      "displayName": "Robotic Drones Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 400
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Radial_Ally",
+      "displayName": "Robotic Drones Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 401
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Radial_Superior_Ally",
+      "displayName": "Robotic Drones Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 402
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Total_Core_Improved_Ally",
+      "displayName": "Robotic Drones Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 403
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Robotic_Drones_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Robotic_Drones_Total_Radial_Improved_Ally",
+      "displayName": "Robotic Drones Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 404
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Ally",
+      "displayName": "Rularuu Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 405
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Core_Ally",
+      "displayName": "Rularuu Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 406
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Core_Superior_Ally",
+      "displayName": "Rularuu Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 407
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Partial_Core_Improved_Ally",
+      "displayName": "Rularuu Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 408
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Partial_Radial_Improved_Ally",
+      "displayName": "Rularuu Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 409
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Radial_Ally",
+      "displayName": "Rularuu Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 410
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Radial_Superior_Ally",
+      "displayName": "Rularuu Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 411
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Total_Core_Improved_Ally",
+      "displayName": "Rularuu Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 412
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Rularuu_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Rularuu_Total_Radial_Improved_Ally",
+      "displayName": "Rularuu Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 413
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Ally",
+      "displayName": "Seers Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 414
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Core_Ally",
+      "displayName": "Seers Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 415
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Core_Superior_Ally",
+      "displayName": "Seers Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 416
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Partial_Core_Improved_Ally",
+      "displayName": "Seers Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 417
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Partial_Radial_Improved_Ally",
+      "displayName": "Seers Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 418
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Radial_Ally",
+      "displayName": "Seers Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 419
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Radial_Superior_Ally",
+      "displayName": "Seers Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 420
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Total_Core_Improved_Ally",
+      "displayName": "Seers Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 421
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Seers_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Seers_Total_Radial_Improved_Ally",
+      "displayName": "Seers Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 422
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Ally",
+      "displayName": "Storm Elemental Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 423
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Core_Ally",
+      "displayName": "Storm Elemental Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 424
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Core_Superior_Ally",
+      "displayName": "Storm Elemental Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 425
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Partial_Core_Improved_Ally",
+      "displayName": "Storm Elemental Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 426
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Partial_Radial_Improved_Ally",
+      "displayName": "Storm Elemental Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 427
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Radial_Ally",
+      "displayName": "Storm Elemental Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 428
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Radial_Superior_Ally",
+      "displayName": "Storm Elemental Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 429
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Total_Core_Improved_Ally",
+      "displayName": "Storm Elemental Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 430
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Storm_Elemental_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Storm_Elemental_Total_Radial_Improved_Ally",
+      "displayName": "Storm Elemental Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 431
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Ally",
+      "displayName": "Talons of Vengeance Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 432
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Core_Ally",
+      "displayName": "Talons of Vengeance Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 433
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Core_Superior_Ally",
+      "displayName": "Talons of Vengeance Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 434
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Partial_Core_Improved_Ally",
+      "displayName": "Talons of Vengeance Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 435
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Partial_Radial_Improved_Ally",
+      "displayName": "Talons of Vengeance Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 436
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Radial_Ally",
+      "displayName": "Talons of Vengeance Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 437
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Radial_Superior_Ally",
+      "displayName": "Talons of Vengeance Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 438
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Total_Core_Improved_Ally",
+      "displayName": "Talons of Vengeance Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 439
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Talons_of_Vengeance_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Talons_of_Vengeance_Total_Radial_Improved_Ally",
+      "displayName": "Talons of Vengeance Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 440
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Ally",
+      "displayName": "Tsoo Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 441
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Core_Ally",
+      "displayName": "Tsoo Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 442
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Core_Superior_Ally",
+      "displayName": "Tsoo Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 443
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Partial_Core_Improved_Ally",
+      "displayName": "Tsoo Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 444
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Partial_Radial_Improved_Ally",
+      "displayName": "Tsoo Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 445
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Radial_Ally",
+      "displayName": "Tsoo Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 446
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Radial_Superior_Ally",
+      "displayName": "Tsoo Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 447
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Total_Core_Improved_Ally",
+      "displayName": "Tsoo Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 448
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Tsoo_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Tsoo_Total_Radial_Improved_Ally",
+      "displayName": "Tsoo Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 449
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Ally",
+      "displayName": "Vanguard Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 450
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Core_Ally",
+      "displayName": "Vanguard Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 451
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Core_Superior_Ally",
+      "displayName": "Vanguard Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 452
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Partial_Core_Improved_Ally",
+      "displayName": "Vanguard Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 453
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Partial_Radial_Improved_Ally",
+      "displayName": "Vanguard Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 454
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Radial_Ally",
+      "displayName": "Vanguard Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 455
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Radial_Superior_Ally",
+      "displayName": "Vanguard Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 456
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Total_Core_Improved_Ally",
+      "displayName": "Vanguard Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 457
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Vanguard_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Vanguard_Total_Radial_Improved_Ally",
+      "displayName": "Vanguard Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 458
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Ally",
+      "displayName": "Warworks Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 459
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Core_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Core_Ally",
+      "displayName": "Warworks Core Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 460
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Core_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Core_Superior_Ally",
+      "displayName": "Warworks Core Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 461
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Partial_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Partial_Core_Improved_Ally",
+      "displayName": "Warworks Partial Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 462
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Partial_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Partial_Radial_Improved_Ally",
+      "displayName": "Warworks Partial Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 463
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Radial_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Radial_Ally",
+      "displayName": "Warworks Radial Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 464
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Radial_Superior_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Radial_Superior_Ally",
+      "displayName": "Warworks Radial Superior Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 465
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Total_Core_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Total_Core_Improved_Ally",
+      "displayName": "Warworks Total Core Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 466
+    },
+    {
+      "legacyIdentity": "incarnate:Incarnate.Lore.Warworks_Total_Radial_Improved_Ally",
+      "targetKey": "power:Incarnate.Lore.Warworks_Total_Radial_Improved_Ally",
+      "displayName": "Warworks Total Radial Improved Ally",
+      "surface": "incarnate",
+      "audience": "all",
+      "order": 467
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_BlueWisp_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_BlueWisp_Pet",
+      "displayName": "Pet: Blue Wisp",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 0
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_DarkFairy_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_DarkFairy_Pet",
+      "displayName": "Pet: Dark Fairy",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 1
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_Fairy_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_Fairy_Pet",
+      "displayName": "Pet: Light Fairy",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 2
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_PowerDrone_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_PowerDrone_Pet",
+      "displayName": "Pet: Power Drone",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 3
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_PowerOscillator_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_PowerOscillator_Pet",
+      "displayName": "Pet: Power Oscillator",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 4
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_RedWisp_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_RedWisp_Pet",
+      "displayName": "Pet: Red Wisp",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 5
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_ShieldDrone_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_ShieldDrone_Pet",
+      "displayName": "Pet: Shield Drone",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 6
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet",
+      "targetKey": "power:Prestige.Combat_Pets.prestige_ShieldOscillator_Pet",
+      "displayName": "Pet: Shield Oscillator",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 7
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Charm",
+      "targetKey": "power:Prestige.Prestige_Attacks.Brawl_Charm",
+      "displayName": "Apprentice Charm",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 8
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Knives",
+      "targetKey": "power:Prestige.Prestige_Attacks.Brawl_Knives",
+      "displayName": "Throwing Knives",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 9
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Mutagen",
+      "targetKey": "power:Prestige.Prestige_Attacks.Brawl_Mutagen",
+      "displayName": "Mutagen",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 10
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Taser",
+      "targetKey": "power:Prestige.Prestige_Attacks.Brawl_Taser",
+      "displayName": "Taser Dart",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 11
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.Brawl_Tranq",
+      "targetKey": "power:Prestige.Prestige_Attacks.Brawl_Tranq",
+      "displayName": "Tranq Dart",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 12
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand",
+      "targetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand",
+      "displayName": "Blackwand",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 13
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand_54",
+      "targetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Blackwand_54",
+      "displayName": "Blackwand",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 14
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff",
+      "targetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff",
+      "displayName": "Nemesis Staff",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 15
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff_54",
+      "targetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Nemesis_Staff_54",
+      "displayName": "Nemesis Staff",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 16
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Sands_of_Mu",
+      "targetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Sands_of_Mu",
+      "displayName": "Sands of Mu",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 17
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Attacks.prestige_Permanent_Undead_Slaying_Axe",
+      "targetKey": "power:Prestige.Prestige_Attacks.prestige_Permanent_Undead_Slaying_Axe",
+      "displayName": "Ghost Slaying Axe",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 18
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_BestBuy_Sprintp",
+      "targetKey": "power:Prestige.Prestige_Sprints.prestige_BestBuy_Sprintp",
+      "displayName": "Prestige Power Dash",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 19
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_DVD_Glidep",
+      "targetKey": "power:Prestige.Prestige_Sprints.prestige_DVD_Glidep",
+      "displayName": "Prestige Power Slide",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 20
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_EB_Sprintp",
+      "targetKey": "power:Prestige.Prestige_Sprints.prestige_EB_Sprintp",
+      "displayName": "Prestige Power Quick",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 21
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_Gamestop_Sprintp",
+      "targetKey": "power:Prestige.Prestige_Sprints.prestige_Gamestop_Sprintp",
+      "displayName": "Prestige Power Rush",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 22
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_generic_Sprintp",
+      "targetKey": "power:Prestige.Prestige_Sprints.prestige_generic_Sprintp",
+      "displayName": "Prestige Power Surge",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 23
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Sprints.prestige_preorder_Sprintp",
+      "targetKey": "power:Prestige.Prestige_Sprints.prestige_preorder_Sprintp",
+      "displayName": "Sprint",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 24
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power",
+      "targetKey": "power:Prestige.Prestige_Travel.Alt_Cheetah_Travel_Power",
+      "displayName": "Cheetah Travel Power",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 25
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power",
+      "targetKey": "power:Prestige.Prestige_Travel.Alt_Coyote_Travel_Power",
+      "displayName": "Coyote Travel Power",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 26
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Hover_Board",
+      "targetKey": "power:Prestige.Prestige_Travel.Alt_Hover_Board",
+      "displayName": "Rocket Board",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 27
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Magic_Carpet",
+      "targetKey": "power:Prestige.Prestige_Travel.Alt_Magic_Carpet",
+      "displayName": "Flying Carpet",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 28
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Panther_Travel_Power",
+      "targetKey": "power:Prestige.Prestige_Travel.Alt_Panther_Travel_Power",
+      "displayName": "Panther Travel Power",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 29
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Alt_Void_Skiff",
+      "targetKey": "power:Prestige.Prestige_Travel.Alt_Void_Skiff",
+      "displayName": "Void Skiff",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 30
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Athletic_Run",
+      "targetKey": "power:Prestige.Prestige_Travel.Prestige_Athletic_Run",
+      "displayName": "Athletic Run",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 31
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Beast_Run",
+      "targetKey": "power:Prestige.Prestige_Travel.Prestige_Beast_Run",
+      "displayName": "Beast Run",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 32
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp",
+      "targetKey": "power:Prestige.Prestige_Travel.prestige_Jump_Pack_Temp",
+      "displayName": "Jump Pack",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 33
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Ninja_Run",
+      "targetKey": "power:Prestige.Prestige_Travel.Prestige_Ninja_Run",
+      "displayName": "Ninja Run",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 34
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Travel.Prestige_Steam_Jump",
+      "targetKey": "power:Prestige.Prestige_Travel.Prestige_Steam_Jump",
+      "displayName": "Steam Jump",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 35
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Utility.Mystic_Fortune",
+      "targetKey": "power:Prestige.Prestige_Utility.Mystic_Fortune",
+      "displayName": "Mystic Fortune",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 36
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Utility.Renewal_of_Light",
+      "targetKey": "power:Prestige.Prestige_Utility.Renewal_of_Light",
+      "displayName": "Renewal of Light",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 37
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Utility.Secondary_Mutation",
+      "targetKey": "power:Prestige.Prestige_Utility.Secondary_Mutation",
+      "displayName": "Secondary Mutation",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 38
+    },
+    {
+      "legacyIdentity": "prestige:Prestige.Prestige_Utility.Shadowy_Presence",
+      "targetKey": "power:Prestige.Prestige_Utility.Shadowy_Presence",
+      "displayName": "Shadowy Presence",
+      "surface": "prestige",
+      "audience": "all",
+      "order": 39
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Alt_Endurance_Discount_Auto",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Alt_Endurance_Discount_Auto",
+      "displayName": "Endurance Discount",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 0
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Alt_Offense_Amplifier_1_hour",
+      "displayName": "Offense Amplifier",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 1
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Alt_Survival_Amplifier_1_hour",
+      "displayName": "Survival Amplifier",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 2
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Anger_Monument",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Anger_Monument",
+      "displayName": "Anger Monument",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 3
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Arachnos_Power_Shield",
+      "displayName": "Arachnos Power Shield",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 4
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Confusion_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Confusion_Resistance",
+      "displayName": "Confusion Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 5
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Crey_Narcotic",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Crey_Narcotic",
+      "displayName": "Crey Narcotic",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 6
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Cryonite_Armor",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Cryonite_Armor",
+      "displayName": "Cryonite Armor",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 7
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Crystal_of_Resilience",
+      "displayName": "Monument of Iron",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 8
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Dimensional_Shield",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Dimensional_Shield",
+      "displayName": "Dimensional Shield",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 9
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Disorient_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Disorient_Resistance",
+      "displayName": "Disorient Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 10
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Endurance_Drain_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Endurance_Drain_Resistance",
+      "displayName": "Endurance Drain Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 11
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Energy_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Energy_Resistance",
+      "displayName": "Energy Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 12
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Fear_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Fear_Resistance",
+      "displayName": "Fear Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 13
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Fire_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Fire_Resistance",
+      "displayName": "Fire Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 14
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.GRHeroAlignmentPower",
+      "displayName": "Call to Justice",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 15
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Heart_of_a_Storm_Elemental",
+      "displayName": "Heart of a Storm Elemental",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 16
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Hold_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Hold_Resistance",
+      "displayName": "Hold Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 17
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Hummingbird_Pack",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Hummingbird_Pack",
+      "displayName": "Raptor Pack",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 18
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Immobilize_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Immobilize_Resistance",
+      "displayName": "Immobilize Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 19
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Attack_Speed",
+      "displayName": "Increase Attack Speed",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 20
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Flight_Speed",
+      "displayName": "Increase Flight Speed",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 21
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Jump_Speed",
+      "displayName": "Increase Jump Speed",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 22
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Perception",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Perception",
+      "displayName": "Increase Perception",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 23
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Recovery",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Recovery",
+      "displayName": "Increase Recovery",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 24
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Increase_Run_Speed",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Increase_Run_Speed",
+      "displayName": "Increase Run Speed",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 25
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Knockback_Increase",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Knockback_Increase",
+      "displayName": "Knockback Increase",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 26
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Knockback_Protection",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Knockback_Protection",
+      "displayName": "Knockback Protection",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 27
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Lethal_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Lethal_Resistance",
+      "displayName": "Lethal Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 28
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Cryonite_Armor",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Cryonite_Armor",
+      "displayName": "Cryonite Armor",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 29
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Flight_Pack",
+      "displayName": "Raptor Pack",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 30
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Endurance",
+      "displayName": "Endurance Increase",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 31
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Health",
+      "displayName": "Health Increase",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 32
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Movement_Speed",
+      "displayName": "Movement Increase",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 33
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Increase_Regeneration",
+      "displayName": "Regeneration Increase",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 34
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Low-G_Pack",
+      "displayName": "Zero-G Pack",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 35
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Mayhem_Store_Kinetic_Shield",
+      "displayName": "Kinetic Shield",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 36
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Raptor_Pack",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Raptor_Pack",
+      "displayName": "Raptor Pack",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 37
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.SC_Store_Cryonite_Armor",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.SC_Store_Cryonite_Armor",
+      "displayName": "Cryonite Armor",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 38
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.SC_Store_Kinetic_Shield",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.SC_Store_Kinetic_Shield",
+      "displayName": "Kinetic Shield",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 39
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.SC_Store_Raptor_Pack",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.SC_Store_Raptor_Pack",
+      "displayName": "Raptor Pack",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 40
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Sleep_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Sleep_Resistance",
+      "displayName": "Sleep Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 41
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Slow_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Slow_Resistance",
+      "displayName": "Slow Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 42
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Smashing_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Smashing_Resistance",
+      "displayName": "Smashing Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 43
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.The_Perfect_Eye",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.The_Perfect_Eye",
+      "displayName": "The Perfect Eye",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 44
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.The_True_Furnace",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.The_True_Furnace",
+      "displayName": "The True Furnace",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 45
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Toxic_Resistance",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Toxic_Resistance",
+      "displayName": "Toxic Resistance",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 46
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Warburg_Biological",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Warburg_Biological",
+      "displayName": "Biological Mutagens",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 47
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Wedding_Band",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Wedding_Band",
+      "displayName": "Wedding Band",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 48
+    },
+    {
+      "legacyIdentity": "temporary:Temporary_Powers.Temporary_Powers.Wedding_Band_FB",
+      "targetKey": "power:Temporary_Powers.Temporary_Powers.Wedding_Band_FB",
+      "displayName": "Wedding Band (Echo)",
+      "surface": "temporary",
+      "audience": "all",
+      "order": 49
+    }
+  ]
+}

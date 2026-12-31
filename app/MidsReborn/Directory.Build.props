@@ -1,0 +1,54 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)Version.props" />
+
+  <PropertyGroup>
+    <!-- Version.props is authoritative. Configuration selects compiler behavior, not release identity. -->
+    <MidsExpectedVersion Condition="'$(VersionSuffix)' == ''">$(VersionPrefix)</MidsExpectedVersion>
+    <MidsExpectedVersion Condition="'$(VersionSuffix)' != ''">$(VersionPrefix)-$(VersionSuffix)</MidsExpectedVersion>
+    <Version>$(MidsExpectedVersion)</Version>
+    <VersionPrefixMajor>$([System.Version]::Parse('$(VersionPrefix)').Major)</VersionPrefixMajor>
+    <VersionPrefixMinor>$([System.Version]::Parse('$(VersionPrefix)').Minor)</VersionPrefixMinor>
+    <MidsExpectedAssemblyVersion>$(VersionPrefixMajor).$(VersionPrefixMinor).0.0</MidsExpectedAssemblyVersion>
+    <MidsExpectedFileVersion>$(VersionPrefix).$(ReleaseRevision)</MidsExpectedFileVersion>
+    <AssemblyVersion>$(MidsExpectedAssemblyVersion)</AssemblyVersion>
+    <FileVersion>$(MidsExpectedFileVersion)</FileVersion>
+    <InformationalVersion>$(MidsExpectedVersion)</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <ExpectedReleaseTag>v$(MidsExpectedVersion)</ExpectedReleaseTag>
+    <OfficialBuild Condition="'$(OfficialBuild)' == ''">false</OfficialBuild>
+    <Company>LoadedCamel</Company>
+    <Product>Mids Reborn</Product>
+    <AssemblyTitle>Mids Reborn</AssemblyTitle>
+    <Description>Character build planner for City of Heroes</Description>
+    <Copyright>Copyright (c) 2019-2025 Midsreborn.com</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AssemblyMetadata Include="MidsVersionPrefix" Value="$(VersionPrefix)" />
+    <AssemblyMetadata Include="MidsVersionSuffix" Value="$(VersionSuffix)" />
+    <AssemblyMetadata Include="MidsReleaseRevision" Value="$(ReleaseRevision)" />
+    <AssemblyMetadata Include="MidsReleaseLabel" Value="$(MidsReleaseLabel)" />
+    <AssemblyMetadata Include="MidsBuildConfiguration" Value="$(Configuration)" />
+  </ItemGroup>
+
+  <Target Name="ValidateMidsVersion" BeforeTargets="GenerateAssemblyInfo">
+    <Error Condition="'$(VersionPrefix)' == ''"
+           Text="Version.props must define VersionPrefix." />
+    <Error Condition="'$(ReleaseRevision)' == '' or ! $([System.Text.RegularExpressions.Regex]::IsMatch('$(ReleaseRevision)', '^[1-9][0-9]*$'))"
+           Text="Version.props ReleaseRevision must be a positive integer." />
+    <Error Condition="'$(VersionSuffix)' != '' and ! $([System.Text.RegularExpressions.Regex]::IsMatch('$(VersionSuffix)', '^(alpha|beta|rc)\.[1-9][0-9]*$'))"
+           Text="VersionSuffix must be empty for stable or use alpha.N, beta.N, or rc.N." />
+    <Error Condition="'$(MidsReleaseLabel)' == ''"
+           Text="Version.props must define the user-facing MidsReleaseLabel." />
+    <Error Condition="'$(Version)' != '$(MidsExpectedVersion)' or '$(InformationalVersion)' != '$(MidsExpectedVersion)'"
+           Text="Application semantic and informational versions must come from Version.props." />
+    <Error Condition="'$(AssemblyVersion)' != '$(MidsExpectedAssemblyVersion)' or '$(FileVersion)' != '$(MidsExpectedFileVersion)'"
+           Text="Application assembly and file versions must come from Version.props." />
+    <Error Condition="'$(OfficialBuild)' == 'true' and '$(Configuration)' != 'Release'"
+           Text="Official Mids builds must use the Release configuration." />
+    <Error Condition="'$(OfficialBuild)' == 'true' and '$(ReleaseTag)' == ''"
+           Text="Official Mids builds must provide ReleaseTag=$(ExpectedReleaseTag)." />
+    <Error Condition="'$(OfficialBuild)' == 'true' and '$(ReleaseTag)' != '$(ExpectedReleaseTag)'"
+           Text="Release tag '$(ReleaseTag)' does not match the version contract '$(ExpectedReleaseTag)'." />
+  </Target>
+</Project>
